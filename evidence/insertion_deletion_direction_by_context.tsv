@@ -1,0 +1,23 @@
+context_on_the_shorter_allele	v6_longer	v6_shorter	ratio
+1 bp, run of 0	773	48	16.1
+1 bp, run of 1	571	88	6.5
+1 bp, run of 12-19	13145	138	95.3
+1 bp, run of 2-3	1296	185	7.0
+1 bp, run of 20-21	697	62	11.2
+1 bp, run of 22-29	804	275	2.9
+1 bp, run of 4-7	5235	47	111.4
+1 bp, run of 8-11	6675	40	166.9
+1 bp, run of >=30	161	123	1.3
+2-49 bp, 2-bp unit, 1-2 copies	84	18	4.7
+2-49 bp, 2-bp unit, >= 3 copies	6015	463	13.0
+2-49 bp, 2-bp unit, no copy present	193	17	11.4
+2-49 bp, 3-6-bp unit, 1-2 copies	72	81	0.9
+2-49 bp, 3-6-bp unit, >= 3 copies	423	24	17.6
+2-49 bp, 3-6-bp unit, no copy present	141	48	2.9
+2-49 bp, added to a homopolymer, 1-2 copies	15	15	1.0
+2-49 bp, added to a homopolymer, >= 3 copies	857	235	3.6
+2-49 bp, added to a homopolymer, no copy present	12	4	3.0
+2-49 bp, unit of 7 bp or more, 1-2 copies	22	26	0.8
+2-49 bp, unit of 7 bp or more, >= 3 copies	0	1	0.0
+2-49 bp, unit of 7 bp or more, no copy present	217	74	2.9
+>= 50 bp	134	43	3.1

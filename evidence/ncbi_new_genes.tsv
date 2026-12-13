@@ -1,0 +1,719 @@
+# the genes added in this release: the NCBI RefSeq gene on the same strand, if any (published coordinates)
+gene_id	gene_class	sequence	v5_start	v5_end	strand	refseq	refseq_gene	share_of_exons_covered	share_of_cds_in_the_same_frame
+MtrunA17c_Chr1g000010	protein_coding	MtrunA17Chr1	282632	283126	-	RefSeq coding gene in the same reading frame	LOC11432254	1.00	1.00
+MtrunA17c_Chr1g000020	protein_coding	MtrunA17Chr1	2631939	2632403	-	RefSeq coding gene in the same reading frame	LOC11437009	1.00	1.00
+MtrunA17c_Chr1g000030	protein_coding	MtrunA17Chr1	3061721	3064270	+	RefSeq coding gene in the same reading frame	LOC11437017	1.00	1.00
+MtrunA17c_Chr1g000040	lncRNA	MtrunA17Chr1	3762777	3768115	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000050	protein_coding	MtrunA17Chr1	5035429	5035852	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000060	protein_coding	MtrunA17Chr1	5990399	5990883	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000070	protein_coding	MtrunA17Chr1	6020792	6021212	-	RefSeq pseudogene	LOC11417204	1.00	0.00
+MtrunA17c_Chr1g000080	protein_coding	MtrunA17Chr1	6383659	6384780	-	RefSeq coding gene in the same reading frame	LOC11417206	1.00	1.00
+MtrunA17c_Chr1g000090	lncRNA	MtrunA17Chr1	7967637	7968469	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000100	lncRNA	MtrunA17Chr1	7968896	7969728	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000110	lncRNA	MtrunA17Chr1	7983118	7986840	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000120	protein_coding	MtrunA17Chr1	8362706	8364564	-	RefSeq coding gene in the same reading frame	LOC120580152	1.00	1.00
+MtrunA17c_Chr1g000130	lncRNA	MtrunA17Chr1	8856429	8857255	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000140	protein_coding	MtrunA17Chr1	10475789	10476376	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000150	protein_coding	MtrunA17Chr1	11258458	11261439	+	RefSeq coding gene in the same reading frame	LOC112418743	0.81	1.00
+MtrunA17c_Chr1g000160	protein_coding	MtrunA17Chr1	12152955	12154110	+	RefSeq coding gene in the same reading frame	LOC25482633	1.00	1.00
+MtrunA17c_Chr1g000170	protein_coding	MtrunA17Chr1	12482657	12483859	-	RefSeq coding gene in the same reading frame	LOC25482687	1.00	1.00
+MtrunA17c_Chr1g000180	protein_coding	MtrunA17Chr1	12898468	12903622	-	RefSeq coding gene in the same reading frame	LOC120578004	1.00	1.00
+MtrunA17c_Chr1g000190	protein_coding	MtrunA17Chr1	13272311	13274199	-	RefSeq coding gene in the same reading frame	LOC112417877	1.00	1.00
+MtrunA17c_Chr1g000200	lncRNA	MtrunA17Chr1	14308624	14311545	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000210	lncRNA	MtrunA17Chr1	14308984	14312223	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000220	protein_coding	MtrunA17Chr1	14775957	14778646	-	RefSeq coding gene in the same reading frame	LOC11433890	1.00	1.00
+MtrunA17c_Chr1g000230	protein_coding	MtrunA17Chr1	14862355	14863482	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000240	lncRNA	MtrunA17Chr1	15054978	15055386	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000250	protein_coding	MtrunA17Chr1	15505589	15506059	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000260	lncRNA	MtrunA17Chr1	16803092	16803931	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000270	protein_coding	MtrunA17Chr1	17580454	17581233	-	RefSeq coding gene in the same reading frame	LOC11434982	0.99	0.99
+MtrunA17c_Chr1g000280	protein_coding	MtrunA17Chr1	18839638	18840726	-	RefSeq coding gene in the same reading frame	LOC11417235	1.00	1.00
+MtrunA17c_Chr1g000290	protein_coding	MtrunA17Chr1	19760092	19761263	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000300	protein_coding	MtrunA17Chr1	19917998	19919623	-	RefSeq coding gene in the same reading frame	LOC25481017	1.00	1.00
+MtrunA17c_Chr1g000310	protein_coding	MtrunA17Chr1	21239577	21239990	-	RefSeq coding gene in the same reading frame	LOC11421636	0.91	0.91
+MtrunA17c_Chr1g000320	protein_coding	MtrunA17Chr1	21563954	21565492	+	RefSeq coding gene in the same reading frame	LOC120580540	1.00	1.00
+MtrunA17c_Chr1g000330	protein_coding	MtrunA17Chr1	21572156	21573048	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000340	protein_coding	MtrunA17Chr1	22374477	22376475	+	RefSeq coding gene in the same reading frame	LOC120578155	1.00	1.00
+MtrunA17c_Chr1g000350	protein_coding	MtrunA17Chr1	23198769	23199772	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000360	lncRNA	MtrunA17Chr1	24890913	24892713	-	RefSeq protein coding gene	LOC11420782	1.00	0.00
+MtrunA17c_Chr1g000370	protein_coding	MtrunA17Chr1	24951354	24952031	-	RefSeq coding gene in the same reading frame	LOC11432804	1.00	1.00
+MtrunA17c_Chr1g000380	protein_coding	MtrunA17Chr1	25082179	25082838	-	RefSeq coding gene in the same reading frame	LOC25480858	1.00	1.00
+MtrunA17c_Chr1g000390	protein_coding	MtrunA17Chr1	25128935	25129597	-	RefSeq coding gene in the same reading frame	LOC25481175	1.00	1.00
+MtrunA17c_Chr1g000400	protein_coding	MtrunA17Chr1	25735175	25737671	+	RefSeq coding gene in the same reading frame	LOC112418145	1.00	1.00
+MtrunA17c_Chr1g000410	protein_coding	MtrunA17Chr1	27035669	27036277	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000420	protein_coding	MtrunA17Chr1	27600609	27601739	+	RefSeq coding gene in the same reading frame	LOC25483586	1.00	1.00
+MtrunA17c_Chr1g000430	protein_coding	MtrunA17Chr1	28213736	28214269	-	RefSeq coding gene in the same reading frame	LOC120578232	1.00	1.00
+MtrunA17c_Chr1g000440	lncRNA	MtrunA17Chr1	28225740	28227312	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000450	protein_coding	MtrunA17Chr1	28256754	28257194	+	RefSeq coding gene in the same reading frame	LOC25483653	1.00	1.00
+MtrunA17c_Chr1g000460	protein_coding	MtrunA17Chr1	28302982	28304194	-	RefSeq coding gene in the same reading frame	LOC11424040	1.00	1.00
+MtrunA17c_Chr1g000470	protein_coding	MtrunA17Chr1	29124471	29125314	-	RefSeq coding gene in the same reading frame	LOC25483720	1.00	1.00
+MtrunA17c_Chr1g000480	protein_coding	MtrunA17Chr1	29543894	29544169	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000490	protein_coding	MtrunA17Chr1	31562040	31563251	-	RefSeq coding gene in the same reading frame	LOC112418600	1.00	1.00
+MtrunA17c_Chr1g000500	protein_coding	MtrunA17Chr1	32160444	32161442	+	RefSeq coding gene in the same reading frame	LOC11431261	1.00	1.00
+MtrunA17c_Chr1g000510	protein_coding	MtrunA17Chr1	32244276	32245068	+	RefSeq coding gene in the same reading frame	LOC25483997	1.00	1.00
+MtrunA17c_Chr1g000520	protein_coding	MtrunA17Chr1	32462358	32466952	+	RefSeq coding gene in the same reading frame	LOC11425603	1.00	0.73
+MtrunA17c_Chr1g000530	lncRNA	MtrunA17Chr1	32533617	32563861	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000540	lncRNA	MtrunA17Chr1	33317124	33318134	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000550	lncRNA	MtrunA17Chr1	35686872	35687658	-	RefSeq lncRNA gene	LOC112421177	0.66	0.00
+MtrunA17c_Chr1g000560	lncRNA	MtrunA17Chr1	35687739	35688547	-	RefSeq lncRNA gene	LOC112421179	0.48	0.00
+MtrunA17c_Chr1g000570	lncRNA	MtrunA17Chr1	36494922	36495575	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000580	lncRNA	MtrunA17Chr1	39058531	39063161	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000590	protein_coding	MtrunA17Chr1	39453058	39453989	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000600	protein_coding	MtrunA17Chr1	42626402	42627049	+	RefSeq coding gene in the same reading frame	LOC11417068	1.00	1.00
+MtrunA17c_Chr1g000610	protein_coding	MtrunA17Chr1	43105309	43107334	-	RefSeq coding gene in the same reading frame	LOC120579078	1.00	1.00
+MtrunA17c_Chr1g000620	lncRNA	MtrunA17Chr1	43697305	43702319	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000630	protein_coding	MtrunA17Chr1	43719906	43729373	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000640	lncRNA	MtrunA17Chr1	43726522	43734754	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000650	lncRNA	MtrunA17Chr1	44174522	44180060	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000660	protein_coding	MtrunA17Chr1	44344186	44345615	+	RefSeq coding gene in the same reading frame	LOC11420289	1.00	1.00
+MtrunA17c_Chr1g000670	lncRNA	MtrunA17Chr1	46506520	46509060	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000680	lncRNA	MtrunA17Chr1	46958384	46959797	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000690	lncRNA	MtrunA17Chr1	46990235	46995580	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000700	protein_coding	MtrunA17Chr1	47629528	47631040	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000710	protein_coding	MtrunA17Chr1	48243799	48245055	+	RefSeq coding gene in the same reading frame	LOC11417849	1.00	1.00
+MtrunA17c_Chr1g000720	protein_coding	MtrunA17Chr1	48408387	48408617	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000730	lncRNA	MtrunA17Chr1	49121528	49122211	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000740	protein_coding	MtrunA17Chr1	49904996	49906745	-	RefSeq coding gene in the same reading frame	LOC11420240	0.92	1.00
+MtrunA17c_Chr1g000750	protein_coding	MtrunA17Chr1	50094565	50095238	+	RefSeq coding gene in the same reading frame	LOC25485130	1.00	1.00
+MtrunA17c_Chr1g000760	lncRNA	MtrunA17Chr1	50301622	50305669	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000770	protein_coding	MtrunA17Chr1	52095545	52096003	-	RefSeq coding gene in the same reading frame	LOC112418675	1.00	1.00
+MtrunA17c_Chr1g000780	protein_coding	MtrunA17Chr1	52385601	52385921	+	RefSeq coding gene in the same reading frame	LOC25485409	1.00	1.00
+MtrunA17c_Chr1g000790	protein_coding	MtrunA17Chr1	53477361	53478915	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000800	lncRNA	MtrunA17Chr1	54062855	54069459	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr1g000810	protein_coding	MtrunA17Chr1	54068084	54069844	+	RefSeq coding gene in the same reading frame	LOC25485542	1.00	1.00
+MtrunA17c_Chr1g000820	lncRNA	MtrunA17Chr1	55210671	55212313	+	RefSeq protein coding gene	LOC11444490	0.91	0.00
+MtrunA17c_Chr1g000830	protein_coding	MtrunA17Chr1	55231316	55232095	-	RefSeq coding gene in the same reading frame	LOC120579419	1.00	1.00
+MtrunA17c_Chr2g000010	protein_coding	MtrunA17Chr2	1107317	1107664	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000020	lncRNA	MtrunA17Chr2	1290551	1294340	+	RefSeq lncRNA gene	LOC112419131	1.00	0.00
+MtrunA17c_Chr2g000030	lncRNA	MtrunA17Chr2	2047556	2049329	+	RefSeq lncRNA gene	LOC112419215	0.89	0.00
+MtrunA17c_Chr2g000040	protein_coding	MtrunA17Chr2	2547240	2547928	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000050	lncRNA	MtrunA17Chr2	2596800	2604282	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000060	protein_coding	MtrunA17Chr2	2603195	2604415	+	RefSeq coding gene in the same reading frame	LOC11424232	1.00	1.00
+MtrunA17c_Chr2g000070	lncRNA	MtrunA17Chr2	3217819	3222279	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000080	protein_coding	MtrunA17Chr2	3820492	3820893	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000090	protein_coding	MtrunA17Chr2	5165924	5166424	+	RefSeq coding gene in the same reading frame	LOC112419259	1.00	1.00
+MtrunA17c_Chr2g000100	lncRNA	MtrunA17Chr2	6116693	6120835	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000110	lncRNA	MtrunA17Chr2	6992653	6994053	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000120	protein_coding	MtrunA17Chr2	7561870	7566046	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000130	protein_coding	MtrunA17Chr2	7654649	7655314	+	RefSeq coding gene in the same reading frame	LOC25486077	1.00	1.00
+MtrunA17c_Chr2g000140	lncRNA_candidate	MtrunA17Chr2	7842289	7843726	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000150	lncRNA	MtrunA17Chr2	7877052	7884873	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000160	protein_coding	MtrunA17Chr2	8130295	8132630	-	RefSeq coding gene in the same reading frame	LOC120578289	1.00	1.00
+MtrunA17c_Chr2g000170	protein_coding	MtrunA17Chr2	8693415	8694172	+	RefSeq coding gene in the same reading frame	LOC120578039	1.00	1.00
+MtrunA17c_Chr2g000180	protein_coding	MtrunA17Chr2	8707154	8707910	+	RefSeq coding gene in the same reading frame	LOC25481759	1.00	1.00
+MtrunA17c_Chr2g000190	protein_coding	MtrunA17Chr2	8819254	8820985	+	RefSeq coding gene in the same reading frame	LOC25486231	1.00	1.00
+MtrunA17c_Chr2g000200	lncRNA	MtrunA17Chr2	9702479	9703939	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000210	protein_coding	MtrunA17Chr2	9858069	9858659	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000220	lncRNA	MtrunA17Chr2	10454982	10456082	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000230	protein_coding	MtrunA17Chr2	10646609	10646944	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000240	lncRNA	MtrunA17Chr2	10946167	10947078	-	RefSeq protein coding gene	LOC11412926	0.46	0.00
+MtrunA17c_Chr2g000250	lncRNA	MtrunA17Chr2	11107066	11107568	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000260	protein_coding	MtrunA17Chr2	11468326	11468677	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000270	protein_coding	MtrunA17Chr2	11731237	11732133	-	RefSeq coding gene in the same reading frame	LOC112422093	1.00	1.00
+MtrunA17c_Chr2g000280	lncRNA	MtrunA17Chr2	12134398	12141975	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000290	protein_coding	MtrunA17Chr2	12910290	12910877	-	RefSeq coding gene in the same reading frame	LOC11412478	1.00	1.00
+MtrunA17c_Chr2g000300	lncRNA	MtrunA17Chr2	13217326	13224536	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000310	lncRNA	MtrunA17Chr2	13217653	13224943	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000320	protein_coding	MtrunA17Chr2	13439699	13440202	-	RefSeq coding gene in the same reading frame	LOC112419093	1.00	1.00
+MtrunA17c_Chr2g000330	lncRNA	MtrunA17Chr2	14150701	14159117	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000340	lncRNA	MtrunA17Chr2	14436751	14437921	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000350	protein_coding	MtrunA17Chr2	14500564	14502084	+	RefSeq coding gene in the same reading frame	LOC25488153	0.93	1.00
+MtrunA17c_Chr2g000360	lncRNA	MtrunA17Chr2	15072635	15079574	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000370	protein_coding	MtrunA17Chr2	15331973	15333323	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000380	protein_coding	MtrunA17Chr2	15473753	15474204	+	RefSeq coding gene in the same reading frame	LOC120578164	1.00	1.00
+MtrunA17c_Chr2g000390	protein_coding	MtrunA17Chr2	16306915	16307398	+	RefSeq coding gene in the same reading frame	LOC11439655	1.00	1.00
+MtrunA17c_Chr2g000400	protein_coding	MtrunA17Chr2	16311152	16311632	+	RefSeq coding gene in the same reading frame	LOC25486391	1.00	1.00
+MtrunA17c_Chr2g000410	protein_coding	MtrunA17Chr2	16330440	16331021	+	RefSeq non-coding gene	LOC120578023	1.00	0.00
+MtrunA17c_Chr2g000420	protein_coding	MtrunA17Chr2	16566843	16567658	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000430	lncRNA	MtrunA17Chr2	17155705	17156612	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000440	protein_coding	MtrunA17Chr2	17816780	17818392	-	RefSeq coding gene in the same reading frame	LOC25486435	1.00	1.00
+MtrunA17c_Chr2g000450	lncRNA	MtrunA17Chr2	17993925	17996489	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000460	protein_coding	MtrunA17Chr2	18024176	18024661	+	RefSeq coding gene in the same reading frame	LOC25486464	1.00	1.00
+MtrunA17c_Chr2g000470	protein_coding	MtrunA17Chr2	18031816	18032301	+	RefSeq coding gene in the same reading frame	LOC25486465	1.00	1.00
+MtrunA17c_Chr2g000480	lncRNA	MtrunA17Chr2	18259755	18260208	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000490	protein_coding	MtrunA17Chr2	18836211	18836822	-	RefSeq coding gene in the same reading frame	LOC11441684	1.00	1.00
+MtrunA17c_Chr2g000500	lncRNA	MtrunA17Chr2	19876523	19881836	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000510	lncRNA	MtrunA17Chr2	19881037	19886673	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000520	protein_coding	MtrunA17Chr2	20001810	20002241	-	RefSeq coding gene in the same reading frame	LOC112419371	1.00	1.00
+MtrunA17c_Chr2g000530	protein_coding	MtrunA17Chr2	20038935	20041354	-	RefSeq coding gene in the same reading frame	LOC11422905	0.65	0.59
+MtrunA17c_Chr2g000540	protein_coding	MtrunA17Chr2	21826143	21826862	+	RefSeq coding gene in the same reading frame	LOC11413180	1.00	1.00
+MtrunA17c_Chr2g000550	protein_coding	MtrunA17Chr2	22797013	22802450	-	RefSeq coding gene in the same reading frame	LOC25481458	1.00	1.00
+MtrunA17c_Chr2g000560	protein_coding	MtrunA17Chr2	22870570	22876007	-	RefSeq coding gene in the same reading frame	LOC120575824	1.00	1.00
+MtrunA17c_Chr2g000570	protein_coding	MtrunA17Chr2	22919867	22923358	+	RefSeq coding gene in the same reading frame	LOC112419199	1.00	1.00
+MtrunA17c_Chr2g000580	protein_coding	MtrunA17Chr2	23317628	23318438	+	RefSeq coding gene in the same reading frame	LOC25488310	1.00	1.00
+MtrunA17c_Chr2g000590	protein_coding	MtrunA17Chr2	28939635	28941361	-	RefSeq non-coding gene	LOC25486752	0.54	0.00
+MtrunA17c_Chr2g000600	lncRNA_candidate	MtrunA17Chr2	29793800	29795289	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000610	protein_coding	MtrunA17Chr2	30996342	30998115	+	RefSeq coding gene in the same reading frame	LOC25488408	0.58	0.58
+MtrunA17c_Chr2g000620	protein_coding	MtrunA17Chr2	32242817	32243286	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000630	protein_coding	MtrunA17Chr2	32821664	32822270	-	RefSeq coding gene in the same reading frame	LOC25497058	1.00	1.00
+MtrunA17c_Chr2g000640	protein_coding	MtrunA17Chr2	34046078	34047942	-	RefSeq coding gene in the same reading frame	LOC112419414	1.00	1.00
+MtrunA17c_Chr2g000650	protein_coding	MtrunA17Chr2	34130053	34131655	-	RefSeq coding gene in the same reading frame	LOC112419415	0.82	0.82
+MtrunA17c_Chr2g000660	lncRNA	MtrunA17Chr2	35542315	35549630	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000670	lncRNA	MtrunA17Chr2	35542685	35550035	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000680	protein_coding	MtrunA17Chr2	36049398	36050195	-	RefSeq coding gene in the same reading frame	LOC11416421	0.73	1.00
+MtrunA17c_Chr2g000700	lncRNA	MtrunA17Chr2	36449112	36455939	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000710	lncRNA	MtrunA17Chr2	36478135	36485476	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000720	protein_coding	MtrunA17Chr2	37819200	37819901	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000730	lncRNA	MtrunA17Chr2	38222221	38228613	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000740	protein_coding	MtrunA17Chr2	38298512	38299303	-	RefSeq coding gene in the same reading frame	LOC25481414	1.00	1.00
+MtrunA17c_Chr2g000750	protein_coding	MtrunA17Chr2	38311990	38312781	-	RefSeq coding gene in the same reading frame	LOC25480998	1.00	1.00
+MtrunA17c_Chr2g000760	protein_coding	MtrunA17Chr2	39447955	39451293	+	RefSeq coding gene in the same reading frame	LOC112417997	1.00	1.00
+MtrunA17c_Chr2g000770	lncRNA	MtrunA17Chr2	39524027	39534726	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000780	protein_coding	MtrunA17Chr2	40999502	40999927	-	RefSeq coding gene in the same reading frame	LOC11406378	1.00	1.00
+MtrunA17c_Chr2g000790	protein_coding	MtrunA17Chr2	41007017	41007442	-	RefSeq coding gene in the same reading frame	LOC11407442	1.00	1.00
+MtrunA17c_Chr2g000800	protein_coding	MtrunA17Chr2	43469190	43470615	-	RefSeq coding gene in the same reading frame	LOC112419452	1.00	1.00
+MtrunA17c_Chr2g000810	protein_coding	MtrunA17Chr2	44733711	44736490	-	RefSeq coding gene in the same reading frame	LOC25487675	1.00	1.00
+MtrunA17c_Chr2g000820	protein_coding	MtrunA17Chr2	44886467	44886703	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000830	protein_coding	MtrunA17Chr2	44896073	44897010	+	RefSeq coding gene in the same reading frame	LOC25487694	1.00	1.00
+MtrunA17c_Chr2g000840	protein_coding	MtrunA17Chr2	45255572	45257573	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000850	lncRNA	MtrunA17Chr2	45400729	45408954	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000860	lncRNA	MtrunA17Chr2	47384429	47385830	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000870	protein_coding	MtrunA17Chr2	48365564	48367837	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000880	protein_coding	MtrunA17Chr2	48956074	48957484	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000890	lncRNA	MtrunA17Chr2	49927707	49929319	-	RefSeq protein coding gene	LOC11442005	0.10	0.00
+MtrunA17c_Chr2g000900	protein_coding	MtrunA17Chr2	50452514	50455073	+	RefSeq coding gene in the same reading frame	LOC120578102	1.00	1.00
+MtrunA17c_Chr2g000910	lncRNA	MtrunA17Chr2	50669526	50670924	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000920	lncRNA_candidate	MtrunA17Chr2	50813767	50814559	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000930	protein_coding	MtrunA17Chr2	51195088	51195387	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr2g000940	protein_coding	MtrunA17Chr2	51342718	51344035	-	RefSeq coding gene in the same reading frame	LOC11436840	1.00	1.00
+MtrunA17c_Chr2g000950	protein_coding	MtrunA17Chr2	51382654	51385604	+	RefSeq coding gene in the same reading frame	LOC11433586	1.00	1.00
+MtrunA17c_Chr3g000010	lncRNA	MtrunA17Chr3	435373	435894	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000020	protein_coding	MtrunA17Chr3	1522859	1523668	+	RefSeq coding gene in the same reading frame	LOC25490348	1.00	1.00
+MtrunA17c_Chr3g000030	lncRNA	MtrunA17Chr3	1955952	1965322	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000040	protein_coding	MtrunA17Chr3	3624916	3626343	+	RefSeq coding gene in the same reading frame	LOC120579464	1.00	1.00
+MtrunA17c_Chr3g000050	protein_coding	MtrunA17Chr3	3860406	3861002	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000060	protein_coding	MtrunA17Chr3	3864273	3864869	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000070	protein_coding	MtrunA17Chr3	3898139	3898735	-	RefSeq coding gene in the same reading frame	LOC11429178	1.00	1.00
+MtrunA17c_Chr3g000080	protein_coding	MtrunA17Chr3	3901990	3902586	+	RefSeq coding gene in the same reading frame	LOC11429180	1.00	1.00
+MtrunA17c_Chr3g000090	protein_coding	MtrunA17Chr3	3939827	3941330	-	RefSeq coding gene in the same reading frame	LOC11434380	1.00	1.00
+MtrunA17c_Chr3g000100	protein_coding	MtrunA17Chr3	4180439	4181782	-	RefSeq coding gene in the same reading frame	LOC11420595	1.00	1.00
+MtrunA17c_Chr3g000110	lncRNA_candidate	MtrunA17Chr3	4938929	4939406	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000120	lncRNA_candidate	MtrunA17Chr3	4986593	4986886	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000130	lncRNA	MtrunA17Chr3	6405694	6413027	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000140	lncRNA	MtrunA17Chr3	6830510	6835580	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000150	protein_coding	MtrunA17Chr3	6984018	6985978	+	RefSeq coding gene in the same reading frame	LOC11427917	1.00	1.00
+MtrunA17c_Chr3g000160	lncRNA	MtrunA17Chr3	7044802	7045647	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000170	lncRNA_candidate	MtrunA17Chr3	7099807	7103977	+	RefSeq protein coding gene	LOC11415152	0.18	0.00
+MtrunA17c_Chr3g000180	protein_coding	MtrunA17Chr3	7409154	7410429	-	RefSeq coding gene in the same reading frame	LOC112420051	1.00	1.00
+MtrunA17c_Chr3g000190	lncRNA	MtrunA17Chr3	8015050	8016701	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000200	lncRNA	MtrunA17Chr3	8546481	8547583	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000210	lncRNA	MtrunA17Chr3	8553835	8555213	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000220	lncRNA	MtrunA17Chr3	8569508	8570586	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000230	lncRNA_candidate	MtrunA17Chr3	9526276	9526742	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000240	protein_coding	MtrunA17Chr3	9828412	9832354	-	RefSeq coding gene in the same reading frame	LOC11446033	0.97	0.83
+MtrunA17c_Chr3g000250	lncRNA	MtrunA17Chr3	10370331	10384109	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000260	lncRNA	MtrunA17Chr3	11120245	11266492	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000270	protein_coding	MtrunA17Chr3	11132360	11133418	+	RefSeq coding gene in the same reading frame	LOC112420075	1.00	1.00
+MtrunA17c_Chr3g000280	protein_coding	MtrunA17Chr3	11426530	11427019	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000290	lncRNA	MtrunA17Chr3	11729405	11749082	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000300	lncRNA	MtrunA17Chr3	13031966	13033314	-	RefSeq protein coding gene	LOC112420379	0.31	0.00
+MtrunA17c_Chr3g000310	protein_coding	MtrunA17Chr3	13119855	13121045	-	RefSeq coding gene in the same reading frame	LOC120579499	1.00	1.00
+MtrunA17c_Chr3g000320	lncRNA	MtrunA17Chr3	14110559	14118644	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000330	lncRNA	MtrunA17Chr3	14449862	14450300	-	RefSeq lncRNA gene	LOC112421684	0.08	0.00
+MtrunA17c_Chr3g000340	protein_coding	MtrunA17Chr3	19121925	19125880	-	RefSeq coding gene in the same reading frame	LOC25490579	1.00	1.00
+MtrunA17c_Chr3g000350	lncRNA	MtrunA17Chr3	20283221	20284199	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000360	protein_coding	MtrunA17Chr3	21230941	21240325	+	RefSeq coding gene in the same reading frame	LOC120579545	1.00	1.00
+MtrunA17c_Chr3g000370	lncRNA	MtrunA17Chr3	21282191	21289322	+	RefSeq pseudogene gene	LOC25490633	0.25	0.00
+MtrunA17c_Chr3g000380	protein_coding	MtrunA17Chr3	21449100	21451191	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000390	protein_coding	MtrunA17Chr3	22865917	22866540	+	RefSeq coding gene in the same reading frame	LOC120579713	1.00	1.00
+MtrunA17c_Chr3g000400	lncRNA	MtrunA17Chr3	24472147	24476123	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000410	protein_coding	MtrunA17Chr3	25007587	25008699	+	RefSeq coding gene in the same reading frame	LOC11419526	1.00	1.00
+MtrunA17c_Chr3g000420	protein_coding	MtrunA17Chr3	25134026	25136652	-	RefSeq coding gene in the same reading frame	LOC11428280	0.74	0.74
+MtrunA17c_Chr3g000430	lncRNA	MtrunA17Chr3	25804606	25811173	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000440	protein_coding	MtrunA17Chr3	25820169	25822184	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000450	protein_coding	MtrunA17Chr3	26193525	26194445	+	RefSeq coding gene in the same reading frame	LOC120579570	1.00	1.00
+MtrunA17c_Chr3g000460	lncRNA_candidate	MtrunA17Chr3	26269351	26269836	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000470	protein_coding	MtrunA17Chr3	26291848	26292129	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000480	lncRNA	MtrunA17Chr3	26440169	26442382	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000490	lncRNA	MtrunA17Chr3	26590649	26633394	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000500	protein_coding	MtrunA17Chr3	26703789	26708419	-	RefSeq coding gene in the same reading frame	LOC112418169	1.00	1.00
+MtrunA17c_Chr3g000510	lncRNA	MtrunA17Chr3	26766916	26802694	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000520	protein_coding	MtrunA17Chr3	26776040	26779952	-	RefSeq coding gene in the same reading frame	LOC112420179	1.00	1.00
+MtrunA17c_Chr3g000530	protein_coding	MtrunA17Chr3	27223871	27224431	-	RefSeq coding gene in the same reading frame	LOC112420399	1.00	1.00
+MtrunA17c_Chr3g000540	protein_coding	MtrunA17Chr3	27550749	27552392	+	RefSeq coding gene in the same reading frame	LOC112420186	1.00	1.00
+MtrunA17c_Chr3g000550	protein_coding	MtrunA17Chr3	27597121	27598426	+	RefSeq coding gene in the same reading frame	LOC11438033	1.00	1.00
+MtrunA17c_Chr3g000560	protein_coding	MtrunA17Chr3	27599465	27600864	-	RefSeq coding gene in the same reading frame	LOC11440147	1.00	1.00
+MtrunA17c_Chr3g000570	protein_coding	MtrunA17Chr3	28601429	28602218	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000580	protein_coding	MtrunA17Chr3	28711340	28712071	+	RefSeq coding gene in the same reading frame	LOC25490859	0.96	0.96
+MtrunA17c_Chr3g000590	protein_coding	MtrunA17Chr3	29068445	29069290	+	RefSeq coding gene in the same reading frame	LOC25490905	1.00	1.00
+MtrunA17c_Chr3g000600	lncRNA	MtrunA17Chr3	29484918	29514718	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000610	protein_coding	MtrunA17Chr3	29692889	29695338	+	RefSeq coding gene in the same reading frame	LOC112420191	1.00	1.00
+MtrunA17c_Chr3g000620	lncRNA	MtrunA17Chr3	30031295	30034995	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000630	lncRNA	MtrunA17Chr3	30755882	30756635	-	RefSeq lncRNA gene	LOC120579345	0.81	0.00
+MtrunA17c_Chr3g000640	lncRNA	MtrunA17Chr3	30876132	30876649	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000650	protein_coding	MtrunA17Chr3	30887953	30891735	-	RefSeq coding gene in the same reading frame	LOC25491052	0.62	0.61
+MtrunA17c_Chr3g000660	lncRNA	MtrunA17Chr3	30892617	30892964	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000670	lncRNA	MtrunA17Chr3	31269646	31273008	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000680	lncRNA	MtrunA17Chr3	31495887	31528201	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000690	lncRNA	MtrunA17Chr3	31576048	31591619	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000700	lncRNA	MtrunA17Chr3	31827079	31835258	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000710	protein_coding	MtrunA17Chr3	33300597	33319151	-	RefSeq coding gene, other frame or small overlap	LOC112420084	0.43	0.43
+MtrunA17c_Chr3g000720	lncRNA	MtrunA17Chr3	33976219	33992868	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000730	lncRNA	MtrunA17Chr3	34000346	34004584	+	RefSeq lncRNA gene	LOC112419864	0.58	0.00
+MtrunA17c_Chr3g000740	lncRNA	MtrunA17Chr3	34006066	34008656	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000760	lncRNA	MtrunA17Chr3	35387960	35392938	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000770	protein_coding	MtrunA17Chr3	35388428	35394099	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000780	protein_coding	MtrunA17Chr3	35406330	35409839	+	RefSeq coding gene in the same reading frame	LOC120579602	0.91	1.00
+MtrunA17c_Chr3g000790	lncRNA	MtrunA17Chr3	35734828	35735373	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000800	lncRNA	MtrunA17Chr3	36206429	36212282	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000810	protein_coding	MtrunA17Chr3	39442084	39444788	+	RefSeq coding gene in the same reading frame	LOC11435956	0.91	0.91
+MtrunA17c_Chr3g000820	lncRNA	MtrunA17Chr3	39458580	39464184	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000830	lncRNA	MtrunA17Chr3	39505521	39506333	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000840	lncRNA	MtrunA17Chr3	40662425	40663435	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000850	lncRNA	MtrunA17Chr3	41269019	41277239	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000860	protein_coding	MtrunA17Chr3	41691663	41692433	+	RefSeq coding gene in the same reading frame	LOC112419833	1.00	1.00
+MtrunA17c_Chr3g000870	lncRNA	MtrunA17Chr3	42394948	42395672	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000880	protein_coding	MtrunA17Chr3	42637451	42637807	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000890	lncRNA	MtrunA17Chr3	44779435	44780243	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000900	protein_coding	MtrunA17Chr3	46024170	46024667	-	RefSeq coding gene in the same reading frame	LOC112420254	1.00	1.00
+MtrunA17c_Chr3g000910	protein_coding	MtrunA17Chr3	47148986	47149459	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000920	protein_coding	MtrunA17Chr3	47307792	47309111	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000930	lncRNA	MtrunA17Chr3	47332456	47333671	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000940	lncRNA	MtrunA17Chr3	49555328	49556010	-	RefSeq lncRNA gene	LOC112420406	1.00	0.00
+MtrunA17c_Chr3g000950	lncRNA	MtrunA17Chr3	49932375	49937176	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000960	protein_coding	MtrunA17Chr3	50234650	50237905	-	RefSeq coding gene in the same reading frame	LOC25489909	1.00	1.00
+MtrunA17c_Chr3g000970	lncRNA_candidate	MtrunA17Chr3	50766642	50767041	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g000980	protein_coding	MtrunA17Chr3	51377388	51378485	-	RefSeq coding gene in the same reading frame	LOC11432329	1.00	1.00
+MtrunA17c_Chr3g000990	lncRNA_candidate	MtrunA17Chr3	51442470	51444209	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g001000	lncRNA	MtrunA17Chr3	52680701	52681348	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g001010	protein_coding	MtrunA17Chr3	54508761	54509839	-	RefSeq coding gene in the same reading frame	LOC112420026	1.00	1.00
+MtrunA17c_Chr3g001020	lncRNA	MtrunA17Chr3	54830237	54834313	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g001030	lncRNA	MtrunA17Chr3	54860128	54861111	-	RefSeq pseudogene gene	LOC120579626	0.86	0.00
+MtrunA17c_Chr3g001040	protein_coding	MtrunA17Chr3	55334442	55334868	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g001050	lncRNA	MtrunA17Chr3	57255105	57260272	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g001060	protein_coding	MtrunA17Chr3	57407078	57407548	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr3g001070	protein_coding	MtrunA17Chr3	57682706	57686522	-	RefSeq coding gene in the same reading frame	LOC11418215	0.80	0.80
+MtrunA17c_Chr3g001080	protein_coding	MtrunA17Chr3	58131918	58132855	-	RefSeq pseudogene	LOC11417249	0.95	0.00
+MtrunA17c_Chr3g001090	protein_coding	MtrunA17Chr3	58212803	58213162	-	RefSeq coding gene in the same reading frame	LOC120579644	1.00	1.00
+MtrunA17c_Chr3g001100	lncRNA	MtrunA17Chr3	58282701	58283429	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000010	lncRNA	MtrunA17Chr4	112858	116384	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000020	lncRNA_candidate	MtrunA17Chr4	743481	746888	-	RefSeq lncRNA gene	LOC11421045	0.29	0.00
+MtrunA17c_Chr4g000030	protein_coding	MtrunA17Chr4	1209190	1212989	-	RefSeq coding gene in the same reading frame	LOC120579846	0.95	0.95
+MtrunA17c_Chr4g000040	protein_coding	MtrunA17Chr4	1365754	1366259	-	RefSeq coding gene in the same reading frame	LOC25491202	1.00	1.00
+MtrunA17c_Chr4g000050	lncRNA	MtrunA17Chr4	1911947	1912543	-	RefSeq lncRNA gene	LOC112420995	1.00	0.00
+MtrunA17c_Chr4g000060	protein_coding	MtrunA17Chr4	2157162	2161373	+	RefSeq coding gene in the same reading frame	LOC120580296	1.00	1.00
+MtrunA17c_Chr4g000070	protein_coding	MtrunA17Chr4	2468902	2469934	+	RefSeq coding gene in the same reading frame	LOC120580300	1.00	1.00
+MtrunA17c_Chr4g000080	protein_coding	MtrunA17Chr4	2520138	2520728	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000090	protein_coding	MtrunA17Chr4	2529821	2530486	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000100	lncRNA	MtrunA17Chr4	3359552	3361014	-	RefSeq protein coding gene	LOC120575839	0.88	0.00
+MtrunA17c_Chr4g000110	protein_coding	MtrunA17Chr4	3961968	3962567	-	RefSeq coding gene in the same reading frame	LOC25491430	1.00	1.00
+MtrunA17c_Chr4g000120	protein_coding	MtrunA17Chr4	4011787	4016344	-	RefSeq coding gene in the same reading frame	LOC25491437	0.84	0.83
+MtrunA17c_Chr4g000130	protein_coding	MtrunA17Chr4	4528712	4531338	-	RefSeq coding gene in the same reading frame	LOC11428043	0.74	0.74
+MtrunA17c_Chr4g000140	lncRNA	MtrunA17Chr4	5624255	5624738	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000150	lncRNA	MtrunA17Chr4	5858667	5859538	+	RefSeq lncRNA gene	LOC112421023	0.81	0.00
+MtrunA17c_Chr4g000160	lncRNA	MtrunA17Chr4	5895160	5898186	+	RefSeq lncRNA gene	LOC120580245	0.84	0.00
+MtrunA17c_Chr4g000170	lncRNA	MtrunA17Chr4	6200522	6201785	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000180	protein_coding	MtrunA17Chr4	6979727	6981030	-	RefSeq coding gene in the same reading frame	LOC112421113	1.00	1.00
+MtrunA17c_Chr4g000190	protein_coding	MtrunA17Chr4	7033891	7036041	-	RefSeq coding gene in the same reading frame	LOC112421079	1.00	1.00
+MtrunA17c_Chr4g000200	protein_coding	MtrunA17Chr4	7248948	7252663	+	RefSeq coding gene, other frame or small overlap	LOC25491565	0.35	0.30
+MtrunA17c_Chr4g000210	lncRNA	MtrunA17Chr4	8017703	8026956	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000220	protein_coding	MtrunA17Chr4	8278294	8283448	-	RefSeq coding gene in the same reading frame	LOC11413092	1.00	1.00
+MtrunA17c_Chr4g000230	protein_coding	MtrunA17Chr4	8346999	8348149	+	RefSeq coding gene in the same reading frame	LOC11430440	0.97	0.97
+MtrunA17c_Chr4g000240	protein_coding	MtrunA17Chr4	8935773	8937531	+	RefSeq pseudogene	LOC11424368	1.00	0.00
+MtrunA17c_Chr4g000250	protein_coding	MtrunA17Chr4	8956504	8958939	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000260	protein_coding	MtrunA17Chr4	9885173	9886731	-	RefSeq coding gene in the same reading frame	LOC120579870	0.72	0.72
+MtrunA17c_Chr4g000270	protein_coding	MtrunA17Chr4	10699599	10700138	-	RefSeq coding gene in the same reading frame	LOC120579877	1.00	1.00
+MtrunA17c_Chr4g000280	protein_coding	MtrunA17Chr4	13803239	13807436	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000290	protein_coding	MtrunA17Chr4	13906956	13907474	-	RefSeq coding gene in the same reading frame	LOC120579895	1.00	1.00
+MtrunA17c_Chr4g000300	lncRNA	MtrunA17Chr4	14482441	14483264	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000310	protein_coding	MtrunA17Chr4	14494092	14499489	+	RefSeq coding gene in the same reading frame	LOC112421000	1.00	1.00
+MtrunA17c_Chr4g000320	protein_coding	MtrunA17Chr4	14560501	14561222	+	RefSeq coding gene in the same reading frame	LOC25491947	0.98	1.00
+MtrunA17c_Chr4g000330	protein_coding	MtrunA17Chr4	15479862	15480191	+	RefSeq coding gene in the same reading frame	LOC25479588	1.00	1.00
+MtrunA17c_Chr4g000340	protein_coding	MtrunA17Chr4	16554384	16556243	+	RefSeq coding gene in the same reading frame	LOC25479464	1.00	1.00
+MtrunA17c_Chr4g000350	protein_coding	MtrunA17Chr4	16849322	16850488	-	RefSeq coding gene in the same reading frame	LOC112420800	1.00	1.00
+MtrunA17c_Chr4g000360	protein_coding	MtrunA17Chr4	17871938	17872828	+	RefSeq coding gene in the same reading frame	LOC112418483	1.00	1.00
+MtrunA17c_Chr4g000370	protein_coding	MtrunA17Chr4	22440763	22441371	+	RefSeq coding gene in the same reading frame	LOC25480846	1.00	1.00
+MtrunA17c_Chr4g000380	protein_coding	MtrunA17Chr4	22531098	22531706	+	RefSeq coding gene in the same reading frame	LOC25480202	1.00	1.00
+MtrunA17c_Chr4g000390	lncRNA	MtrunA17Chr4	26645798	26647033	-	RefSeq protein coding gene	LOC25492222	0.79	0.00
+MtrunA17c_Chr4g000400	protein_coding	MtrunA17Chr4	26657808	26660694	-	RefSeq coding gene, other frame or small overlap	LOC120579956	0.46	0.46
+MtrunA17c_Chr4g000410	protein_coding	MtrunA17Chr4	26708923	26712718	-	RefSeq coding gene in the same reading frame	LOC120580116	0.59	0.59
+MtrunA17c_Chr4g000420	lncRNA	MtrunA17Chr4	27013815	27020177	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000430	protein_coding	MtrunA17Chr4	27036730	27038877	+	RefSeq coding gene in the same reading frame	LOC25492258	0.69	1.00
+MtrunA17c_Chr4g000440	protein_coding	MtrunA17Chr4	28587888	28591479	+	RefSeq coding gene in the same reading frame	LOC25492340	0.79	0.79
+MtrunA17c_Chr4g000450	protein_coding	MtrunA17Chr4	29815784	29817338	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000460	protein_coding	MtrunA17Chr4	30025652	30025927	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000470	protein_coding	MtrunA17Chr4	30907333	30907818	+	RefSeq coding gene in the same reading frame	LOC112420861	1.00	1.00
+MtrunA17c_Chr4g000480	protein_coding	MtrunA17Chr4	31712636	31713598	-	RefSeq coding gene in the same reading frame	LOC25492488	1.00	1.00
+MtrunA17c_Chr4g000490	lncRNA	MtrunA17Chr4	32080760	32081627	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000500	protein_coding	MtrunA17Chr4	32550693	32550995	-	RefSeq coding gene in the same reading frame	LOC25492570	1.00	1.00
+MtrunA17c_Chr4g000510	protein_coding	MtrunA17Chr4	33710154	33711164	+	RefSeq coding gene in the same reading frame	LOC11422048	1.00	1.00
+MtrunA17c_Chr4g000520	protein_coding	MtrunA17Chr4	34554180	34554545	-	RefSeq coding gene in the same reading frame	LOC11416846	1.00	1.00
+MtrunA17c_Chr4g000530	protein_coding	MtrunA17Chr4	35340644	35341966	+	RefSeq coding gene in the same reading frame	LOC112420878	1.00	1.00
+MtrunA17c_Chr4g000540	lncRNA	MtrunA17Chr4	35416134	35419328	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000550	protein_coding	MtrunA17Chr4	35438757	35440119	+	RefSeq coding gene in the same reading frame	LOC11446436	1.00	1.00
+MtrunA17c_Chr4g000560	protein_coding	MtrunA17Chr4	36425447	36425869	-	RefSeq coding gene in the same reading frame	LOC112420881	1.00	1.00
+MtrunA17c_Chr4g000570	protein_coding	MtrunA17Chr4	38031188	38038155	-	RefSeq coding gene in the same reading frame	LOC25494444	1.00	1.00
+MtrunA17c_Chr4g000580	lncRNA	MtrunA17Chr4	39448647	39450310	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000590	lncRNA	MtrunA17Chr4	39692831	39694038	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000600	protein_coding	MtrunA17Chr4	40180460	40181056	+	RefSeq coding gene in the same reading frame	LOC120580035	0.88	1.00
+MtrunA17c_Chr4g000610	protein_coding	MtrunA17Chr4	40191357	40191635	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000620	protein_coding	MtrunA17Chr4	40558492	40559457	-	RefSeq coding gene in the same reading frame	LOC11446189	1.00	1.00
+MtrunA17c_Chr4g000630	lncRNA	MtrunA17Chr4	41146808	41152673	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000640	protein_coding	MtrunA17Chr4	41565389	41566243	-	RefSeq coding gene in the same reading frame	LOC112420900	1.00	1.00
+MtrunA17c_Chr4g000650	lncRNA	MtrunA17Chr4	43051791	43053861	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000660	protein_coding	MtrunA17Chr4	43195032	43197182	-	RefSeq coding gene in the same reading frame	LOC25493136	0.97	0.97
+MtrunA17c_Chr4g000670	protein_coding	MtrunA17Chr4	43219634	43222832	-	RefSeq coding gene in the same reading frame	LOC25493139	1.00	1.00
+MtrunA17c_Chr4g000680	lncRNA	MtrunA17Chr4	43976254	43980574	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000690	protein_coding	MtrunA17Chr4	45108610	45109210	-	RefSeq coding gene in the same reading frame	LOC11409286	0.61	0.99
+MtrunA17c_Chr4g000700	lncRNA	MtrunA17Chr4	45539449	45540241	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000710	protein_coding	MtrunA17Chr4	46117217	46123998	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000720	lncRNA	MtrunA17Chr4	47013344	47014087	+	RefSeq lncRNA gene	LOC112421028	1.00	0.00
+MtrunA17c_Chr4g000730	lncRNA	MtrunA17Chr4	48052431	48056570	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000740	protein_coding	MtrunA17Chr4	48807352	48807960	-	RefSeq coding gene in the same reading frame	LOC112421363	1.00	1.00
+MtrunA17c_Chr4g000750	lncRNA	MtrunA17Chr4	48815849	48818477	+	RefSeq lncRNA gene	LOC112421190	1.00	0.00
+MtrunA17c_Chr4g000760	protein_coding	MtrunA17Chr4	51230853	51231530	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000770	protein_coding	MtrunA17Chr4	53397610	53399167	-	RefSeq coding gene in the same reading frame	LOC25493861	1.00	1.00
+MtrunA17c_Chr4g000780	protein_coding	MtrunA17Chr4	53793878	53794276	-	RefSeq pseudogene	LOC25493918	1.00	0.00
+MtrunA17c_Chr4g000790	lncRNA	MtrunA17Chr4	54968819	54969496	-	RefSeq lncRNA gene	LOC112421178	0.92	0.00
+MtrunA17c_Chr4g000800	protein_coding	MtrunA17Chr4	55039484	55041426	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000810	protein_coding	MtrunA17Chr4	55190439	55192964	-	RefSeq coding gene in the same reading frame	LOC11446640	1.00	1.00
+MtrunA17c_Chr4g000820	lncRNA	MtrunA17Chr4	56559502	56562140	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000830	protein_coding	MtrunA17Chr4	56814488	56814598	-	RefSeq coding gene in the same reading frame	LOC112421064	1.00	1.00
+MtrunA17c_Chr4g000840	protein_coding	MtrunA17Chr4	56843794	56844261	-	RefSeq coding gene in the same reading frame	LOC25494016	0.92	0.92
+MtrunA17c_Chr4g000850	protein_coding	MtrunA17Chr4	57289717	57290226	-	RefSeq coding gene in the same reading frame	LOC11411740	1.00	1.00
+MtrunA17c_Chr4g000860	protein_coding	MtrunA17Chr4	57384059	57384732	+	RefSeq coding gene in the same reading frame	LOC11405343	0.96	0.94
+MtrunA17c_Chr4g000870	lncRNA	MtrunA17Chr4	58248583	58253881	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000880	lncRNA	MtrunA17Chr4	59249796	59250598	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000890	lncRNA	MtrunA17Chr4	60401440	60407043	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000900	protein_coding	MtrunA17Chr4	61325493	61326386	+	RefSeq coding gene in the same reading frame	LOC112420971	1.00	1.00
+MtrunA17c_Chr4g000910	lncRNA	MtrunA17Chr4	63681260	63682230	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000920	lncRNA	MtrunA17Chr4	63973214	63978215	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr4g000930	lncRNA	MtrunA17Chr4	64650436	64650820	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000010	lncRNA	MtrunA17Chr5	75148	76121	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000020	protein_coding	MtrunA17Chr5	1224552	1226881	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000030	lncRNA	MtrunA17Chr5	1378241	1384588	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000040	protein_coding	MtrunA17Chr5	1731246	1732120	+	RefSeq coding gene in the same reading frame	LOC25494502	1.00	1.00
+MtrunA17c_Chr5g000050	lncRNA	MtrunA17Chr5	1889535	1891364	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000060	protein_coding	MtrunA17Chr5	1906758	1907150	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000070	protein_coding	MtrunA17Chr5	2295157	2296833	-	RefSeq coding gene in the same reading frame	LOC112421723	1.00	1.00
+MtrunA17c_Chr5g000080	lncRNA	MtrunA17Chr5	3195993	3197848	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000090	protein_coding	MtrunA17Chr5	3247643	3249904	-	RefSeq coding gene in the same reading frame	LOC120580492	1.00	1.00
+MtrunA17c_Chr5g000100	protein_coding	MtrunA17Chr5	3251240	3251995	-	RefSeq coding gene in the same reading frame	LOC11435730	0.85	0.85
+MtrunA17c_Chr5g000110	lncRNA_candidate	MtrunA17Chr5	3324875	3325343	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000120	protein_coding	MtrunA17Chr5	3389226	3392205	+	RefSeq coding gene, other frame or small overlap	LOC120580557	0.49	0.49
+MtrunA17c_Chr5g000130	protein_coding	MtrunA17Chr5	3771423	3772760	-	RefSeq coding gene in the same reading frame	LOC112421934	1.00	1.00
+MtrunA17c_Chr5g000140	protein_coding	MtrunA17Chr5	4247572	4250431	+	RefSeq coding gene in the same reading frame	LOC11426960	1.00	1.00
+MtrunA17c_Chr5g000150	protein_coding	MtrunA17Chr5	4299512	4301679	+	RefSeq coding gene in the same reading frame	LOC112421766	1.00	1.00
+MtrunA17c_Chr5g000160	lncRNA	MtrunA17Chr5	4367843	4376513	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000170	protein_coding	MtrunA17Chr5	4584759	4585457	-	RefSeq coding gene in the same reading frame	LOC112421941	1.00	1.00
+MtrunA17c_Chr5g000180	protein_coding	MtrunA17Chr5	4609568	4611775	-	RefSeq coding gene in the same reading frame	LOC11435632	1.00	1.00
+MtrunA17c_Chr5g000190	lncRNA_candidate	MtrunA17Chr5	5242087	5244651	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000200	lncRNA	MtrunA17Chr5	5949022	5949794	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000210	lncRNA	MtrunA17Chr5	6701589	6701968	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000220	lncRNA	MtrunA17Chr5	6899350	6899959	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000230	lncRNA	MtrunA17Chr5	8787250	8790126	+	RefSeq lncRNA gene	LOC120580501	0.42	0.00
+MtrunA17c_Chr5g000240	protein_coding	MtrunA17Chr5	9057706	9058318	+	RefSeq coding gene in the same reading frame	LOC11423816	1.00	1.00
+MtrunA17c_Chr5g000250	protein_coding	MtrunA17Chr5	9847211	9847949	-	RefSeq coding gene in the same reading frame	LOC11426285	0.99	1.00
+MtrunA17c_Chr5g000260	lncRNA	MtrunA17Chr5	11142640	11143056	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000270	protein_coding	MtrunA17Chr5	15076616	15078282	+	RefSeq coding gene in the same reading frame	LOC120580626	1.00	1.00
+MtrunA17c_Chr5g000280	lncRNA	MtrunA17Chr5	15112403	15119772	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000290	protein_coding	MtrunA17Chr5	17454611	17455774	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000300	protein_coding	MtrunA17Chr5	17511791	17513127	-	RefSeq non-coding gene	LOC120580495	0.34	0.00
+MtrunA17c_Chr5g000310	lncRNA	MtrunA17Chr5	18505023	18506749	+	RefSeq protein coding gene	LOC25494647	0.80	0.00
+MtrunA17c_Chr5g000320	lncRNA	MtrunA17Chr5	18505897	18506749	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000330	protein_coding	MtrunA17Chr5	19507989	19508567	-	RefSeq coding gene in the same reading frame	LOC112422069	1.00	1.00
+MtrunA17c_Chr5g000340	protein_coding	MtrunA17Chr5	19515797	19516405	+	RefSeq coding gene in the same reading frame	LOC112422070	1.00	1.00
+MtrunA17c_Chr5g000350	protein_coding	MtrunA17Chr5	20787122	20787591	-	RefSeq coding gene in the same reading frame	LOC11436886	1.00	1.00
+MtrunA17c_Chr5g000360	protein_coding	MtrunA17Chr5	21097755	21098382	+	RefSeq non-coding gene	LOC120580480	1.00	0.00
+MtrunA17c_Chr5g000370	protein_coding	MtrunA17Chr5	21235535	21237078	+	RefSeq coding gene in the same reading frame	LOC25479526	1.00	0.92
+MtrunA17c_Chr5g000380	protein_coding	MtrunA17Chr5	21291101	21292786	-	RefSeq coding gene in the same reading frame	LOC112418460	1.00	1.00
+MtrunA17c_Chr5g000390	protein_coding	MtrunA17Chr5	23853244	23853831	+	RefSeq coding gene in the same reading frame	LOC120580661	0.96	0.96
+MtrunA17c_Chr5g000400	protein_coding	MtrunA17Chr5	24759845	24762308	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000410	protein_coding	MtrunA17Chr5	24956808	24958279	+	RefSeq non-coding gene	LOC25494752	0.99	0.00
+MtrunA17c_Chr5g000420	protein_coding	MtrunA17Chr5	25147069	25148383	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000430	lncRNA_candidate	MtrunA17Chr5	26113926	26114785	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000440	protein_coding	MtrunA17Chr5	26276748	26277984	+	RefSeq coding gene in the same reading frame	LOC25495023	1.00	1.00
+MtrunA17c_Chr5g000450	protein_coding	MtrunA17Chr5	26462699	26464166	+	RefSeq coding gene in the same reading frame	LOC11436043	1.00	1.00
+MtrunA17c_Chr5g000460	lncRNA	MtrunA17Chr5	27154535	27154843	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000470	protein_coding	MtrunA17Chr5	27579759	27581144	-	RefSeq coding gene in the same reading frame	LOC11423381	0.93	0.93
+MtrunA17c_Chr5g000480	lncRNA	MtrunA17Chr5	28440335	28447308	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000490	protein_coding	MtrunA17Chr5	30284235	30285111	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000500	protein_coding	MtrunA17Chr5	30308210	30311636	+	RefSeq coding gene in the same reading frame	LOC11407021	1.00	1.00
+MtrunA17c_Chr5g000510	lncRNA	MtrunA17Chr5	30751236	30752601	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000520	lncRNA	MtrunA17Chr5	30924775	30925706	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000530	lncRNA	MtrunA17Chr5	32291921	32295889	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000540	protein_coding	MtrunA17Chr5	32987445	32989892	-	RefSeq coding gene in the same reading frame	LOC11410108	1.00	1.00
+MtrunA17c_Chr5g000550	protein_coding	MtrunA17Chr5	33558605	33558769	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000560	lncRNA	MtrunA17Chr5	37377848	37379398	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000570	protein_coding	MtrunA17Chr5	38530859	38531098	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000580	protein_coding	MtrunA17Chr5	39351353	39353021	-	RefSeq coding gene in the same reading frame	LOC120580612	1.00	1.00
+MtrunA17c_Chr5g000590	protein_coding	MtrunA17Chr5	39380155	39380823	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000600	protein_coding	MtrunA17Chr5	39392875	39393543	-	RefSeq coding gene in the same reading frame	LOC11431398	1.00	1.00
+MtrunA17c_Chr5g000610	protein_coding	MtrunA17Chr5	39398642	39399310	+	RefSeq coding gene in the same reading frame	LOC120580694	1.00	1.00
+MtrunA17c_Chr5g000620	lncRNA_candidate	MtrunA17Chr5	39592414	39603229	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000630	protein_coding	MtrunA17Chr5	39626958	39627653	+	RefSeq coding gene in the same reading frame	LOC11424558	1.00	1.00
+MtrunA17c_Chr5g000640	protein_coding	MtrunA17Chr5	39636444	39637112	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000650	protein_coding	MtrunA17Chr5	40032475	40032766	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000660	lncRNA	MtrunA17Chr5	40125304	40131642	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000670	protein_coding	MtrunA17Chr5	40759047	40760318	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000680	protein_coding	MtrunA17Chr5	41039434	41042623	-	RefSeq coding gene in the same reading frame	LOC11423348	1.00	1.00
+MtrunA17c_Chr5g000690	lncRNA	MtrunA17Chr5	41594774	41597882	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000700	lncRNA	MtrunA17Chr5	41720003	41725387	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000710	protein_coding	MtrunA17Chr5	42079388	42080301	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000720	lncRNA	MtrunA17Chr5	42505153	42513884	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000730	lncRNA	MtrunA17Chr5	42513230	42517849	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000740	protein_coding	MtrunA17Chr5	42707450	42708466	-	RefSeq coding gene in the same reading frame	LOC11436665	0.96	0.96
+MtrunA17c_Chr5g000750	lncRNA	MtrunA17Chr5	42838123	42845693	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000760	lncRNA	MtrunA17Chr5	42839531	42847822	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000770	lncRNA	MtrunA17Chr5	43363530	43368163	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr5g000780	protein_coding	MtrunA17Chr5	43528063	43528870	-	RefSeq coding gene in the same reading frame	LOC120580700	1.00	1.00
+MtrunA17c_Chr5g000790	protein_coding	MtrunA17Chr5	43986291	43986761	+	RefSeq coding gene in the same reading frame	LOC120580487	1.00	1.00
+MtrunA17c_Chr5g000800	lncRNA	MtrunA17Chr5	44239548	44240737	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000010	lncRNA	MtrunA17Chr6	519150	527282	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000020	protein_coding	MtrunA17Chr6	1493612	1494798	-	RefSeq coding gene in the same reading frame	LOC120580951	0.50	0.50
+MtrunA17c_Chr6g000030	lncRNA	MtrunA17Chr6	1513123	1518325	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000040	lncRNA	MtrunA17Chr6	2588588	2589349	+	RefSeq lncRNA gene	LOC112422577	1.00	0.00
+MtrunA17c_Chr6g000050	lncRNA	MtrunA17Chr6	3117888	3121263	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000060	protein_coding	MtrunA17Chr6	3183479	3185155	-	RefSeq coding gene in the same reading frame	LOC25495280	0.66	0.62
+MtrunA17c_Chr6g000070	lncRNA	MtrunA17Chr6	3245019	3252589	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000080	protein_coding	MtrunA17Chr6	3742557	3743741	-	RefSeq coding gene in the same reading frame	LOC11412295	0.64	0.64
+MtrunA17c_Chr6g000090	lncRNA	MtrunA17Chr6	3911668	3912731	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000100	lncRNA_candidate	MtrunA17Chr6	6150355	6150806	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000110	lncRNA	MtrunA17Chr6	6324821	6332967	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000120	protein_coding	MtrunA17Chr6	6373976	6374449	+	RefSeq coding gene in the same reading frame	LOC120575960	1.00	1.00
+MtrunA17c_Chr6g000130	lncRNA_candidate	MtrunA17Chr6	7309332	7309750	-	RefSeq protein coding gene	LOC25495631	1.00	0.00
+MtrunA17c_Chr6g000140	protein_coding	MtrunA17Chr6	7729235	7729822	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000150	protein_coding	MtrunA17Chr6	8176392	8177093	-	RefSeq coding gene in the same reading frame	LOC120575916	1.00	1.00
+MtrunA17c_Chr6g000160	protein_coding	MtrunA17Chr6	8463416	8463934	-	RefSeq coding gene in the same reading frame	LOC112422737	1.00	1.00
+MtrunA17c_Chr6g000170	protein_coding	MtrunA17Chr6	9493683	9494204	-	RefSeq coding gene in the same reading frame	LOC120575863	1.00	1.00
+MtrunA17c_Chr6g000180	protein_coding	MtrunA17Chr6	9806711	9813199	+	RefSeq coding gene in the same reading frame	LOC25495799	1.00	1.00
+MtrunA17c_Chr6g000190	protein_coding	MtrunA17Chr6	9864171	9865653	+	RefSeq coding gene in the same reading frame	LOC25495805	1.00	1.00
+MtrunA17c_Chr6g000200	lncRNA	MtrunA17Chr6	10466142	10473806	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000210	lncRNA	MtrunA17Chr6	10473848	10480574	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000220	protein_coding	MtrunA17Chr6	11445191	11445853	-	RefSeq coding gene in the same reading frame	LOC120575976	1.00	1.00
+MtrunA17c_Chr6g000230	protein_coding	MtrunA17Chr6	11737363	11742082	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000240	protein_coding	MtrunA17Chr6	11992234	11992950	-	RefSeq pseudogene	LOC25496007	1.00	0.00
+MtrunA17c_Chr6g000250	lncRNA	MtrunA17Chr6	12543867	12546757	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000260	protein_coding	MtrunA17Chr6	13230607	13231685	-	RefSeq coding gene in the same reading frame	LOC11418136	1.00	1.00
+MtrunA17c_Chr6g000270	protein_coding	MtrunA17Chr6	13369547	13370802	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000280	protein_coding	MtrunA17Chr6	14262707	14266417	+	RefSeq coding gene in the same reading frame	LOC25496224	1.00	1.00
+MtrunA17c_Chr6g000290	protein_coding	MtrunA17Chr6	14997317	14998012	+	RefSeq coding gene in the same reading frame	LOC120575989	1.00	1.00
+MtrunA17c_Chr6g000300	protein_coding	MtrunA17Chr6	15008179	15008751	+	RefSeq coding gene in the same reading frame	LOC25496251	1.00	1.00
+MtrunA17c_Chr6g000310	protein_coding	MtrunA17Chr6	15019891	15022119	+	RefSeq coding gene in the same reading frame	LOC120575990	1.00	1.00
+MtrunA17c_Chr6g000320	protein_coding	MtrunA17Chr6	15448628	15449287	+	RefSeq coding gene in the same reading frame	LOC120575996	1.00	1.00
+MtrunA17c_Chr6g000330	protein_coding	MtrunA17Chr6	15455959	15456654	+	RefSeq coding gene in the same reading frame	LOC120575997	1.00	1.00
+MtrunA17c_Chr6g000340	protein_coding	MtrunA17Chr6	15575479	15575772	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000350	protein_coding	MtrunA17Chr6	15737327	15740367	-	RefSeq coding gene in the same reading frame	LOC120576003	0.71	0.71
+MtrunA17c_Chr6g000360	protein_coding	MtrunA17Chr6	16136703	16138236	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000370	protein_coding	MtrunA17Chr6	16405684	16406262	-	RefSeq coding gene in the same reading frame	LOC11441135	1.00	1.00
+MtrunA17c_Chr6g000380	lncRNA	MtrunA17Chr6	17160405	17160791	+	RefSeq lncRNA gene	LOC112422882	1.00	0.00
+MtrunA17c_Chr6g000390	lncRNA	MtrunA17Chr6	17351450	17357196	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000400	lncRNA	MtrunA17Chr6	17498979	17505877	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000410	lncRNA	MtrunA17Chr6	19961578	19965887	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000420	protein_coding	MtrunA17Chr6	20784158	20784919	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000430	protein_coding	MtrunA17Chr6	21733999	21735441	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000440	protein_coding	MtrunA17Chr6	22409625	22410230	+	RefSeq coding gene in the same reading frame	LOC112418351	1.00	1.00
+MtrunA17c_Chr6g000450	protein_coding	MtrunA17Chr6	22600271	22602265	+	RefSeq coding gene in the same reading frame	LOC112418436	1.00	1.00
+MtrunA17c_Chr6g000460	lncRNA	MtrunA17Chr6	23261201	23261642	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000470	protein_coding	MtrunA17Chr6	26958190	26960802	-	RefSeq coding gene in the same reading frame	LOC120576072	1.00	1.00
+MtrunA17c_Chr6g000480	protein_coding	MtrunA17Chr6	27377812	27381447	+	RefSeq coding gene in the same reading frame	LOC112422829	1.00	1.00
+MtrunA17c_Chr6g000490	protein_coding	MtrunA17Chr6	27580737	27581063	+	RefSeq coding gene in the same reading frame	LOC112422826	1.00	1.00
+MtrunA17c_Chr6g000500	protein_coding	MtrunA17Chr6	27895108	27895524	-	RefSeq coding gene in the same reading frame	LOC11442646	1.00	1.00
+MtrunA17c_Chr6g000510	protein_coding	MtrunA17Chr6	28478049	28480037	+	RefSeq coding gene in the same reading frame	LOC112422822	0.98	0.98
+MtrunA17c_Chr6g000520	lncRNA	MtrunA17Chr6	28500607	28506375	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000530	protein_coding	MtrunA17Chr6	28840220	28852806	-	RefSeq coding gene in the same reading frame	LOC112418463	1.00	1.00
+MtrunA17c_Chr6g000540	lncRNA	MtrunA17Chr6	30543665	30544154	-	RefSeq pseudogene gene	LOC112422720	0.04	0.00
+MtrunA17c_Chr6g000550	protein_coding	MtrunA17Chr6	31569313	31571919	+	RefSeq coding gene, other frame or small overlap	LOC120576091	0.52	0.39
+MtrunA17c_Chr6g000560	protein_coding	MtrunA17Chr6	31956272	31956676	-	RefSeq coding gene in the same reading frame	LOC11409078	1.00	1.00
+MtrunA17c_Chr6g000570	lncRNA	MtrunA17Chr6	32934000	32942574	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000580	protein_coding	MtrunA17Chr6	33376332	33385809	-	RefSeq coding gene in the same reading frame	LOC25497294	1.00	1.00
+MtrunA17c_Chr6g000590	lncRNA	MtrunA17Chr6	33851410	33852856	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000600	lncRNA	MtrunA17Chr6	35044556	35046464	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000610	lncRNA	MtrunA17Chr6	35235157	35242222	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000620	protein_coding	MtrunA17Chr6	35536803	35537581	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000630	lncRNA_candidate	MtrunA17Chr6	36225536	36226093	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000640	protein_coding	MtrunA17Chr6	38059709	38060300	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000650	protein_coding	MtrunA17Chr6	38913645	38914091	+	RefSeq coding gene in the same reading frame	LOC11426067	1.00	1.00
+MtrunA17c_Chr6g000660	protein_coding	MtrunA17Chr6	39341178	39345661	+	RefSeq coding gene in the same reading frame	LOC25496868	1.00	1.00
+MtrunA17c_Chr6g000670	protein_coding	MtrunA17Chr6	39468905	39477402	-	RefSeq coding gene in the same reading frame	LOC120580923	1.00	1.00
+MtrunA17c_Chr6g000680	protein_coding	MtrunA17Chr6	39833602	39833793	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000690	protein_coding	MtrunA17Chr6	40000096	40003103	-	RefSeq coding gene in the same reading frame	LOC25496908	1.00	1.00
+MtrunA17c_Chr6g000700	lncRNA	MtrunA17Chr6	40074323	40081639	+	RefSeq protein coding gene	LOC25496921	0.08	0.00
+MtrunA17c_Chr6g000710	protein_coding	MtrunA17Chr6	40104299	40105017	+	RefSeq coding gene in the same reading frame	LOC120580828	1.00	1.00
+MtrunA17c_Chr6g000720	lncRNA	MtrunA17Chr6	40567873	40572072	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000730	protein_coding	MtrunA17Chr6	41020975	41022192	+	RefSeq coding gene in the same reading frame	LOC25496941	1.00	1.00
+MtrunA17c_Chr6g000740	protein_coding	MtrunA17Chr6	41600124	41600432	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr6g000750	protein_coding	MtrunA17Chr6	42192784	42193341	+	RefSeq coding gene in the same reading frame	LOC120580916	1.00	1.00
+MtrunA17c_Chr6g000760	protein_coding	MtrunA17Chr6	42449992	42450579	-	RefSeq coding gene in the same reading frame	LOC25497014	1.00	1.00
+MtrunA17c_Chr7g000010	lncRNA	MtrunA17Chr7	137252	138361	+	RefSeq lncRNA gene	LOC112416790	0.91	0.00
+MtrunA17c_Chr7g000020	lncRNA	MtrunA17Chr7	998681	1001145	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000030	lncRNA	MtrunA17Chr7	1426291	1434776	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000040	lncRNA	MtrunA17Chr7	1928690	1929280	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000050	lncRNA	MtrunA17Chr7	1952283	1957360	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000060	protein_coding	MtrunA17Chr7	2086843	2087421	-	RefSeq coding gene in the same reading frame	LOC112416453	1.00	1.00
+MtrunA17c_Chr7g000070	protein_coding	MtrunA17Chr7	2217699	2218676	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000080	protein_coding	MtrunA17Chr7	2749985	2751442	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000090	protein_coding	MtrunA17Chr7	3063147	3064106	+	RefSeq coding gene in the same reading frame	LOC112416396	1.00	1.00
+MtrunA17c_Chr7g000100	protein_coding	MtrunA17Chr7	4086119	4086739	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000110	lncRNA	MtrunA17Chr7	4189338	4189850	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000120	lncRNA	MtrunA17Chr7	4500039	4506926	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000130	lncRNA	MtrunA17Chr7	4763982	4764897	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000140	protein_coding	MtrunA17Chr7	5696037	5697491	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000150	protein_coding	MtrunA17Chr7	5699421	5700653	+	RefSeq coding gene in the same reading frame	LOC11420615	1.00	1.00
+MtrunA17c_Chr7g000160	lncRNA	MtrunA17Chr7	7492983	7498054	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000170	protein_coding	MtrunA17Chr7	7496839	7498122	-	RefSeq coding gene in the same reading frame	LOC112417827	1.00	1.00
+MtrunA17c_Chr7g000180	protein_coding	MtrunA17Chr7	7591313	7594204	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000190	protein_coding	MtrunA17Chr7	7922974	7923792	-	RefSeq coding gene in the same reading frame	LOC11437800	1.00	1.00
+MtrunA17c_Chr7g000200	lncRNA_candidate	MtrunA17Chr7	8163633	8164537	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000210	protein_coding	MtrunA17Chr7	8658587	8659099	-	RefSeq coding gene in the same reading frame	LOC11442929	1.00	1.00
+MtrunA17c_Chr7g000220	protein_coding	MtrunA17Chr7	9974758	9976557	-	RefSeq coding gene in the same reading frame	LOC112416566	1.00	1.00
+MtrunA17c_Chr7g000230	protein_coding	MtrunA17Chr7	11133877	11135057	+	RefSeq coding gene in the same reading frame	LOC120576959	1.00	1.00
+MtrunA17c_Chr7g000240	protein_coding	MtrunA17Chr7	11634572	11634862	-	RefSeq coding gene in the same reading frame	LOC11438372	1.00	1.00
+MtrunA17c_Chr7g000250	protein_coding	MtrunA17Chr7	11657970	11658260	-	RefSeq coding gene in the same reading frame	LOC11436161	1.00	1.00
+MtrunA17c_Chr7g000260	lncRNA	MtrunA17Chr7	12274497	12282639	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000270	protein_coding	MtrunA17Chr7	13667051	13668679	-	RefSeq coding gene in the same reading frame	LOC25498043	0.55	0.51
+MtrunA17c_Chr7g000280	protein_coding	MtrunA17Chr7	14944469	14947154	+	RefSeq coding gene in the same reading frame	LOC25479287	1.00	1.00
+MtrunA17c_Chr7g000290	lncRNA	MtrunA17Chr7	15391860	15394533	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000300	protein_coding	MtrunA17Chr7	15589734	15615506	+	RefSeq coding gene in the same reading frame	LOC25479720	1.00	1.00
+MtrunA17c_Chr7g000310	lncRNA_candidate	MtrunA17Chr7	20953725	20954628	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000320	protein_coding	MtrunA17Chr7	21080813	21083800	+	RefSeq coding gene in the same reading frame	LOC120577018	1.00	1.00
+MtrunA17c_Chr7g000330	lncRNA	MtrunA17Chr7	23258393	23258872	-	RefSeq lncRNA gene	LOC112416412	1.00	0.00
+MtrunA17c_Chr7g000340	protein_coding	MtrunA17Chr7	23982627	23983193	-	RefSeq coding gene in the same reading frame	LOC11427098	1.00	1.00
+MtrunA17c_Chr7g000350	lncRNA	MtrunA17Chr7	24116280	24116916	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000360	protein_coding	MtrunA17Chr7	24150269	24151827	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000370	lncRNA	MtrunA17Chr7	24535127	24538386	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000380	protein_coding	MtrunA17Chr7	26389586	26390790	+	RefSeq coding gene in the same reading frame	LOC120576926	0.97	1.00
+MtrunA17c_Chr7g000390	protein_coding	MtrunA17Chr7	26406112	26407316	+	RefSeq coding gene in the same reading frame	LOC120576787	0.97	1.00
+MtrunA17c_Chr7g000400	protein_coding	MtrunA17Chr7	26522501	26522978	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000410	protein_coding	MtrunA17Chr7	26618558	26620318	-	RefSeq coding gene in the same reading frame	LOC25498341	0.92	0.85
+MtrunA17c_Chr7g000420	protein_coding	MtrunA17Chr7	26860049	26861835	-	RefSeq coding gene in the same reading frame	LOC25498376	1.00	0.91
+MtrunA17c_Chr7g000430	lncRNA	MtrunA17Chr7	28254405	28257982	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000440	lncRNA	MtrunA17Chr7	28359651	28360077	-	RefSeq protein coding gene	LOC11405793	1.00	0.00
+MtrunA17c_Chr7g000450	protein_coding	MtrunA17Chr7	28571588	28572550	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000460	protein_coding	MtrunA17Chr7	28643236	28644099	-	RefSeq coding gene in the same reading frame	LOC120577051	1.00	1.00
+MtrunA17c_Chr7g000470	protein_coding	MtrunA17Chr7	30744032	30745243	+	RefSeq coding gene in the same reading frame	LOC25498655	1.00	1.00
+MtrunA17c_Chr7g000480	protein_coding	MtrunA17Chr7	30763609	30766400	+	RefSeq coding gene in the same reading frame	LOC25498658	0.80	0.80
+MtrunA17c_Chr7g000490	lncRNA	MtrunA17Chr7	32243350	32243793	-	RefSeq lncRNA gene	LOC112421836	0.44	0.00
+MtrunA17c_Chr7g000500	protein_coding	MtrunA17Chr7	32544314	32545111	-	RefSeq coding gene in the same reading frame	LOC112416663	1.00	1.00
+MtrunA17c_Chr7g000510	protein_coding	MtrunA17Chr7	32549878	32550693	-	RefSeq coding gene in the same reading frame	LOC112416664	1.00	1.00
+MtrunA17c_Chr7g000520	protein_coding	MtrunA17Chr7	32749556	32751820	-	RefSeq coding gene in the same reading frame	LOC11406519	1.00	1.00
+MtrunA17c_Chr7g000530	protein_coding	MtrunA17Chr7	34397464	34399018	+	RefSeq coding gene in the same reading frame	LOC11433140	0.68	0.68
+MtrunA17c_Chr7g000540	lncRNA	MtrunA17Chr7	34826067	34829329	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000550	protein_coding	MtrunA17Chr7	35813238	35813807	-	RefSeq coding gene in the same reading frame	LOC11436935	1.00	1.00
+MtrunA17c_Chr7g000560	protein_coding	MtrunA17Chr7	35847273	35847715	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000570	protein_coding	MtrunA17Chr7	36159573	36163152	-	RefSeq coding gene in the same reading frame	LOC11433196	1.00	1.00
+MtrunA17c_Chr7g000580	lncRNA	MtrunA17Chr7	36195236	36196143	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000590	protein_coding	MtrunA17Chr7	36658448	36663729	+	RefSeq coding gene in the same reading frame	LOC11411204	1.00	1.00
+MtrunA17c_Chr7g000600	protein_coding	MtrunA17Chr7	36886663	36887579	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000610	protein_coding	MtrunA17Chr7	36888723	36889943	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000620	protein_coding	MtrunA17Chr7	38182948	38184397	+	RefSeq coding gene in the same reading frame	LOC112416690	1.00	1.00
+MtrunA17c_Chr7g000630	protein_coding	MtrunA17Chr7	38801406	38802087	+	RefSeq coding gene in the same reading frame	LOC120576780	1.00	1.00
+MtrunA17c_Chr7g000640	protein_coding	MtrunA17Chr7	38890818	38891711	+	RefSeq coding gene in the same reading frame	LOC11440992	1.00	1.00
+MtrunA17c_Chr7g000650	lncRNA	MtrunA17Chr7	39922251	39930504	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000660	lncRNA	MtrunA17Chr7	41297981	41304847	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000670	lncRNA	MtrunA17Chr7	41479343	41481017	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000680	protein_coding	MtrunA17Chr7	41609946	41611850	-	RefSeq coding gene in the same reading frame	LOC11420146	1.00	1.00
+MtrunA17c_Chr7g000690	protein_coding	MtrunA17Chr7	42000863	42002181	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000700	protein_coding	MtrunA17Chr7	42392624	42393410	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000710	lncRNA	MtrunA17Chr7	42504880	42508080	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000720	protein_coding	MtrunA17Chr7	43092072	43092899	-	RefSeq coding gene in the same reading frame	LOC25499022	1.00	1.00
+MtrunA17c_Chr7g000730	protein_coding	MtrunA17Chr7	43386853	43387766	-	RefSeq coding gene in the same reading frame	LOC112416711	1.00	1.00
+MtrunA17c_Chr7g000740	protein_coding	MtrunA17Chr7	44389581	44393265	-	RefSeq coding gene in the same reading frame	LOC25499073	0.68	0.59
+MtrunA17c_Chr7g000750	protein_coding	MtrunA17Chr7	45010876	45013799	-	RefSeq coding gene in the same reading frame	LOC112416447	1.00	1.00
+MtrunA17c_Chr7g000760	protein_coding	MtrunA17Chr7	45161292	45162273	-	RefSeq coding gene in the same reading frame	LOC25499167	1.00	1.00
+MtrunA17c_Chr7g000770	lncRNA	MtrunA17Chr7	45535527	45543831	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000780	protein_coding	MtrunA17Chr7	46453509	46454014	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000790	protein_coding	MtrunA17Chr7	46945621	46946376	-	RefSeq coding gene in the same reading frame	LOC11420946	1.00	1.00
+MtrunA17c_Chr7g000800	protein_coding	MtrunA17Chr7	47553771	47555287	-	RefSeq coding gene, other frame or small overlap	LOC11432972	0.91	0.00
+MtrunA17c_Chr7g000810	protein_coding	MtrunA17Chr7	48539993	48541903	+	RefSeq coding gene in the same reading frame	LOC112416728	1.00	1.00
+MtrunA17c_Chr7g000820	protein_coding	MtrunA17Chr7	49069170	49070486	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000830	lncRNA	MtrunA17Chr7	49279530	49285375	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000840	protein_coding	MtrunA17Chr7	50804113	50804613	-	RefSeq coding gene in the same reading frame	LOC25499563	1.00	1.00
+MtrunA17c_Chr7g000850	protein_coding	MtrunA17Chr7	51422758	51423199	+	RefSeq coding gene in the same reading frame	LOC25499594	1.00	1.00
+MtrunA17c_Chr7g000860	lncRNA	MtrunA17Chr7	52521436	52527782	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000870	lncRNA_candidate	MtrunA17Chr7	54239016	54239518	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000880	lncRNA	MtrunA17Chr7	54505266	54509026	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000890	lncRNA	MtrunA17Chr7	54738719	54744827	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr7g000900	protein_coding	MtrunA17Chr7	55545732	55546649	-	RefSeq coding gene in the same reading frame	LOC120577093	1.00	1.00
+MtrunA17c_Chr8g000010	protein_coding	MtrunA17Chr8	365957	367508	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000020	lncRNA	MtrunA17Chr8	1522830	1524090	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000030	lncRNA	MtrunA17Chr8	2047589	2054111	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000040	protein_coding	MtrunA17Chr8	2327689	2329473	+	RefSeq coding gene in the same reading frame	LOC25500186	0.84	1.00
+MtrunA17c_Chr8g000050	lncRNA	MtrunA17Chr8	2380845	2388057	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000060	protein_coding	MtrunA17Chr8	2556564	2557098	-	RefSeq coding gene, other frame or small overlap	LOC25500229	0.98	0.00
+MtrunA17c_Chr8g000070	lncRNA	MtrunA17Chr8	3487820	3489102	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000080	protein_coding	MtrunA17Chr8	3743999	3744973	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000090	protein_coding	MtrunA17Chr8	3790823	3791657	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000100	protein_coding	MtrunA17Chr8	3796523	3797426	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000110	protein_coding	MtrunA17Chr8	3802323	3803269	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000120	lncRNA	MtrunA17Chr8	5260654	5269275	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000130	protein_coding	MtrunA17Chr8	6096850	6100168	-	RefSeq coding gene in the same reading frame	LOC11418909	0.83	0.83
+MtrunA17c_Chr8g000140	protein_coding	MtrunA17Chr8	6120559	6135146	-	RefSeq coding gene in the same reading frame	LOC11419904	1.00	1.00
+MtrunA17c_Chr8g000150	protein_coding	MtrunA17Chr8	6263254	6264059	-	RefSeq coding gene in the same reading frame	LOC11429449	0.95	0.95
+MtrunA17c_Chr8g000160	protein_coding	MtrunA17Chr8	6266508	6268658	+	RefSeq coding gene in the same reading frame	LOC11429450	1.00	1.00
+MtrunA17c_Chr8g000170	lncRNA	MtrunA17Chr8	7567360	7567770	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000180	protein_coding	MtrunA17Chr8	7782131	7785186	+	RefSeq coding gene in the same reading frame	LOC11434057	1.00	1.00
+MtrunA17c_Chr8g000190	lncRNA	MtrunA17Chr8	7844749	7845143	+	RefSeq lncRNA gene	LOC112417537	1.00	0.00
+MtrunA17c_Chr8g000200	protein_coding	MtrunA17Chr8	7951074	7951873	+	RefSeq coding gene in the same reading frame	LOC120577457	0.92	0.92
+MtrunA17c_Chr8g000210	lncRNA	MtrunA17Chr8	8541748	8542774	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000220	protein_coding	MtrunA17Chr8	9671135	9672100	+	RefSeq coding gene in the same reading frame	LOC112417305	1.00	1.00
+MtrunA17c_Chr8g000230	protein_coding	MtrunA17Chr8	9793849	9796210	+	RefSeq coding gene in the same reading frame	LOC25500670	1.00	1.00
+MtrunA17c_Chr8g000240	protein_coding	MtrunA17Chr8	11701172	11703358	-	RefSeq coding gene in the same reading frame	LOC25500902	0.95	0.95
+MtrunA17c_Chr8g000250	protein_coding	MtrunA17Chr8	11913912	11914328	-	RefSeq coding gene in the same reading frame	LOC120577462	1.00	1.00
+MtrunA17c_Chr8g000260	lncRNA	MtrunA17Chr8	11945473	11952124	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000270	lncRNA	MtrunA17Chr8	12886406	12886920	-	RefSeq protein coding gene	LOC25479398	0.50	0.00
+MtrunA17c_Chr8g000280	protein_coding	MtrunA17Chr8	13082692	13083786	+	RefSeq coding gene in the same reading frame	LOC25500975	0.61	0.61
+MtrunA17c_Chr8g000290	protein_coding	MtrunA17Chr8	13922094	13922600	-	RefSeq coding gene in the same reading frame	LOC11446343	1.00	1.00
+MtrunA17c_Chr8g000300	lncRNA	MtrunA17Chr8	15166351	15174469	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000310	protein_coding	MtrunA17Chr8	15429890	15430573	-	RefSeq coding gene in the same reading frame	LOC112417330	1.00	1.00
+MtrunA17c_Chr8g000320	lncRNA	MtrunA17Chr8	16086477	16094050	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000330	protein_coding	MtrunA17Chr8	16516592	16519399	-	RefSeq coding gene in the same reading frame	LOC11409247	1.00	1.00
+MtrunA17c_Chr8g000340	lncRNA	MtrunA17Chr8	17307334	17324806	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000350	lncRNA	MtrunA17Chr8	18266874	18267416	+	RefSeq lncRNA gene	LOC120577298	0.99	0.00
+MtrunA17c_Chr8g000360	lncRNA	MtrunA17Chr8	18342099	18349349	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000370	protein_coding	MtrunA17Chr8	18362112	18363148	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000380	lncRNA	MtrunA17Chr8	18666107	18667059	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000390	lncRNA	MtrunA17Chr8	18673503	18691786	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000400	lncRNA	MtrunA17Chr8	20109002	20116267	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000410	protein_coding	MtrunA17Chr8	20392136	20392786	+	RefSeq coding gene in the same reading frame	LOC11409822	1.00	1.00
+MtrunA17c_Chr8g000420	protein_coding	MtrunA17Chr8	21390045	21390995	+	RefSeq coding gene in the same reading frame	LOC120577492	1.00	1.00
+MtrunA17c_Chr8g000430	protein_coding	MtrunA17Chr8	21563777	21565735	+	RefSeq non-coding gene	LOC120577295	0.70	0.00
+MtrunA17c_Chr8g000440	protein_coding	MtrunA17Chr8	21787666	21788268	-	RefSeq coding gene in the same reading frame	LOC11406267	1.00	1.00
+MtrunA17c_Chr8g000450	protein_coding	MtrunA17Chr8	22893608	22894978	-	RefSeq coding gene in the same reading frame	LOC120577278	1.00	1.00
+MtrunA17c_Chr8g000460	lncRNA	MtrunA17Chr8	22895854	22897339	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000470	protein_coding	MtrunA17Chr8	23223203	23223604	-	RefSeq coding gene in the same reading frame	LOC112417359	1.00	1.00
+MtrunA17c_Chr8g000480	protein_coding	MtrunA17Chr8	24759115	24760353	-	RefSeq coding gene in the same reading frame	LOC120577671	0.81	0.81
+MtrunA17c_Chr8g000490	protein_coding	MtrunA17Chr8	25388011	25391862	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000500	protein_coding	MtrunA17Chr8	25903780	25904673	+	RefSeq coding gene in the same reading frame	LOC25502663	1.00	1.00
+MtrunA17c_Chr8g000510	protein_coding	MtrunA17Chr8	26421975	26422868	-	RefSeq coding gene in the same reading frame	LOC11405300	1.00	1.00
+MtrunA17c_Chr8g000520	protein_coding	MtrunA17Chr8	26873339	26873737	+	RefSeq coding gene in the same reading frame	LOC112417385	1.00	1.00
+MtrunA17c_Chr8g000530	protein_coding	MtrunA17Chr8	27649651	27651866	+	RefSeq coding gene in the same reading frame	LOC25502831	1.00	1.00
+MtrunA17c_Chr8g000540	protein_coding	MtrunA17Chr8	29091889	29093043	+	RefSeq coding gene in the same reading frame	LOC11446483	1.00	1.00
+MtrunA17c_Chr8g000550	lncRNA	MtrunA17Chr8	29461788	29462672	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000560	protein_coding	MtrunA17Chr8	29641271	29642233	-	RefSeq coding gene in the same reading frame	LOC120577532	1.00	1.00
+MtrunA17c_Chr8g000570	lncRNA	MtrunA17Chr8	29944198	29951193	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000580	lncRNA	MtrunA17Chr8	31952218	31953466	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000590	protein_coding	MtrunA17Chr8	32917472	32918977	-	RefSeq coding gene in the same reading frame	LOC11430881	1.00	1.00
+MtrunA17c_Chr8g000600	lncRNA	MtrunA17Chr8	33643579	33646623	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000610	protein_coding	MtrunA17Chr8	34994759	35008226	-	RefSeq coding gene in the same reading frame	LOC11408170	1.00	1.00
+MtrunA17c_Chr8g000620	protein_coding	MtrunA17Chr8	35914796	35915966	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000630	protein_coding	MtrunA17Chr8	36389233	36389604	+	RefSeq non-coding gene	LOC11415835	1.00	0.00
+MtrunA17c_Chr8g000640	lncRNA	MtrunA17Chr8	36492431	36492883	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000650	protein_coding	MtrunA17Chr8	37740401	37741381	+	RefSeq coding gene in the same reading frame	LOC120577652	1.00	1.00
+MtrunA17c_Chr8g000660	protein_coding	MtrunA17Chr8	37745913	37746887	+	RefSeq coding gene in the same reading frame	LOC25498140	1.00	1.00
+MtrunA17c_Chr8g000670	protein_coding	MtrunA17Chr8	37875123	37878112	+	RefSeq coding gene in the same reading frame	LOC112418104	1.00	1.00
+MtrunA17c_Chr8g000680	protein_coding	MtrunA17Chr8	38181918	38182311	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000690	protein_coding	MtrunA17Chr8	38429056	38433465	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000700	lncRNA	MtrunA17Chr8	38547585	38548706	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000710	protein_coding	MtrunA17Chr8	38698068	38698412	-	RefSeq coding gene in the same reading frame	LOC112417426	1.00	1.00
+MtrunA17c_Chr8g000720	lncRNA	MtrunA17Chr8	38970431	38975044	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000730	lncRNA	MtrunA17Chr8	39159605	39160233	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000740	protein_coding	MtrunA17Chr8	39419019	39423076	-	RefSeq coding gene in the same reading frame	LOC11413792	1.00	1.00
+MtrunA17c_Chr8g000750	protein_coding	MtrunA17Chr8	39486144	39487054	+	RefSeq coding gene in the same reading frame	LOC11426572	0.82	1.00
+MtrunA17c_Chr8g000760	lncRNA	MtrunA17Chr8	40229751	40234321	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000770	lncRNA	MtrunA17Chr8	40312832	40317440	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000780	protein_coding	MtrunA17Chr8	40587914	40589040	+	RefSeq coding gene in the same reading frame	LOC112417538	1.00	1.00
+MtrunA17c_Chr8g000790	protein_coding	MtrunA17Chr8	40972473	40974871	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000800	lncRNA	MtrunA17Chr8	41000434	41008558	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000810	protein_coding	MtrunA17Chr8	41098368	41098967	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000820	protein_coding	MtrunA17Chr8	41120282	41120880	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000830	protein_coding	MtrunA17Chr8	41342918	41343217	+	RefSeq coding gene in the same reading frame	LOC120577582	1.00	1.00
+MtrunA17c_Chr8g000840	protein_coding	MtrunA17Chr8	41346691	41346990	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000850	protein_coding	MtrunA17Chr8	42059233	42061881	-	RefSeq pseudogene	LOC25501927	0.99	0.00
+MtrunA17c_Chr8g000860	protein_coding	MtrunA17Chr8	42956305	42957044	-	RefSeq non-coding gene	LOC120577293	1.00	0.00
+MtrunA17c_Chr8g000870	protein_coding	MtrunA17Chr8	43748891	43749121	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000880	lncRNA	MtrunA17Chr8	45627796	45628651	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000890	lncRNA	MtrunA17Chr8	46605762	46613915	+	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000900	protein_coding	MtrunA17Chr8	47994636	47995356	+	RefSeq coding gene in the same reading frame	LOC112417063	0.98	0.98
+MtrunA17c_Chr8g000910	protein_coding	MtrunA17Chr8	48450125	48451108	-	no RefSeq gene on this strand		0.00	0.00
+MtrunA17c_Chr8g000920	lncRNA	MtrunA17Chr8	49693669	49696734	+	RefSeq protein coding gene	LOC11406042	1.00	0.00

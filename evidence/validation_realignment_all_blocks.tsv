@@ -1,0 +1,14 @@
+# differences between v6 and each genome in all primary MAPQ-60 alignments with divergence < 0.02,
+# over target sequence that exactly one such alignment covers (organelle sequences and the masked
+# redundant contigs excluded)
+difference_class	v6_vs_published_v5	v6_vs_corrected
+deletion in v6, 1 bp	1066	600
+deletion in v6, 2-49 bp	1069	796
+deletion in v6, >= 50 bp	60	74
+insertion in v6, 1 bp	30409	2399
+insertion in v6, 2-49 bp	8277	3873
+insertion in v6, >= 50 bp	149	159
+single-base	9360	8311
+total	50390	16212
+target bases covered once	425277780	425421112
+differences per Mb	118.5	38.1

@@ -1,0 +1,16 @@
+observations with a consistent tag: 5033884; targets with placed reads: 68547 of 69197
+reads scanned: 2074971; bases: 39872065358
+
+# random control windows (20 bp between the anchors, 2963 windows): reads per window with the exact v6 sequence: median 72, 5th percentile 47, 95th 91; exact among all reads between the anchors: 0.9693
+
+# HiFi verdict per cluster
+  40736  v6
+   1900  undecided
+   1562  too few reads
+    578  neither
+    106  both
+     56  v5
+     13  not a target
+
+# clusters flagged 'too many reads' (more than 148 placed reads; median of the random control windows: 74): 177
+# repeat-model verdicts withheld because the allele is in too few of the placed reads: 65

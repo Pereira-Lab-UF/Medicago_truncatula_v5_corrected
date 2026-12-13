@@ -1,0 +1,33 @@
+# mapping and assignment (percent of 3 M read pairs), organelle read pairs (primary, and MAPQ >= 10)
+sample	genome	pairs	mapped_pct	mapq10_pct	assigned_pct	no_feature_pct	ambiguous_pct	low_mapq_pct	chloroplast_pairs	chloroplast_mapq10	mito_pairs	mito_mapq10
+root_0h_r1	v5	3000000	99.56	95.31	84.47	10.84	0.36	3.94	85	0	971	768
+root_0h_r1	corrected	3000000	99.56	95.44	85.01	10.45	0.34	3.82	85	0	954	737
+root_0h_r2	v5	3000000	99.53	96.93	86.1	10.77	0.38	2.33	102	0	1080	851
+root_0h_r2	corrected	3000000	99.53	97.04	86.66	10.35	0.35	2.22	80	0	1051	828
+root_0h_r3	v5	3000000	99.44	96.42	86.49	9.91	0.37	2.74	179	0	1557	1234
+root_0h_r3	corrected	3000000	99.44	96.54	86.97	9.58	0.35	2.62	190	0	1558	1234
+root_48h_r1	v5	3000000	99.14	97.01	87.29	9.72	0.32	1.86	191	1	618	487
+root_48h_r1	corrected	3000000	99.14	97.12	87.78	9.36	0.29	1.76	196	1	631	489
+root_48h_r2	v5	3000000	99.37	97.21	86.79	10.39	0.34	1.92	169	1	690	584
+root_48h_r2	corrected	3000000	99.37	97.32	87.36	9.96	0.3	1.81	179	1	698	568
+root_48h_r3	v5	3000000	98.66	96.36	86.8	9.6	0.31	2.0	291	4	573	460
+root_48h_r3	corrected	3000000	98.66	96.46	87.26	9.27	0.29	1.9	280	3	580	461
+shoot_48h_r1	v5	3000000	98.94	95.76	92.09	2.18	1.77	2.92	1745	0	245	168
+shoot_48h_r1	corrected	3000000	98.94	95.88	92.47	1.97	1.72	2.8	1635	0	253	177
+
+# mean over samples
+genome	mapped_pct	mapq10_pct	assigned_pct	no_feature_pct	ambiguous_pct	low_mapq_pct	chloroplast_pairs	chloroplast_mapq10	mito_pairs	mito_mapq10
+corrected	99.23	96.54	87.64	8.71	0.52	2.42	377.86	0.71	817.86	642.0
+v5	99.23	96.43	87.15	9.06	0.55	2.53	394.57	0.86	819.14	650.29
+
+# per-gene counts, root samples, corrected annotation vs r1.9 collapsed to its gene IDs (expressed: mean CPM >= 1 on either)
+group	genes	median_log2_ratio	frac_gt_1_5x	frac_gt_2x
+isoforms added	7209	-0.0064	0.0022	0.001
+merged split gene	290	0.0172	0.0172	0.0103
+model replaced	29	-0.0067	0.1034	0.069
+other change	510	-0.0056	0.002	0.002
+unchanged gene model	8422	-0.007	0.0013	0.0007
+
+# pearson r of log2(CPM+1), expressed genes	0.9966
+# new genes (from v6): 717; expressed (mean CPM >= 1) 35; share of assigned root reads 0.113%
+# DE root 48h vs 0h (padj<0.05, |log2FC|>=1): v5 (r1.9 collapsed) 1016, corrected 1009, shared 997, Jaccard 0.970, log2FC r (shared) 0.9999

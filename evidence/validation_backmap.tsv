@@ -1,0 +1,16 @@
+# r1.9 exon and CDS boundaries on the corrected genome mapped back to v5 through the edit list (edits.tsv)
+# a shift means that the feature ends inside a homopolymer or tandem repeat in which a base was inserted or
+# deleted: the edit is written at the leftmost equivalent position, the feature keeps its length and sequence,
+# and its last base maps back to the neighbouring identical base
+feature	back_mapping	features
+CDS	exact	160100
+CDS	not compared: model changed in this work (CDS re-fitted, added, or read through into the adjacent gene)	43
+CDS	start +0, end +1	12
+exon	exact	185247
+exon	not compared: model changed in this work (CDS re-fitted, added, or read through into the adjacent gene)	44
+exon	start +0, end +1	78
+exon	start +0, end +2	10
+exon	start +0, end -1	3
+exon	start -1, end +0	1
+exon	start -3, end +0	1
+exon	start -6, end +0	1

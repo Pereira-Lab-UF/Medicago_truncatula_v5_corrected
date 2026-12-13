@@ -1,0 +1,12 @@
+# Exact probes of 41 and 61 bp tiled across the four junctions of the chr4/chr8 arms (v5 arrangement: the A17
+# translocation; v6 arrangement: no translocation), and control probes: in how many the R108 assembly holds the
+# probe, and the matches per probe in the reads (minimum-maximum for the junctions, median for the controls).
+probes	number	in_the_R108_assembly	matches_CRR1954560_first_7GB_31fold	matches_CRR1954568_first_2GB_8.5fold	matches_SRR20307482_HiC_library_first_905M_reads_316fold
+control probes of 41 bp, in R108	274	274	31	10	155
+control probes of 41 bp, not in R108	326	0	26	0	113.5
+control probes of 61 bp, in R108	177	177	29	9	98
+control probes of 61 bp, not in R108	423	0	25	0	88
+v5_Chr4	19	0	0-0	0-0	208-311
+v5_Chr8	19	0	0-0	0-0	15-127
+v6_chr4	19	0	19-20	0-0	0-0
+v6_chr8	19	6	20-28	0-2	0-0

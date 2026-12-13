@@ -1,0 +1,41 @@
+decision	evidence	type	differences
+corrected	Mt4.0	SNV	533
+corrected	Mt4.0	deletion in v6	227
+corrected	Mt4.0	insertion in v6	3237
+corrected	class rule	SNV	125
+corrected	class rule	deletion in v6	10
+corrected	class rule	insertion in v6	2042
+corrected	long reads	SNV	587
+corrected	long reads	deletion in v6	25
+corrected	long reads	insertion in v6	355
+corrected	reads	SNV	1497
+corrected	reads	deletion in v6	510
+corrected	reads	insertion in v6	27250
+kept as v5	-	SNV	7607
+kept as v5	-	deletion in v6	1253
+kept as v5	-	insertion in v6	5818
+kept as v5	Mt4.0	SNV	266
+kept as v5	Mt4.0	deletion in v6	98
+kept as v5	Mt4.0	insertion in v6	293
+kept as v5	long reads	SNV	10
+kept as v5	long reads	deletion in v6	6
+kept as v5	long reads	insertion in v6	34
+kept as v5	reads	SNV	214
+kept as v5	reads	deletion in v6	123
+kept as v5	reads	insertion in v6	374
+release 1 -> release 2	candidate -> corrected	SNV	689
+release 1 -> release 2	candidate -> corrected	deletion in v6	52
+release 1 -> release 2	candidate -> corrected	insertion in v6	957
+release 1 -> release 2	candidate -> kept as v5	SNV	3644
+release 1 -> release 2	candidate -> kept as v5	deletion in v6	145
+release 1 -> release 2	candidate -> kept as v5	insertion in v6	904
+release 1 -> release 2	corrected -> corrected	SNV	663
+release 1 -> release 2	corrected -> corrected	insertion in v6	31690
+release 1 -> release 2	corrected -> kept as v5	SNV	172
+release 1 -> release 2	corrected -> kept as v5	insertion in v6	5265
+release 1 -> release 2	kept as v5 -> corrected	SNV	1390
+release 1 -> release 2	kept as v5 -> corrected	deletion in v6	720
+release 1 -> release 2	kept as v5 -> corrected	insertion in v6	237
+release 1 -> release 2	kept as v5 -> kept as v5	SNV	4281
+release 1 -> release 2	kept as v5 -> kept as v5	deletion in v6	1335
+release 1 -> release 2	kept as v5 -> kept as v5	insertion in v6	350

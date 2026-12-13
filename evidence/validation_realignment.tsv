@@ -1,0 +1,18 @@
+# differences between v6 and each genome in the strict 1:1 blocks of each alignment (primary, MAPQ 60, divergence < 0.1 %)
+difference_class	v6_vs_published_v5	v6_vs_corrected
+SNV elsewhere	5661	4822
+SNV in organelle-derived copy	845	183
+deletion in v6, 1-49 bp	2012	1302
+deletion in v6, >= 50 bp	43	47
+insertion in v6, 1-49 bp	37408	5651
+insertion in v6, >= 50 bp	134	140
+total	46103	12145
+
+# remaining differences mapped back to v5 coordinates: do they match a difference known before
+# (first-round or extended candidate, within 60 bp)? 'not matched' ones lie either outside the strict blocks
+# of the original alignment (sequence that only became alignable at < 0.1 % divergence after correction)
+# or inside them (alignment path changed)
+type	matches_known_difference	not_matched_outside_original_strict_blocks	not_matched_inside_original_strict_blocks
+DEL	1325	21	3
+INS	5652	134	5
+SNV	4760	243	2

@@ -1,0 +1,418 @@
+# RefSeq mRNAs whose CDS contains a correction of this release, or that NCBI repaired: what the corrected genome encodes
+sequence	v5_cds_start	transcript	gene	protein	product	outcome_on_the_corrected_genome	ncbi_repair
+MtrunA17Chr0c03	70295	XM_039829738.1	LOC25479986	XP_039685672.1	cellulose synthase A catalytic subunit 3 [UDP-forming]	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr1	317723	XM_039831641.1	LOC11434175	XP_039687575.1	tyrosine--tRNA ligase 2, cytoplasmic	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr1	2039542	XM_003588627.4	LOC11433346	XP_003588675.2	E3 ubiquitin-protein ligase At1g63170	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	2838044	XM_039829842.1	LOC25481945	XP_039685776.1	aberrant root formation protein 4	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr1	4192473	XM_039832404.1	LOC11422725	XP_039688338.1	beta-fructofuranosidase, insoluble isoenzyme CWINV1	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	5447975	XM_039832681.1	LOC11419174	XP_039688615.1	3-oxo-Delta(4,5)-steroid 5-beta-reductase	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	6923637	XM_039833015.1	LOC25482124	XP_039688949.1	DNA-directed RNA polymerase III subunit 2-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	8440903	XM_003589506.4	LOC11417231	XP_003589554.2	expansin-A11	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr1	11229841	XM_039833917.1	LOC11434356	XP_039689851.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	11574229	XM_039833122.1	LOC120580105	XP_039689056.1	cilia- and flagella-associated protein 251-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	11855897	XM_039830068.1	LOC25482590	XP_039686002.1	titin	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr1	13064492	XM_039832570.1	LOC25482731	XP_039688504.1	alkane hydroxylase MAH1	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr1	13096228	XM_039832683.1	LOC25482738	XP_039688617.1	alkane hydroxylase MAH1	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	14325156	XM_039834276.1	LOC25480435	XP_039690210.1	E3 ubiquitin-protein ligase KEG	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	14933015	XM_013586560.3	LOC25480955	XP_013442014.2	uncharacterized protein	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr1	15031974	XM_013611462.3	LOC11419833	XP_013466916.2	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	15417219	XM_039834451.1	LOC120580572	XP_039690385.1	pentatricopeptide repeat-containing protein At5g16860-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	15467309	XM_039834462.1	LOC25482910	XP_039690396.1	pentatricopeptide repeat-containing protein At2g25580	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr1	15477376	XM_039830181.1	LOC25482911	XP_039686115.1	acylamino-acid-releasing enzyme-like	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr1	17827691	XM_013611685.3	LOC25483041	XP_013467139.2	alpha-1,6-mannosyl-glycoprotein 2-beta-N-acetylglucosaminyltransferase	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr1	22183541	XM_039830413.1	LOC25491282	XP_039686347.1	DExH-box ATP-dependent RNA helicase DExH12	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr1	22259310	XM_039835198.1	LOC120580918	XP_039691132.1	protein SYS1 homolog	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	23728053	XM_039826573.1	LOC25483420	XP_039682507.1	probable helicase MAGATAMA 3	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	26855974	XM_013587948.3	LOC25479623	XP_013443402.3	probable L-type lectin-domain containing receptor kinase S.5	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr1	29405988	XM_013612447.3	LOC25483743	XP_013467901.2	probable fructokinase-7	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr1	30035272	XM_039830752.1	LOC25483816	XP_039686686.1	alpha carbonic anhydrase 1, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr1	31077888	XM_003590394.4	LOC11429551	XP_003590442.2	carotene epsilon-monooxygenase, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	32524358	XM_039830902.1	LOC120578273	XP_039686836.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr1	33496980	XM_013612898.3	LOC25484132	XP_013468352.2	nuclear pore complex protein NUP214	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr1	34019489	XM_013612970.3	LOC25484201	XP_013468424.2	MDIS1-interacting receptor like kinase 1	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	35440805	XM_039827562.1	LOC11421332	XP_039683496.1	equilibrative nucleotide transporter 3	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr1	36571716	XM_039831012.1	LOC25484378	XP_039686946.1	serine hydroxymethyltransferase 3, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr1	36997259	XM_013613246.3	LOC25484438	XP_013468700.2	early nodulin-75-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	39004744	XM_039831139.1	LOC25484608	XP_039687073.1	alpha-galactosidase	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	39739810	XM_003590944.4	LOC11405596	XP_003590992.2	phosphoribosylaminoimidazole carboxylase, chloroplastic	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr1	40178132	XM_039831152.1	LOC25484656	XP_039687086.1	G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	41485800	XM_039829646.1	LOC25484707	XP_039685580.1	protein AGENET DOMAIN (AGD)-CONTAINING P1	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr1	42766780	XM_024783481.2	LOC11414438	XP_024639249.1	mediator of RNA polymerase II transcription subunit 14-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	44462078	XM_024784431.2	LOC25484813	XP_024640199.1	putative disease resistance RPP13-like protein 2	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr1	44480265	XM_013613814.3	LOC25484815	XP_013469268.2	uncharacterized protein	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr1	44902332	XM_024784192.2	LOC25484872	XP_024639960.1	non-seed lectin-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	47908829	XM_024777549.2	LOC11418431	XP_024633317.1	peroxidase 12-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr1	48443296	XM_024775114.2	LOC11434291	XP_024630882.2	L-type lectin-domain containing receptor kinase S.6	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr1	48886209	XM_039831300.1	LOC25485061	XP_039687234.1	glutathione S-transferase T3	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr1	52029726	XM_013614543.3	LOC25485358	XP_013469997.2	probable E3 ubiquitin-protein ligase RHY1A	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	52860623	XM_024771501.2	LOC11421874	XP_024627269.1	putative FBD-associated F-box protein At5g56820	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr1	54174293	XM_039831492.1	LOC120579409	XP_039687426.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr1	54278972	XM_024775164.2	LOC25485564	XP_024630932.2	omega-6 fatty acid desaturase, endoplasmic reticulum isozyme 1-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr1	56624422	XM_024773393.2	LOC25485758	XP_024629161.2	phosphoglucan, water dikinase, chloroplastic-like	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	178380	XM_039830252.1	LOC25485879	XP_039686186.1	probable serine/threonine-protein kinase At1g09600	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr2	2352627	XM_039830223.1	LOC11429248	XP_039686157.1	probable sphingolipid transporter spinster homolog 2	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	4018157	XM_003593575.4	LOC11446813	XP_003593623.2	uncharacterized protein DDB_G0290301	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr2	4265206	XM_039830263.1	LOC11435299	XP_039686197.1	putative disease resistance protein RGA3	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr2	4554731	XM_003593665.4	LOC11441286	XP_003593713.3	60S ribosomal protein L2, mitochondrial	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr2	4685813	XM_039830278.1	LOC11446843	XP_039686212.1	GDSL esterase/lipase At5g45910	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	5361262	XM_013607159.3	LOC25486015	XP_013462613.2	uncharacterized protein	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr2	5609361	XM_039830416.1	LOC25486024	XP_039686350.1	GDSL esterase/lipase At1g29670	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr2	5614954	XM_039830417.1	LOC25486026	XP_039686351.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr2	6128890	XM_003593836.4	LOC11443345	XP_003593884.3	cytochrome b561, DM13 and DOMON domain-containing protein At5g54830	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr2	7521777	XM_024776879.1	LOC11439350	XP_024632647.1	pentatricopeptide repeat-containing protein At2g25580-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr2	8447434	XM_039830946.1	LOC112419280	XP_039686880.1	probable F-box protein At4g22030	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	10098104	XM_003594289.2	LOC11407179	XP_003594337.2	calcineurin B-like protein 3	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr2	10120014	XM_003594290.2	LOC11408727	XP_003594338.2	calcineurin B-like protein 3	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr2	10360583	XM_039830950.1	LOC112419329	XP_039686884.1	pre-mRNA-splicing factor RSE1-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 2 codons
+MtrunA17Chr2	14247334	XM_039830964.1	LOC25488119	XP_039686898.1	probable pectinesterase 67	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	14558283	XM_013607832.3	LOC25488166	XP_013463286.2	transcription termination factor MTERF15, mitochondrial	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr2	15601294	XM_039830970.1	LOC25488245	XP_039686904.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	16019080	XM_003594909.4	LOC11437666	XP_003594957.2	nifU-like protein 3, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr2	17087094	XM_024776965.2	LOC11441165	XP_024632733.2	putative disease resistance RPP13-like protein 1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr2	17346115	XM_039830979.1	LOC120578308	XP_039686913.1	protein FAR1-RELATED SEQUENCE 5-like	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr2	18705886	XM_024776985.2	LOC11442885	XP_024632753.2	subtilisin-like protease SBT4.3	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	19879513	XM_039830519.1	LOC11417762	XP_039686453.1	TITAN-like protein, transcript variant X1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr2	19879513	XM_039830520.1	LOC11417762	XP_039686454.1	TITAN-like protein, transcript variant X2	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr2	25287412	XM_013587811.3	LOC25479762	XP_013443265.2	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	26135597	XM_039831018.1	LOC120578341	XP_039686952.1	cytochrome c oxidase subunit 1	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr2	26685352	XM_039831029.1	LOC120578348	XP_039686963.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr2	33942488	XM_039831067.1	LOC25486940	XP_039687001.1	DNA topoisomerase 1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr2	33972131	XM_039831068.1	LOC120578384	XP_039687002.1	elongation factor G, mitochondrial	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr2	34642372	XM_024776145.2	LOC11407206	XP_024631913.2	scopoletin 8-hydroxylase	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	35459178	XM_013608883.3	LOC25487033	XP_013464337.3	kinesin-like protein KIN-14Q	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr2	36333992	XM_013608974.3	LOC25487120	XP_013464428.2	persulfide dioxygenase ETHE1 homolog, mitochondrial	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr2	37508214	XM_039830687.1	LOC11406821	XP_039686621.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr2	38990069	XM_039831097.1	LOC120578405	XP_039687031.1	putative pentatricopeptide repeat-containing protein At3g15200	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	39500938	XM_013609247.3	LOC25487343	XP_013464701.2	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr2	42748364	XM_024777448.2	LOC112419508	XP_024633216.2	pentatricopeptide repeat-containing protein At1g05750, chloroplastic-like	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr2	46041282	XM_039831123.1	LOC11413251	XP_039687057.1	protein NRT1/ PTR FAMILY 2.6-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr2	47676865	XM_003597319.4	LOC11416099	XP_003597367.2	scarecrow-like protein 33	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr2	50184459	XM_024775720.2	LOC25487936	XP_024631488.2	F-box/kelch-repeat protein At1g80440	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 2 codons
+MtrunA17Chr2	50568211	XM_039830926.1	LOC120578279	XP_039686860.1	boron transporter 4-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr2	51065086	XM_003597871.4	LOC11430702	XP_003597919.2	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr2	51765316	XM_013610186.3	LOC25488009	XP_013465640.2	4-coumarate--CoA ligase 1	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr3	90048	XM_003597951.4	LOC11416264	XP_003597999.2	UPF0301 protein MAB_4928c	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr3	2082494	XM_039832302.1	LOC25488512	XP_039688236.1	UDP-glycosyltransferase 88F5	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr3	3693173	XM_024778014.2	LOC11417419	XP_024633782.2	F-box/kelch-repeat protein At3g23880	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr3	3888844	XM_024779169.2	LOC112420326	XP_024634937.2	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	5427045	XM_039831848.1	LOC120579474	XP_039687782.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	8967976	XM_039831876.1	LOC11424688	XP_039687810.1	retrovirus-related Pol polyprotein from transposon TNT 1-94	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr3	10628295	XM_039832411.1	LOC120579716	XP_039688345.1	putative disease resistance RPP13-like protein 1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	11692289	XM_003599463.4	LOC11407266	XP_003599511.2	biogenesis of lysosome-related organelles complex 1 subunit 2	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr3	11888133	XM_039832396.1	LOC120579709	XP_039688330.1	basic leucine zipper 24-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr3	12206451	XM_039832270.1	LOC120579656	XP_039688204.1	NAD(P)H-quinone oxidoreductase subunit 2 A, chloroplastic-like	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr3	18192409	XM_024774303.1	LOC25480974	XP_024630071.1	ATP-dependent zinc metalloprotease FTSH 8, mitochondrial-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr3	18373259	XM_013604129.3	LOC25490539	XP_013459583.2	leucine-rich repeat receptor-like serine/threonine-protein kinase BAM3	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	20522068	XM_039831308.1	LOC112419836	XP_039687242.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	21307549	XM_039831970.1	LOC120579547	XP_039687904.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr3	22563999	XM_003599880.4	LOC11443511	XP_003599928.2	spermidine hydroxycinnamoyl transferase	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon; deleted 3 bases in 3 codons
+MtrunA17Chr3	23031628	XM_039831989.1	LOC112420146	XP_039687923.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	25125031	XM_039832447.1	LOC120579739	XP_039688381.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	25864855	XM_024778848.2	LOC25489074	XP_024634616.1	disease resistance protein RPM1-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 2 codons; deleted 1 base in 1 codon
+MtrunA17Chr3	28569920	XM_024778510.2	LOC25490841	XP_024634278.1	truncated lectin 2-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr3	28754658	XM_039832021.1	LOC25490868	XP_039687955.1	SMR domain-containing protein At5g58720	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	29911540	XM_024778442.2	LOC11408368	XP_024634210.2	glucan endo-1,3-beta-glucosidase 9	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr3	31355991	XM_039831340.1	LOC11438694	XP_039687274.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	31821207	XM_039831356.1	LOC120579358	XP_039687290.1	DNA-directed RNA polymerase subunit beta'	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	36480356	XM_003601066.4	LOC11415881	XP_003601114.3	inducible nitrate reductase [NADH] 2	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr3	36812392	XM_013605390.3	LOC25489411	XP_013460844.2	acetyl-CoA carboxylase 1-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr3	37359477	XM_039832072.1	LOC25489490	XP_039688006.1	probable inactive purple acid phosphatase 27	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr3	38375124	XM_003601200.4	LOC11428174	XP_003601248.1	uncharacterized protein, transcript variant X1	correction in the CDS; same protein	
+MtrunA17Chr3	38375124	XM_024778467.2	LOC11428174	XP_024634235.1	uncharacterized protein, transcript variant X2	correction in the CDS; same protein	
+MtrunA17Chr3	39115319	XM_039832075.1	LOC11438492	XP_039688009.1	neutral ceramidase 2	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr3	39312386	XM_013605634.3	LOC25491123	XP_013461088.3	linamarin synthase 1	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr3	39570292	XM_039832078.1	LOC25489600	XP_039688012.1	ATP-dependent DNA helicase homolog RECG, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 2 codons
+MtrunA17Chr3	40092978	XM_003601413.4	LOC11429051	XP_003601461.2	serine/threonine-protein kinase WNK8-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr3	42126277	XM_024778989.2	LOC11446406	XP_024634757.1	small ribosomal subunit biogenesis GTPase RsgA 1, mitochondrial-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr3	42131219	XM_003601758.4	LOC11446407	XP_003601806.3	nuclear pore complex protein NUP54	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr3	43327017	XM_003601977.4	LOC11414801	XP_003602025.3	long chain acyl-CoA synthetase 9, chloroplastic	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr3	43387265	XM_039832086.1	LOC11427808	XP_039688020.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr3	44125246	XM_039831655.1	LOC25489743	XP_039687589.1	probable cyclic nucleotide-gated ion channel 16	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr3	44890634	XM_039832092.1	LOC112420249	XP_039688026.1	uncharacterized protein	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr3	46406508	XM_013606058.3	LOC25489830	XP_013461512.2	RING-H2 finger protein ATL74-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr3	46706128	XM_003602425.4	LOC11428224	XP_003602473.3	protein CPR-5	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr3	47379180	XM_039832100.1	LOC11430439	XP_039688034.1	phosphatidylinositol 4-kinase beta 1-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr3	47470667	XM_003602571.4	LOC11424991	XP_003602619.2	ABC transporter I family member 10	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr3	47767510	XM_003602622.4	LOC11434537	XP_003602670.2	amino acid permease 4	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr3	47791370	XM_024778004.2	LOC11424009	XP_024633772.1	beta-galactosidase 10	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr3	48863232	XM_003602747.3	LOC11431176	XP_003602795.2	squamosa promoter-binding-like protein 13A	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr3	50006625	XM_024777732.2	LOC11425723	XP_024633500.2	serpin-ZX	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr3	50547620	XM_039832107.1	LOC120579621	XP_039688041.1	uncharacterized protein	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr3	51841225	XM_024779263.2	LOC11435403	XP_024635031.1	thermospermine synthase ACAULIS5-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr3	52795403	XM_003603317.4	LOC11436050	XP_003603365.2	PX domain-containing protein EREL1-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr3	52986226	XM_003603360.3	LOC11428823	XP_003603408.2	ethylene-responsive transcription factor SHINE 2-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr3	53952649	XM_039832115.1	LOC120579623	XP_039688049.1	protein MAINTENANCE OF MERISTEMS-like	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr3	54589737	XM_024779455.2	LOC112420391	XP_024635223.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr3	58582565	XM_013606897.3	LOC25490340	XP_013462351.2	myb-related protein Zm38-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr3	58613655	XM_024779110.2	LOC11421536	XP_024634878.2	serine/threonine-protein kinase BRI1-like 2	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr4	204034	XM_039833554.1	LOC25491159	XP_039689488.1	eukaryotic translation initiation factor 5B	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	523180	XM_024781181.2	LOC112416088	XP_024636949.2	protein TIC 214	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	530401	XM_024781180.2	LOC112421072	XP_024636948.2	NAD(P)H-quinone oxidoreductase subunit 1, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 2 codons
+MtrunA17Chr4	2111206	XM_039833679.1	LOC120580202	XP_039689613.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	2364859	XM_039833717.1	LOC11424777	XP_039689651.1	PTI1-like tyrosine-protein kinase At3g15890	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr4	3618100	XM_024774501.2	LOC25480458	XP_024630269.2	putative Peroxidase 48	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	3814831	XM_039833822.1	LOC25491412	XP_039689756.1	glutathione S-transferase T2	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	5227613	XM_039832569.1	LOC120579859	XP_039688503.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	7042960	XM_024781222.2	LOC11412606	XP_024636990.1	disease resistance protein CHL1-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	7158221	XM_024780385.2	LOC11417913	XP_024636153.2	TMV resistance protein N	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	8195098	XM_003604965.4	LOC11414313	XP_003605013.3	protein EMSY-LIKE 3	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr4	9890011	XM_039832601.1	LOC25491671	XP_039688535.1	heat shock cognate 70 kDa protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	12568580	NM_001378589.1	LOC116656607	NP_001365518.1	uS2 ribosome protein	repaired by NCBI; still needs the repair on the corrected genome	The RefSeq transcript has 2 substitutions, 1 frameshift, 1 non-frameshifting indel compared to this genomic sequence
+MtrunA17Chr4	12596887	XM_039833565.1	LOC120580178	XP_039689499.1	cytochrome b6-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	12635059	XM_039833043.1	LOC120580074	XP_039688977.1	NAD(P)H-quinone oxidoreductase subunit H, chloroplastic-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	12654829	XM_039833041.1	LOC120580072	XP_039688975.1	ATP synthase subunit beta, chloroplastic-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	12673186	XM_039833040.1	LOC120580070	XP_039688974.1	photosystem II CP43 reaction center protein-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	12702559	XM_039833038.1	LOC120580068	XP_039688972.1	acetyl-coenzyme A carboxylase carboxyl transferase subunit beta, chloroplastic-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr4	12728713	XM_039832635.1	LOC11441954	XP_039688569.1	ATP-dependent Clp protease proteolytic subunit	repaired by NCBI; still needs the repair on the corrected genome	inserted 4 bases in 3 codons
+MtrunA17Chr4	14527534	XM_039832858.1	LOC120580007	XP_039688792.1	3-methyl-2-oxobutanoate hydroxymethyltransferase 1, mitochondrial-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	14934975	XM_039832650.1	LOC11445049	XP_039688584.1	protein OBERON 4	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	15342765	XM_013600026.3	LOC25491977	XP_013455480.3	receptor-like protein EIX2	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr4	17397002	XM_039833885.1	LOC25487303	XP_039689819.1	putative pentatricopeptide repeat-containing protein At3g15200	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr4	25135105	XM_024780521.2	LOC11444658	XP_024636289.2	protein Ycf2	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	25976847	XM_039833766.1	LOC25492156	XP_039689700.1	DEAD-box ATP-dependent RNA helicase 38	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr4	27298667	XM_039832733.1	LOC11444110	XP_039688667.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	29237504	XM_013600483.3	LOC25492383	XP_013455937.2	putative carboxypeptidase C	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	29845224	XM_024781535.2	LOC11412066	XP_024637303.1	protein CNGC15b-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	30684939	XM_013600585.3	LOC25494427	XP_013456039.2	adenosine kinase 2	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr4	35239263	XM_039833974.1	LOC11440200	XP_039689908.1	fructose-bisphosphate aldolase 1, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr4	35818110	XM_039832761.1	LOC25492772	XP_039688695.1	synaptotagmin-2	repaired by NCBI; still needs the repair on the corrected genome	inserted 3 bases in 2 codons
+MtrunA17Chr4	38274839	XM_013601211.3	LOC25492904	XP_013456665.2	switch 2	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr4	38541457	XM_003607479.4	LOC11439259	XP_003607527.3	optic atrophy 3 protein homolog	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	39642701	XM_024781966.2	LOC25492951	XP_024637734.2	protein NAP1	repaired by NCBI; still needs the repair on the corrected genome	inserted 3 bases in 2 codons; deleted 1 base in 1 codon
+MtrunA17Chr4	39745986	XM_003607698.4	LOC11439853	XP_003607746.3	transcription factor CSA	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	41340924	XM_024781838.2	LOC25494451	XP_024637606.1	scopoletin glucosyltransferase-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 2 codons
+MtrunA17Chr4	42425144	XM_003608078.4	LOC11444093	XP_003608126.3	formin-like protein 2	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr4	43043606	XM_039833000.1	LOC25493109	XP_039688934.1	polyubiquitin-A-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	44882374	XM_024780721.2	LOC112420914	XP_024636489.1	class I heat shock protein-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	45542411	XM_013601762.3	LOC25493293	XP_013457216.2	15-cis-phytoene desaturase, chloroplastic/chromoplastic	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	45612432	XM_013601770.3	LOC25493300	XP_013457224.2	tRNA (guanine(10)-N2)-methyltransferase homolog	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr4	45712686	XM_024783030.2	LOC112421393	XP_024638798.2	protein RDM16	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr4	46008470	XM_039832782.1	LOC25493362	XP_039688716.1	7-dehydrocholesterol reductase	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr4	46228316	XM_024782086.2	LOC25493390	XP_024637854.2	probable starch synthase 4, chloroplastic/amyloplastic	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr4	46374026	XM_003608444.4	LOC11411851	XP_003608492.2	3-oxoacyl-[acyl-carrier-protein] synthase I, chloroplastic	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr4	47466572	XM_039832790.1	LOC25493511	XP_039688724.1	probable receptor-like protein kinase At2g23200	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr4	47900177	XM_003608477.4	LOC11407259	XP_003608525.2	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	48324919	XM_024780739.1	LOC11408428	XP_024636507.1	probable hexokinase-like 2 protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr4	50254989	XM_039832796.1	LOC11415626	XP_039688730.1	arginine--tRNA ligase, cytoplasmic	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr4	50473885	XM_039832798.1	LOC25493643	XP_039688732.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr4	51008262	XM_003608840.4	LOC11415643	XP_003608888.3	uncharacterized protein slr0889	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr4	52398799	XM_013602405.3	LOC25493795	XP_013457859.2	HIPL1 protein	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 2 bases in 1 codon
+MtrunA17Chr4	53900057	XM_039832810.1	LOC11441158	XP_039688744.1	protein STRICTOSIDINE SYNTHASE-LIKE 12	repaired by NCBI; still needs the repair on the corrected genome	inserted 4 bases in 3 codons
+MtrunA17Chr4	54360795	XM_039833512.1	LOC25481544	XP_039689446.1	transcription initiation factor TFIID subunit 2	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr4	55754588	XM_024781106.2	LOC11444960	XP_024636874.2	CCR4-NOT transcription complex subunit 10	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr4	55765000	XM_003609358.4	LOC11440673	XP_003609406.3	36.4 kDa proline-rich protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	56099487	XM_039832818.1	LOC11438182	XP_039688752.1	heparanase-like protein 3	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	56137379	XM_039832819.1	LOC120579989	XP_039688753.1	protein MAIN-LIKE 1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	56554101	XM_024780997.2	LOC25493978	XP_024636765.2	WD repeat-containing protein 76	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr4	56677166	XM_013602704.3	LOC25493995	XP_013458158.2	heavy metal-associated isoprenylated plant protein 32	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	56852801	XM_013602728.3	LOC25494017	XP_013458182.2	endo-1,3;1,4-beta-D-glucanase, transcript variant X1	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr4	56852801	XM_013602730.3	LOC25494017	XP_013458184.2	endo-1,3;1,4-beta-D-glucanase, transcript variant X2	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr4	56991729	XM_039832822.1	LOC25494038	XP_039688756.1	F-box/kelch-repeat protein At3g06240	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr4	57479408	XM_039833973.1	LOC11418284	XP_039689907.1	putative disease resistance protein RGA3	repaired by NCBI; still needs the repair on the corrected genome	inserted 3 bases in 2 codons; deleted 2 bases in 1 codon
+MtrunA17Chr4	58868235	XM_013602875.3	LOC25494130	XP_013458329.2	transcription initiation factor TFIID subunit 9	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	58896751	XM_013602880.3	LOC25494134	XP_013458334.2	transcription factor MYB108	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr4	59166142	XM_039833440.1	LOC120580155	XP_039689374.1	pleiotropic drug resistance protein 3-like	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr4	59175799	XM_003609818.3	LOC11419567	XP_003609866.3	pentatricopeptide repeat-containing protein At3g06430, chloroplastic	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	60364746	XM_013602997.3	LOC25494206	XP_013458451.2	uncharacterized protein	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr4	60450544	XM_039832830.1	LOC25494213	XP_039688764.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	60525062	XM_024780828.2	LOC112420966	XP_024636596.2	protein FAR1-RELATED SEQUENCE 5-like	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	60784310	XM_003609955.4	LOC11424668	XP_003610003.2	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	61269523	XM_003610038.4	LOC11423898	XP_003610086.3	lysine--tRNA ligase	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 1 base in 1 codon
+MtrunA17Chr4	61664739	XM_003610104.4	LOC11424731	XP_003610152.3	probable xyloglucan endotransglucosylase/hydrolase protein 23	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr4	61842179	XM_003610145.4	LOC11418668	XP_003610193.3	probable receptor-like serine/threonine-protein kinase At5g57670	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr4	62479326	XM_024780843.2	LOC11431083	XP_024636611.1	serine protease SPPA, chloroplastic-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr4	63328141	XM_039833759.1	LOC11437886	XP_039689693.1	calcium-dependent protein kinase 2	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr4	63599210	XM_003610424.4	LOC11446419	XP_003610472.2	calcium permeable stress-gated cation channel 1	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 2 bases in 1 codon
+MtrunA17Chr4	64076703	XM_003610521.3	LOC11441080	XP_003610569.3	F-box/LRR-repeat protein 2	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr4	64302993	XM_013603208.3	LOC25494326	XP_013458662.2	acetyl-CoA acetyltransferase, cytosolic 1	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr4	64388505	XM_013603227.3	LOC25494344	XP_013458681.2	ATP-dependent 6-phosphofructokinase 2	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr4	64665689	XM_039833669.1	LOC25494381	XP_039689603.1	DExH-box ATP-dependent RNA helicase DExH7, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	inserted 4 bases in 4 codons
+MtrunA17Chr4	64708278	XM_039833881.1	LOC25494382	XP_039689815.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr5	3132815	XM_003611122.3	LOC11427071	XP_003611170.2	phospholipase D gamma 1	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr5	3579281	XM_024783570.2	LOC11436826	XP_024639338.1	stress-induced-phosphoprotein 1-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr5	6104017	XM_024783329.2	LOC11415502	XP_024639097.1	histone-lysine N-methyltransferase CLF-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr5	7788302	XM_003611964.3	LOC11426441	XP_003612012.2	epoxide hydrolase 4	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr5	8211129	XM_003612052.4	LOC11412171	XP_003612100.2	probable ubiquitin-conjugating enzyme E2 16	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr5	8431497	XM_003612087.4	LOC11420537	XP_003612135.2	probable LRR receptor-like serine/threonine-protein kinase At4g36180	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr5	8500863	XM_024784701.1	LOC112422005	XP_024640469.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr5	10291014	XM_024784441.2	LOC11407383	XP_024640209.1	phosphoribosylamine--glycine ligase	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr5	11977301	XM_039834643.1	LOC112422027	XP_039690577.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr5	12056015	XM_039834644.1	LOC112421869	XP_039690578.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	12520088	XM_024783241.2	LOC11424831	XP_024639009.1	mitogen-activated protein kinase kinase 10	repaired by NCBI; still needs the repair on the corrected genome	deleted 4 bases in 2 codons
+MtrunA17Chr5	14438157	XM_024783423.2	LOC11408630	XP_024639191.1	cysteine-rich receptor-like protein kinase 2	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr5	16147483	XM_003613437.4	LOC11407613	XP_003613485.3	phospholipid-transporting ATPase 3	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr5	17531936	XM_039834654.1	LOC11417557	XP_039690588.1	cullin-3B	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr5	19818943	XM_039834551.1	LOC11423429	XP_039690485.1	probable fatty acyl-CoA reductase 4	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr5	20305181	XM_039834669.1	LOC120580640	XP_039690603.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	20674202	XM_039834384.1	LOC120580561	XP_039690318.1	uncharacterized protein, transcript variant X1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	20674202	XM_039834385.1	LOC120580561	XP_039690319.1	uncharacterized protein, transcript variant X2	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	22690637	XM_024784619.2	LOC25494728	XP_024640387.1	pentatricopeptide repeat-containing protein At5g65570-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr5	23327698	XM_039834054.1	LOC120580469	XP_039689988.1	acetyl-coenzyme A carboxylase carboxyl transferase subunit beta, chloroplastic	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	23902543	XM_024774622.2	LOC25480042	XP_024630390.2	protein Ycf2	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr5	23925444	XM_039834535.1	LOC120580582	XP_039690469.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	24532501	XM_024784843.1	LOC112422097	XP_024640611.1	E3 ubiquitin-protein ligase complex slx8-rfp subunit slx8-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr5	25811822	XM_024784869.1	LOC112422117	XP_024640637.1	peroxidase 2-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 3 bases in 2 codons
+MtrunA17Chr5	27096014	XM_024783716.2	LOC11427330	XP_024639484.2	leucine-rich repeat receptor-like serine/threonine-protein kinase BAM3	repaired by NCBI; still needs the repair on the corrected genome	inserted 3 bases in 2 codons
+MtrunA17Chr5	29061058	XM_003615210.4	LOC11435498	XP_003615258.2	chaperone protein DnaJ	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr5	30325147	XM_024784919.2	LOC11416498	XP_024640687.1	pentatricopeptide repeat-containing protein At3g57430, chloroplastic-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr5	32688173	XM_024783498.2	LOC11409595	XP_024639266.2	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr5	32797620	XM_024783560.2	LOC112421800	XP_024639328.2	exocyst complex component EXO70B1, transcript variant X1	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr5	32797620	XM_024783561.2	LOC112421800	XP_024639329.2	exocyst complex component EXO70B1, transcript variant X2	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr5	33082198	XM_039834732.1	LOC112416073	XP_039690666.1	ATP-dependent zinc metalloprotease FtsH-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr5	33937728	XM_039834734.1	LOC11430064	XP_039690668.1	uncharacterized ATP-dependent helicase C29A10.10c-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr5	34397605	XM_024784446.2	LOC11426681	XP_024640214.1	probable dolichyl pyrophosphate Glc1Man9GlcNAc2 alpha-1,3-glucosyltransferase	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr5	35023580	XM_024784970.2	LOC11430111	XP_024640738.2	transcription factor MYB114	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr5	35055822	XM_039834743.1	LOC11425986	XP_039690677.1	transcription factor MYB75	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr5	37094286	XM_039834754.1	LOC112422174	XP_039690688.1	protein FAR1-RELATED SEQUENCE 5-like	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	37319792	XM_039834294.1	LOC11419949	XP_039690228.1	uncharacterized protein	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr5	37470544	XM_003616717.4	LOC11424022	XP_003616765.2	acanthoscurrin-2	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr5	38201858	XM_039834759.1	LOC120580693	XP_039690693.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	39946607	XM_003617173.4	LOC11432339	XP_003617221.2	pre-rRNA-processing protein las1	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr5	42255479	XM_024783246.2	LOC11433054	XP_024639014.2	syntaxin-51, transcript variant X1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	42257342	XM_003617611.4	LOC11433054	XP_003617659.2	syntaxin-51, transcript variant X3	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	42257342	XM_024783247.2	LOC11433054	XP_024639015.2	syntaxin-51, transcript variant X2	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr5	43159977	XM_039834773.1	LOC11427401	XP_039690707.1	sugar transport protein 12	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr5	44195548	XM_039834063.1	LOC11430229	XP_039689997.1	F-box protein FBW2-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr6	393143	XM_013595297.2	LOC25495129	XP_013450751.2	pentatricopeptide repeat-containing protein At1g79490, mitochondrial-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr6	413058	XM_039835288.1	LOC25495133	XP_039691222.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr6	1098295	XM_039835298.1	LOC120580945	XP_039691232.1	probable inositol transporter 2	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr6	1636817	XM_013595370.3	LOC25495188	XP_013450824.2	homeobox-leucine zipper protein HAT5	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr6	2521820	XM_039826662.1	LOC11424104	XP_039682596.1	ABC transporter B family member 15	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 2 codons
+MtrunA17Chr6	3896038	XM_003618489.4	LOC11412298	XP_003618537.2	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 2 codons
+MtrunA17Chr6	3953825	XM_003618502.4	LOC11422070	XP_003618550.2	ribosomal protein S1, mitochondrial, transcript variant X1	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr6	3953825	XM_024786661.2	LOC11422070	XP_024642429.2	ribosomal protein S1, mitochondrial, transcript variant X2	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr6	4910392	XM_013595560.3	LOC25495345	XP_013451014.3	magnesium-chelatase 67 kDa subunit, transcript variant X1	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr6	6509974	XM_024786340.1	LOC25495554	XP_024642108.1	probable endo-1,3(4)-beta-glucanase ARB_01444	repaired by NCBI; still needs the repair on the corrected genome	inserted 4 bases in 2 codons
+MtrunA17Chr6	7082853	XM_039826663.1	LOC120575874	XP_039682597.1	cytochrome c biogenesis CcmF C-terminal-like mitochondrial protein	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr6	10136711	XM_039826905.1	LOC25495827	XP_039682839.1	cationic amino acid transporter 2, vacuolar	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr6	10921430	XM_024786379.2	LOC25495886	XP_024642147.2	protein BREAST CANCER SUSCEPTIBILITY 2 homolog A-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr6	11046351	XM_024785443.2	LOC25495898	XP_024641211.2	17.3 kDa class II heat shock protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr6	11741015	XM_024786383.2	LOC25495984	XP_024642151.2	heat shock cognate 70 kDa protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr6	11846342	XM_039826912.1	LOC25481612	XP_039682846.1	putative heat shock 70 kDa protein 7	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr6	15234993	XM_039835256.1	LOC120580928	XP_039691190.1	NAD(P)H-quinone oxidoreductase subunit 5, chloroplastic-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 2 codons
+MtrunA17Chr6	15421337	XM_039826942.1	LOC25496270	XP_039682876.1	polyadenylate-binding protein 2	repaired by NCBI; still needs the repair on the corrected genome	inserted 14 bases in 11 codons; deleted 1 base in 1 codon
+MtrunA17Chr6	15436849	XM_039826944.1	LOC120575995	XP_039682878.1	DEAD-box ATP-dependent RNA helicase 39	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr6	15915462	XM_039834977.1	LOC120580831	XP_039690911.1	ATP synthase protein MI25	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr6	19486915	XM_003619324.4	LOC11439700	XP_003619372.2	heavy metal-associated isoprenylated plant protein 39	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr6	19647634	XM_024785707.2	LOC11437718	XP_024641475.2	methyl-CpG-binding domain-containing protein 11-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon; deleted 2 bases in 1 codon
+MtrunA17Chr6	20458816	XM_039835001.1	LOC25496379	XP_039690935.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr6	21646566	XM_039826991.1	LOC25496349	XP_039682925.1	adenylate isopentenyltransferase 5, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr6	21690153	XM_013596656.2	LOC25496348	XP_013452110.2	adenylate isopentenyltransferase 5, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr6	25926280	XM_039835248.1	LOC25481803	XP_039691182.1	pentatricopeptide repeat-containing protein At1g12620	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr6	26556597	XM_039827040.1	LOC25480001	XP_039682974.1	pentatricopeptide repeat-containing protein At1g62914, mitochondrial	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr6	29152763	XM_024785722.2	LOC25497177	XP_024641490.2	cysteine-rich receptor-like protein kinase 10	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr6	29387797	XM_013597029.3	LOC25497164	XP_013452483.3	F-box/kelch-repeat protein At3g06240	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr6	30640618	XM_024786241.2	LOC11422346	XP_024642009.1	polyubiquitin-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr6	31920845	XM_003619664.4	LOC11410484	XP_003619712.2	(3S,6E)-nerolidol synthase 1	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr6	33878432	XM_039835258.1	LOC11427844	XP_039691192.1	pentatricopeptide repeat-containing protein At1g05600-like	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr6	35562841	XM_039835089.1	LOC120580881	XP_039691023.1	putative cyclic nucleotide-gated ion channel 19	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr6	36454737	XM_039826683.1	LOC11420208	XP_039682617.1	pentatricopeptide repeat-containing protein At1g62670, mitochondrial	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr6	39088301	XM_024786242.2	LOC25496847	XP_024642010.2	putative disease resistance RPP13-like protein 1	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr6	40171676	XM_013597640.3	LOC25496924	XP_013453094.1	heat stress transcription factor C-1	correction in the CDS; same protein	
+MtrunA17Chr6	40782946	XM_024786136.2	LOC11427580	XP_024641904.2	cycloartenol synthase-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr6	42325340	XM_024785882.2	LOC11428979	XP_024641650.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr6	42365238	XM_039827131.1	LOC25480865	XP_039683065.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr6	42562051	XM_039835075.1	LOC11426969	XP_039691009.1	probable cation transporter HKT6, transcript variant X1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr6	42592043	XM_024786617.2	LOC25497019	XP_024642385.2	sodium transporter HKT1-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr6	42645467	XM_024785691.2	LOC25497022	XP_024641459.2	sodium transporter HKT1	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr7	176267	XM_039827491.1	LOC11431713	XP_039683425.1	uncharacterized protein At2g33490-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr7	647357	XM_039828215.1	LOC112416340	XP_039684149.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	1376203	XM_039827397.1	LOC25497411	XP_039683331.1	heat shock cognate 70 kDa protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr7	2568983	XM_024770295.2	LOC11406979	XP_024626063.2	MDIS1-interacting receptor like kinase 2	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr7	4888008	XM_024770264.2	LOC25497556	XP_024626032.2	receptor-like protein kinase FERONIA	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr7	6265235	XM_039828246.1	LOC25497644	XP_039684180.1	S-adenosylmethionine decarboxylase proenzyme-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr7	6803017	XM_013592305.3	LOC25497681	XP_013447759.2	protein trichome birefringence-like 19	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr7	7364304	XM_039828053.1	LOC120577104	XP_039683987.1	NAD(P)H-quinone oxidoreductase subunit 6, chloroplastic	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	9701294	XM_039827825.1	LOC25499840	XP_039683759.1	homeobox-leucine zipper protein HDG11	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr7	13167094	XM_039827846.1	LOC112416252	XP_039683780.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr7	13219873	XM_039827849.1	LOC120576968	XP_039683783.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	16538786	XM_039827872.1	LOC120576992	XP_039683806.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr7	19057862	XM_039827307.1	LOC120576808	XP_039683241.1	plasmodesmata-located protein 8, transcript variant X1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	19057862	XM_039827308.1	LOC120576808	XP_039683242.1	plasmodesmata-located protein 8, transcript variant X2	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	19263458	XM_039827888.1	LOC112420119	XP_039683822.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 3 bases in 2 codons
+MtrunA17Chr7	20919469	XM_039827902.1	LOC120577014	XP_039683836.1	cytochrome c oxidase subunit 1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	21548654	XM_013592866.3	LOC25499844	XP_013448320.2	probable plastid-lipid-associated protein 11, chloroplastic	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr7	22897015	XM_013592911.3	LOC25499886	XP_013448365.3	MDIS1-interacting receptor like kinase 2	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr7	27256070	XM_039827495.1	LOC25498399	XP_039683429.1	probable terpene synthase 2	repaired by NCBI; still needs the repair on the corrected genome	inserted 3 bases in 3 codons
+MtrunA17Chr7	29967587	XM_039827959.1	LOC120577053	XP_039683893.1	protein NRT1/ PTR FAMILY 2.8	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	30950479	XM_039827965.1	LOC120577059	XP_039683899.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	31298856	XM_013593660.3	LOC25498726	XP_013449114.2	pentatricopeptide repeat-containing protein At3g09060	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr7	32627258	XM_003623330.4	LOC11405985	XP_003623378.3	NAC domain-containing protein 83	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr7	32847668	XM_013593747.2	LOC25499962	XP_013449201.2	soyasapogenol B glucuronide galactosyltransferase	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr7	33605913	XM_024769611.2	LOC11433124	XP_024625379.2	diaminopimelate epimerase, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr7	34918731	XM_013593847.3	LOC25498875	XP_013449301.2	ankyrin repeat and zinc finger domain-containing protein 1	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 2 bases in 1 codon
+MtrunA17Chr7	34967969	XM_039828301.1	LOC25498877	XP_039684235.1	DExH-box ATP-dependent RNA helicase DExH17	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	35119164	XM_003623747.4	LOC11428724	XP_003623795.3	phosphopantothenoylcysteine decarboxylase	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr7	35596635	XM_024770514.1	LOC112416511	XP_024626282.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr7	35674104	XM_039828142.1	LOC11427502	XP_039684076.1	DEAD-box ATP-dependent RNA helicase 8, transcript variant X4	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr7	35711377	XM_024771246.2	LOC112416762	XP_024627014.1	transcription factor bHLH93-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr7	35775275	XM_003623870.4	LOC11438366	XP_003623918.3	kiwellin-1	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr7	36023469	XM_003623915.4	LOC11442155	XP_003623963.3	mediator of RNA polymerase II transcription subunit 12	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	
+MtrunA17Chr7	36850999	XM_003624056.4	LOC11416905	XP_003624104.3	subtilisin-like protease SBT3	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr7	38618006	XM_024769499.2	LOC112416265	XP_024625267.2	protein MAIN-LIKE 1	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr7	40803712	XM_039827995.1	LOC11426983	XP_039683929.1	transcription elongation factor SPT6 homolog	repaired by NCBI; still needs the repair on the corrected genome	inserted 4 bases in 2 codons
+MtrunA17Chr7	40847724	XM_003624746.4	LOC11443010	XP_003624794.2	COP9 signalosome complex subunit 2	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr7	40953379	XM_039827419.1	LOC120576852	XP_039683353.1	alpha-L-arabinofuranosidase 1-like	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr7	41124604	XM_039828296.1	LOC11427547	XP_039684230.1	probable vacuolar amino acid transporter YPQ2	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr7	41309360	XM_024771559.2	LOC11415018	XP_024627327.2	protein sym-1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	42281965	XM_039828005.1	LOC11427817	XP_039683939.1	early nodulin-like protein 1	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr7	44044183	XM_003625239.3	LOC11443480	XP_003625287.2	pre-mRNA-splicing factor cwf22	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr7	45420638	XM_039827577.1	LOC25499201	XP_039683511.1	phospholipase A1-Igamma2, chloroplastic	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr7	45487778	XM_013594387.3	LOC25499208	XP_013449841.2	histone H1	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	45692449	XM_039827579.1	LOC120576912	XP_039683513.1	putative F-box protein At1g65770	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr7	46071747	XM_039828153.1	LOC11443489	XP_039684087.1	protein NRT1/ PTR FAMILY 5.3	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr7	48040208	XM_039827391.1	LOC112416725	XP_039683325.1	putative ATP synthase protein YMF19	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	50578905	XM_024771087.2	LOC25499532	XP_024626855.2	pentatricopeptide repeat-containing protein At5g06540	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr7	52348110	XM_024771349.2	LOC11426631	XP_024627117.2	acyl transferase 4	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr7	52527473	XM_003626050.3	LOC11426638	XP_003626098.2	putative expansin-A17	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr7	53198537	XM_024771108.2	LOC112416745	XP_024626876.2	protein FAR1-RELATED SEQUENCE 5-like	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr7	54000613	XM_003626279.4	LOC11430562	XP_003626327.2	phosphoglycerate mutase-like protein AT74H	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr7	55218101	XM_039827294.1	LOC120576801	XP_039683228.1	DNA-directed RNA polymerase subunit beta''-like	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	1511865	XM_039829569.1	LOC25480621	XP_039685503.1	7-deoxyloganetin glucosyltransferase	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr8	2448592	XM_024773356.2	LOC25500208	XP_024629124.1	putative rRNA methyltransferase YqxC	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr8	2750652	XM_024772379.2	LOC11434485	XP_024628147.2	peptidyl-prolyl cis-trans isomerase FKBP62	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	4867997	XM_039828751.1	LOC25500367	XP_039684685.1	putative leucine-rich repeat receptor-like serine/threonine-protein kinase At2g19230	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr8	5119122	XM_013588804.3	LOC25500396	XP_013444258.2	dentin sialophosphoprotein	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 2 bases in 1 codon
+MtrunA17Chr8	6405355	XM_003627141.4	LOC11418914	XP_003627189.2	linoleate 9S-lipoxygenase	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon; deleted 1 base in 1 codon
+MtrunA17Chr8	6662520	XM_003627181.4	LOC11419912	XP_003627229.3	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr8	6699887	XM_013588948.3	LOC11429454	XP_013444402.2	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 3 bases in 2 codons; deleted 1 base in 1 codon
+MtrunA17Chr8	7052102	XM_024773340.2	LOC11419914	XP_024629108.2	developmentally-regulated G-protein 2	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr8	8901817	XM_024771740.2	LOC25500615	XP_024627508.2	vacuolar protein sorting-associated protein 8 homolog	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr8	10871427	XM_013589304.3	LOC25500810	XP_013444758.2	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr8	11864825	XM_039829603.1	LOC25500927	XP_039685537.1	LIM domain-containing protein PLIM2c	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	12232202	XM_039829001.1	LOC25502326	XP_039684935.1	disease resistance protein RUN1	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	13738631	XM_013589565.3	LOC25501020	XP_013445019.2	uncharacterized protein	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon; deleted 2 bases in 1 codon
+MtrunA17Chr8	14036966	XM_024772882.2	LOC11443434	XP_024628650.2	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	14826934	XM_024772672.2	LOC11445115	XP_024628440.2	DNA-directed RNA polymerase V subunit 1	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr8	18344522	XM_039828383.1	LOC120577280	XP_039684317.1	glucose-6-phosphate 1-dehydrogenase, chloroplastic-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr8	19664395	XM_013589672.3	LOC25502333	XP_013445126.2	G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	19904333	XM_024771711.2	LOC11411843	XP_024627479.2	G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr8	19908291	XM_039829038.1	LOC11426177	XP_039684972.1	G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	19994637	XM_039829039.1	LOC11413393	XP_039684973.1	G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr8	20041735	XM_039829040.1	LOC11409308	XP_039684974.1	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	20080877	XM_024771705.2	LOC11407263	XP_024627473.2	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr8	22968917	XM_039829055.1	LOC25493504	XP_039684989.1	F-box protein At4g02760	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	23271235	XM_039828672.1	LOC112417241	XP_039684606.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr8	29652787	XM_039829114.1	LOC120577537	XP_039685048.1	uncharacterized protein	correction in the CDS; the model loses its reading frame (it was fitted around the error)	
+MtrunA17Chr8	31084404	XM_039829294.1	LOC25501422	XP_039685228.1	caffeic acid 3-O-methyltransferase	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr8	31100808	XM_039829131.1	LOC25501425	XP_039685065.1	anthranilate N-methyltransferase	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr8	31631308	XM_013590690.3	LOC25501452	XP_013446144.2	peroxiredoxin-like 2A	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	32439442	XM_024772044.2	LOC11440509	XP_024627812.1	protein RRC1-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 1 codon
+MtrunA17Chr8	32451953	XM_003628902.4	LOC11418543	XP_003628950.3	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr8	33877597	XM_024773070.2	LOC11444857	XP_024628838.2	protein STRICTOSIDINE SYNTHASE-LIKE 6-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr8	35268108	XM_013590943.3	LOC25501631	XP_013446397.2	histone H1-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr8	35704276	XM_039829364.1	LOC120577635	XP_039685298.1	RNA polymerase I termination factor-like	repaired by NCBI; still needs the repair on the corrected genome	deleted 3 bases in 2 codons
+MtrunA17Chr8	36245198	XM_039829157.1	LOC25502891	XP_039685091.1	polyubiquitin 11	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	38210964	XM_024773825.2	LOC25501683	XP_024629593.2	DEAD-box ATP-dependent RNA helicase 1	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr8	41799509	XM_024772468.2	LOC25501891	XP_024628236.1	monoacylglycerol lipase ABHD6-like	repaired by NCBI; still needs the repair on the corrected genome	inserted 2 bases in 1 codon
+MtrunA17Chr8	42169201	XM_039829360.1	LOC11442350	XP_039685294.1	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase 1, transcript variant X1	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr8	42512165	XM_024773555.2	LOC11432177	XP_024629323.2	60S ribosomal protein L6-3	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr8	44490498	XM_003630505.4	LOC11442682	XP_003630553.1	uncharacterized protein DDB_G0283697	correction in the CDS; same protein	
+MtrunA17Chr8	44835855	XM_013591550.2	LOC25502025	XP_013447004.1	general transcription factor IIE subunit 2	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	deleted 1 base in 1 codon
+MtrunA17Chr8	45942631	XM_039828685.1	LOC25502159	XP_039684619.1	COP1-interactive protein 1	repaired by NCBI; still needs the repair on the corrected genome	deleted 2 bases in 2 codons
+MtrunA17Chr8	46640645	XM_003630554.4	LOC11439424	XP_003630602.2	pollen receptor-like kinase 1	repaired by NCBI; still needs the repair on the corrected genome	deleted 1 base in 1 codon
+MtrunA17Chr8	47475823	XM_024773157.2	LOC11406020	XP_024628925.1	aldehyde oxidase GLOX1	repaired by NCBI; still needs the repair on the corrected genome	
+MtrunA17Chr8	47623695	XM_013591872.3	LOC25502271	XP_013447326.3	uncharacterized protein	repaired by NCBI; still needs the repair on the corrected genome	inserted 1 base in 1 codon
+MtrunA17Chr8	48061143	XM_003630815.4	LOC11417013	XP_003630863.2	AMSH-like ubiquitin thioesterase 1	repaired by NCBI; the corrected genome encodes NCBI's protein without a repair	inserted 1 base in 1 codon
+MtrunA17Chr8	49306415	XM_003631037.4	LOC11406573	XP_003631085.3	mitogen-activated protein kinase 9, transcript variant X2	correction in the CDS; protein changed, reading frame intact	
+MtrunA17Chr8	49306415	XM_024772423.2	LOC11406573	XP_024628191.2	mitogen-activated protein kinase 9, transcript variant X1	correction in the CDS; protein changed, reading frame intact	
