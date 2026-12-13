@@ -162,7 +162,7 @@ gene.
 | [`tables/`](tables/) | ID maps from r1.9 and release 1, gene annotation table (TSV and Excel), GO terms, TF calls, tx2gene, v5 → v6 gene map |
 | [`sequences/`](sequences/) | Transcripts, CDS and proteins (one protein per gene in `proteins.primary`) |
 | [`evidence/`](evidence/) | The record behind every change, including the VCFs of applied and not-applied differences and all validation tables |
-| [`pipeline/`](pipeline/) | The code that builds the release |
+| `pipeline/` | The code that builds the release (being added) |
 
 ### Which file for which job
 
