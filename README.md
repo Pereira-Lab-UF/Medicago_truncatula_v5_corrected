@@ -1,6 +1,6 @@
 # A corrected *Medicago truncatula* A17 v5 genome and annotation (MtrunA17r5.0c2)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25168249.svg)](https://doi.org/10.5281/zenodo.25168249)
 
 The A17 v5 genome (MtrunA17r5.0-ANR, [Pecrix et al. 2018](https://doi.org/10.1038/s41477-018-0286-7)) and its INRAE
 r1.9 annotation are the standard reference for *M. truncatula*. They contain about 36,000 small sequence errors and
@@ -9,7 +9,7 @@ several annotation problems. These errors break gene models, split genes in two 
 **MtrunA17r5.0c2** is a corrected version that you can use in place of the published files. The chromosome names,
 the r1.9 gene IDs and the assembly structure stay the same.
 
-> **Download the genome and annotation from Zenodo: [doi:10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)**
+> **Download the genome and annotation from Zenodo: [doi:10.5281/zenodo.25168249](https://doi.org/10.5281/zenodo.25168249)**
 >
 > This repository holds everything else: how the errors were found, the evidence for every change, ID maps,
 > coordinate conversion files and the pipeline.
@@ -139,7 +139,7 @@ gene.
 
 ## 4. Where to find the files
 
-### Genome and annotation: Zenodo ([doi:10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX))
+### Genome and annotation: Zenodo ([doi:10.5281/zenodo.25168249](https://doi.org/10.5281/zenodo.25168249))
 
 | File | What it is |
 |---|---|
@@ -245,7 +245,7 @@ two independent AI reviews, but not yet by an independent human reviewer. Every 
 If you use MtrunA17r5.0c2, please cite this release and the original v5 genome:
 
 - *Authors TBD* (2026). MtrunA17r5.0c2: a corrected *Medicago truncatula* A17 v5 genome and annotation. Zenodo.
-  [doi:10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
+  [doi:10.5281/zenodo.25168249](https://doi.org/10.5281/zenodo.25168249)
 - Pecrix Y. *et al.* (2018). Whole-genome landscape of *Medicago truncatula* symbiotic genes. *Nature Plants*
   4:1017–1025. [doi:10.1038/s41477-018-0286-7](https://doi.org/10.1038/s41477-018-0286-7)
 

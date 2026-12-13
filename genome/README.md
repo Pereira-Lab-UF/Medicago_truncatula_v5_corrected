@@ -1,7 +1,7 @@
 # Genome companion files
 
 The genome FASTA (`MtrunA17r5.0c2.genome.fa.gz`) and the annotation are on Zenodo:
-[doi:10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX). This folder holds the small files that go
+[doi:10.5281/zenodo.25168249](https://doi.org/10.5281/zenodo.25168249). This folder holds the small files that go
 with them.
 
 | File | What it is |

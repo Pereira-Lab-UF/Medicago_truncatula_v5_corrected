@@ -1,7 +1,7 @@
 # Using MtrunA17r5.0c2
 
 How to use each file of the release. The genome FASTA and the annotation files (GFF3, GTFs) are on
-[Zenodo](https://doi.org/10.5281/zenodo.XXXXXXX); everything else is in this repository. Files marked (Zenodo) are
+[Zenodo](https://doi.org/10.5281/zenodo.25168249); everything else is in this repository. Files marked (Zenodo) are
 used by their bare name below, as if downloaded into the working folder. Paths such as `tables/`, `genome/`,
 `evidence/`, `sequences/` and `pipeline/` are folders of this repository. The commands assume that the Zenodo files
 sit in the root of a clone of this repository.
