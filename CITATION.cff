@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use MtrunA17r5.0c2, please cite this release and the original v5 genome (Pecrix et al. 2018)."
+title: "MtrunA17r5.0c2: a corrected Medicago truncatula A17 v5 genome and annotation"
+type: dataset
+authors:
+  - family-names: Pereira
+    given-names: Wendell J.
+doi: 10.5281/zenodo.25168249
+url: "https://doi.org/10.5281/zenodo.25168249"
+repository-code: "https://github.com/Pereira-Lab-UF/Medicago_truncatula_v5_corrected"
+version: "5.0c2"
+date-released: 2026-12-13
+license: CC-BY-4.0
+keywords:
+  - Medicago truncatula
+  - A17
+  - reference genome
+  - genome annotation
+  - assembly correction
+references:
+  - type: article
+    title: "Whole-genome landscape of Medicago truncatula symbiotic genes"
+    authors:
+      - family-names: Pecrix
+        given-names: Yann
+      - name: "et al."
+    journal: "Nature Plants"
+    volume: 4
+    start: 1017
+    end: 1025
+    year: 2018
+    doi: 10.1038/s41477-018-0286-7
+  - type: article
+    title: "Two complete telomere-to-telomere genome assemblies of Medicago reveal the landscape and evolution of its centromeres"
+    authors:
+      - family-names: Shen
+        given-names: Lisha
+      - name: "et al."
+    journal: "Molecular Plant"
+    volume: 18
+    start: 1409
+    end: 1412
+    year: 2025
+    doi: 10.1016/j.molp.2025.07.016

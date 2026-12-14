@@ -244,7 +244,7 @@ two independent AI reviews, but not yet by an independent human reviewer. Every 
 
 If you use MtrunA17r5.0c2, please cite this release and the original v5 genome:
 
-- *Authors TBD* (2026). MtrunA17r5.0c2: a corrected *Medicago truncatula* A17 v5 genome and annotation. Zenodo.
+- Pereira W. J. (2026). MtrunA17r5.0c2: a corrected *Medicago truncatula* A17 v5 genome and annotation. Zenodo.
   [doi:10.5281/zenodo.25168249](https://doi.org/10.5281/zenodo.25168249)
 - Pecrix Y. *et al.* (2018). Whole-genome landscape of *Medicago truncatula* symbiotic genes. *Nature Plants*
   4:1017–1025. [doi:10.1038/s41477-018-0286-7](https://doi.org/10.1038/s41477-018-0286-7)
@@ -255,7 +255,9 @@ assemblies of *Medicago* reveal the landscape and evolution of its centromeres. 
 
 ## License
 
-Data and documentation: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code in `pipeline/`: MIT.
+Data and documentation: [CC BY 4.0](LICENSE). Code in `pipeline/`: MIT.
+
+GitHub's "Cite this repository" button uses [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 
