@@ -4,10 +4,13 @@
 #
 # Usage:  bash reproduce/01_check_genome_rebuild.sh [work_dir]          (default work_dir: ./rebuild_check)
 #
-# Needs bash, curl, unzip, gzip and python3 (standard library only). About 1.5 GB of disk, 2 GB of RAM, and a few
-# minutes once the downloads are done. Downloads (skipped when the file is already in work_dir):
-#   - the INRAE MtrunA17r5.0-ANR r1.9 annotation zip, which holds the published v5 genome FASTA
-#   - MtrunA17r5.0c2.genome.fa.gz from the Zenodo record (doi:10.5281/zenodo.25168249)
+# Needs bash, curl, unzip, gzip and python3 >= 3.9 (standard library only). About 2.5 GB of free disk at the peak
+# (0.6 GB is left in work_dir afterwards), 2 GB of RAM, and under a minute once the downloads are done.
+# Downloads (skipped when the file is already in work_dir):
+#   - the INRAE MtrunA17r5.0-ANR r1.9 annotation zip (1.4 GB), which holds the published v5 genome FASTA; the zip is
+#     deleted once the FASTA is extracted (set KEEP_ZIP=1 to keep it)
+#   - MtrunA17r5.0c2.genome.fa.gz (128 MB) from the Zenodo record (doi:10.5281/zenodo.25168249)
+# Tested on macOS with Python 3.9.6: about 3 minutes in all, most of it downloads.
 # To use copies you already have, set V5_FASTA=<MtrunA17r5.0-20161119-ANR.genome.fasta> and/or
 # C2_FASTA_GZ=<MtrunA17r5.0c2.genome.fa.gz>. Both files are checked against their published MD5 before use.
 set -euo pipefail
@@ -46,6 +49,7 @@ else
     ZIP=$W/20220708_MtrunA17r5.0-ANR-EGN-r1.9_Annotation.zip
     fetch "$INRAE_ZIP_URL" "$ZIP"
     unzip -oq -j "$ZIP" '*/fasta/MtrunA17r5.0-20161119-ANR.genome.fasta' -d "$W"
+    [ -n "${KEEP_ZIP:-}" ] || rm -f "$ZIP"
   fi
 fi
 check_md5 "$V5" "$V5_MD5" "v5 genome"
@@ -62,10 +66,11 @@ python3 "$R/pipeline/v5c/C9_validate.py" rebuild "$V5" "$VCF" "$BED" "$C2" "$W/v
 cat "$W/validation_rebuild.tsv"
 n=$(awk -F'\t' '$1=="sequences"{print $2}' "$W/validation_rebuild.tsv")
 same=$(awk -F'\t' '$1=="identical_to_corrected_genome"{print $2}' "$W/validation_rebuild.tsv")
+n_c2=$(grep -c '^>' "$C2")      # the comparison goes over the v5 sequences; the released genome must have no others
 rm -f "$C2"
-if [ -n "$n" ] && [ "$n" = "$same" ]; then
+if [ -n "$n" ] && [ "$n" = "$same" ] && [ "$n" = "$n_c2" ]; then
   echo "PASS: all $n sequences of the rebuilt genome are identical to MtrunA17r5.0c2."
 else
-  echo "FAIL: only ${same:-0} of ${n:-?} sequences are identical." >&2
+  echo "FAIL: ${same:-0} of ${n:-?} rebuilt sequences are identical; the released genome has $n_c2 sequences." >&2
   exit 1
 fi

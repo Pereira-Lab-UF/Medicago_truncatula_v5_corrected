@@ -30,13 +30,16 @@ Code license: MIT ([`LICENSE`](LICENSE)). Copied from the original working repos
   [`docs/PROJECT_NOTES.md`](../docs/PROJECT_NOTES.md). `v5c/run_v5c.sh <data_dir> [threads]` lists the inputs it
   needs from it.
 - **Tools.** minimap2, Liftoff, miniprot, gffread, DIAMOND, subread (featureCounts), htslib/pysam and Python 3 with
-  the usual scientific packages. Versions are in [`docs/ISSUES_REPORT.md`](../docs/ISSUES_REPORT.md), section 7.
-  Two small C programs (`audit/read_test/probecount.c`, `v5c/hifi/hifiscan.c`) need to be compiled.
-- **Intermediate results are not in this repository.** The original working repository also held a `results/`
-  folder (about 230 MB): intermediate tables, release 1, the probe counts of every read file and the long-read test
-  results. With those counts, the decisions can be rebuilt without downloading the reads. The released outputs of
-  that folder are here in [`evidence/`](../evidence/), [`tables/`](../tables/) and [`genome/`](../genome/), and on
-  Zenodo. Some READMEs and scripts still refer to `results/...` paths.
+  the usual scientific packages, at the versions in [`docs/ISSUES_REPORT.md`](../docs/ISSUES_REPORT.md), section 7.
+  [`envs/`](../envs/) has them as conda environments, and `reproduce/02_prepare_data_dir.sh` installs Liftoff and
+  makes the `tools/` layout that `v5c/run_v5c.sh` expects. Two small C programs (`audit/read_test/probecount.c`,
+  `v5c/hifi/hifiscan.c`) are compiled with `gcc` by the scripts.
+- **Stored intermediate results.** [`results/`](../results/) and [`review_data/`](../review_data/) hold the
+  intermediate results of the release build, copied unchanged from the original working repository: release 1, the
+  probe counts of every read file, the long-read test, the v6 gene set, the comparison tables and the archived review
+  decisions. With them, the decisions can be rebuilt without downloading the reads. The `results/...` paths in the
+  scripts and READMEs refer to this folder. [`REPRODUCE.md`](../REPRODUCE.md) gives the steps, from a quick
+  check of the genome to a full rebuild.
 - **Hard-coded paths.** About 20 helper scripts, mostly the independent reviewers' scripts, the review workflows
   and a few evidence scripts, contain absolute paths of the cloud workspace in which they were run
   (`/home/user/Medicago_truncatula_v5_fix_gene_description`, `/tmp/claude-0/...`). Change them to your own paths

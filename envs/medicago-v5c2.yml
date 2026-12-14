@@ -1,0 +1,31 @@
+# Main software environment of the pipeline (pipeline/v5c, pipeline/t2t, pipeline/compare_v5_v6, gene descriptions).
+# Versions are those recorded for the release build (docs/ISSUES_REPORT.md section 7, docs/PROJECT_NOTES.md).
+# Liftoff is installed separately (reproduce/02_prepare_data_dir.sh), because its PyPI release pins very old dependencies.
+# DIAMOND 2.1.9 cannot share an environment with pysam 0.24 (zlib pins): it is in medicago-homology.yml.
+# Also needed, from the system: a C compiler callable as gcc (the probe counter and the long-read scanner are C programs;
+# on macOS the Xcode command-line tools provide it) and git.
+#   conda env create -f envs/medicago-v5c2.yml
+name: medicago-v5c2
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - minimap2=2.30
+  - miniprot=0.18
+  - gffread=0.12.7
+  - subread=2.0.8
+  - pysam=0.24
+  - pandas=3.0.5
+  - openpyxl=3.1.5
+  - pyhmmer=0.12.3
+  - pydeseq2=0.5.4
+  - numpy
+  - scipy
+  - pyfaidx
+  - python-edlib
+  - pyliftover
+  - requests
+  - curl
+  - unzip
+  - pip

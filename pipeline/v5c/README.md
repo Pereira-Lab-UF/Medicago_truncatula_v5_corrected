@@ -27,11 +27,16 @@ the inputs it needs from it. In short:
 a build whose stages A–F are complete.
 
 Every stage is skipped when its output exists, so the script can be restarted. The read test downloads about 40 GB of
-public reads; to skip it, unpack `results/v5c2/read_test/counts/*.counts.tsv.gz` into
-`<data_dir>/v5c2/reads/counts/` and `results/v5c2/read_test/all.patterns.tsv.gz` into `<data_dir>/v5c2/reads/`.
+public reads; to skip it, unpack `results/v5c2/read_test/counts/*.tsv.gz` into
+`<data_dir>/v5c2/reads/counts/`.
 The long-read test reads a 21-GB file of PacBio HiFi reads from the GSA archive (never stored; about 90 minutes at
 4 MB/s, or 30 minutes when its three parts are run at the same time by hand); to skip it, unpack
-`results/v5c2/long_read_test/hifi.*` into `<data_dir>/v5c2/hifi/`.
+`results/v5c2/long_read_test/hifi.*` and `mt4_alleles.tsv.gz` into `<data_dir>/v5c2/hifi/`.
+`reproduce/restore_stored_results.sh <data_dir>` does both (see `REPRODUCE.md`).
+Do not unpack `results/v5c2/read_test/all.patterns.tsv.gz` into `<data_dir>/v5c2/reads/` before stage B: stage B
+skips its whole probe-building block when `all.patterns.tsv` exists, and stage D needs the other files that block
+writes (`events_all.tsv`, `probes.clusters.tsv`, `probes.patterns.tsv`). Let stage B rebuild it, then compare it
+with the stored copy. (Note added in the public repository.)
 
 ## Steps
 

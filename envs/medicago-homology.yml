@@ -1,0 +1,12 @@
+# DIAMOND for the homology searches of the gene-description pipeline (pipeline/02_homology.sh, called by run_all.sh).
+# Kept apart from medicago-v5c2.yml because DIAMOND 2.1.9 and pysam 0.24 need different zlib versions.
+# Use it on top of the main environment:  conda activate medicago-v5c2 && conda activate --stack medicago-homology
+# DIAMOND 2.1.9 has no osx-arm64 build: on Apple silicon create this one as osx-64 (Rosetta):
+#   CONDA_SUBDIR=osx-64 conda env create -f envs/medicago-homology.yml
+name: medicago-homology
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - diamond=2.1.9
+  - hmmer=3.4

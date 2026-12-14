@@ -92,7 +92,8 @@ evidence that is independent of both assemblies, in this order:
 ### How the final release was checked
 
 - **Rebuild.** Applying the correction VCF and the masking BED to the published v5 rebuilds all 42 sequences
-  exactly.
+  exactly. You can repeat this check in a few minutes with `reproduce/01_check_genome_rebuild.sh`, and re-run
+  the rest of the build from the stored intermediate results ([`REPRODUCE.md`](REPRODUCE.md)).
 - **Re-alignment.** Aligning v6 to the corrected genome leaves 16,212 small differences, down from 50,390 for the
   published v5. The differences left are almost all ones that were examined and kept on purpose.
 - **RNA-seq.** On the same 7 libraries, 99.23 % of read pairs map to both genomes. Reads assigned to genes rise
@@ -164,6 +165,8 @@ gene.
 | [`sequences/`](sequences/) | Transcripts, CDS and proteins (one protein per gene in `proteins.primary`) |
 | [`evidence/`](evidence/) | The record behind every change, including the VCFs of applied and not-applied differences and all validation tables |
 | [`pipeline/`](pipeline/) | The code that built the release and the earlier description work (MIT license; see [`pipeline/README.md`](pipeline/README.md)) |
+| [`results/`](results/), [`review_data/`](review_data/) | The intermediate results of the build (release 1, the probe counts of every read file, the long-read test, the v6 gene set, comparison tables) and the archived review decisions, so that every step can be re-run without downloading the reads |
+| [`reproduce/`](reproduce/), [`envs/`](envs/), [`REPRODUCE.md`](REPRODUCE.md) | How to reproduce the release, from a quick check of the genome (a few minutes) to a full rebuild: scripts, conda environments with the tool versions, and the steps |
 
 ### Which file for which job
 
@@ -239,7 +242,8 @@ assembly and annotation, Mt4.0, NCBI RefSeq, public A17 genomic reads and the Pa
 The analyses, the audit of the first release and the reviews were carried out with AI assistance (Claude,
 Anthropic) under the direction of the project lead. The results were checked by the automatic validation above and by
 two independent AI reviews, but not yet by an independent human reviewer. Every decision is recorded in
-[`evidence/`](evidence/) so that anyone can check it.
+[`evidence/`](evidence/) so that anyone can check it, and [`REPRODUCE.md`](REPRODUCE.md) explains how to re-run the
+build.
 
 ## Citation
 
