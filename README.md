@@ -139,7 +139,7 @@ gene.
 
 ## 4. Where to find the files
 
-### Genome and annotation: Zenodo ([doi:10.5281/zenodo.25168249](https://doi.org/10.5281/zenodo.25168249))
+### Genome, annotation and sequences: Zenodo ([doi:10.5281/zenodo.25168249](https://doi.org/10.5281/zenodo.25168249))
 
 | File | What it is |
 |---|---|
@@ -151,6 +151,7 @@ gene.
 | `MtrunA17r5.0c2.scRNA.gtf.gz` | For single-cell (Cell Ranger, STARsolo) |
 | `counting_gtf_excluded.tsv` | The 288 genes left out of the counting GTF, and why |
 | `MtrunA17r5.0c2_on_MtrunA17r5.0.*` | The same annotation on the **published v5 coordinates**, to re-count existing BAM files without re-aligning |
+| `MtrunA17r5.0c2.transcripts.fa.gz`, `.cds.fa.gz`, `.proteins.faa.gz`, `.proteins.primary.faa.gz` | Transcript, CDS and protein sequences (also in [`sequences/`](sequences/) here) |
 | `md5sums.txt` | Checksums |
 
 ### Everything else: this repository
