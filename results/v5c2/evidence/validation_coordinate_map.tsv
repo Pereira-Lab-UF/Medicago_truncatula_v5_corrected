@@ -1,0 +1,6 @@
+# coordinate map (edits.tsv) and forward chain tested against the published and the corrected genome
+positions_tested	412387
+back-mapping ok	412284
+base identical	412284
+chain agrees	412284
+deleted base without image: ok	103

@@ -1,0 +1,15 @@
+gene_id	r19_own_curated_name	v5c_curated_name	name_from_piece	v5c_description	audit_category
+MtrunA17_Chr1g0154161	MtVRN1.7	MtVRN1.8	MtrunA17_Chr1g0154171	VERNALIZATION1 (PcG-1 Polycomb group protein) (MtVRN1.8)	D: false merge (tandem duplicates + an independent annotation or RNA against)
+MtrunA17_Chr1g0177271	MtPUB3	MtPUB4	MtrunA17_Chr1g0177281	Plant U-box protein 4 (MtPUB4)	D: false merge (tandem duplicates + an independent annotation or RNA against)
+MtrunA17_Chr2g0319061		MtTPS8	MtrunA17_Chr2g0319051	Terpene synthase 8 (MtTPS8)	A2: >=2 independent supports, no contra
+MtrunA17_Chr3g0137271	MtFLOT4	MtFLOT2	MtrunA17_Chr3g0137261	Flotillin 2 (EX527915) (MtFLOT2)	D: false merge (tandem duplicates + an independent annotation or RNA against)
+MtrunA17_Chr4g0013181	MtPrx49	MtPrx81	MtrunA17_Chr4g0013171	MtRip8|peroxidase (MtPrx81)	D: false merge (tandem duplicates + an independent annotation or RNA against)
+MtrunA17_Chr4g0039221		MtABCG12	MtrunA17_Chr4g0039231	ATP-binding cassette (ABC) transporter type G (MtABCG12)	A2: >=2 independent supports, no contra
+MtrunA17_Chr4g0046331	MtCYP93C19	MtCYP93C27	MtrunA17_Chr4g0046321	Cytochrome P450 monooxygenase (MtCYP93C27)	D: false merge (tandem duplicates + an independent annotation or RNA against)
+MtrunA17_Chr5g0402581	MtPrx58	MtPrx52	MtrunA17_Chr5g0402571	Peroxidase (MtPrx52)	D: false merge (tandem duplicates + an independent annotation or RNA against)
+MtrunA17_Chr5g0425491	MtNCR439	MtNCR210	MtrunA17_Chr5g0425501	Nodule-specific Cysteine-Rich peptide (MtNCR210)	B1: 1 contradicting line
+MtrunA17_Chr5g0430051		MtCYP736A131	MtrunA17_Chr5g0430071	Cytochrome P450 monooxygenase (MtCYP736A131)	B1: 1 contradicting line
+MtrunA17_Chr5g0432351	MtPrx70	MtPrx02	MtrunA17_Chr5g0432341	Peroxidase (MtPrx02)	D: false merge (tandem duplicates + an independent annotation or RNA against)
+MtrunA17_Chr7g0245701		MtVRC5	MtrunA17_Chr7g0245711	Vestitone reductase cluster gene 5 (MtVRC5)	A1: 1 independent support, no contra
+MtrunA17_Chr8g0343031		MtLOX3	MtrunA17_Chr8g0343021	Lipoxygenase (TC100155) (MtLOX3)	D: false merge (tandem duplicates + an independent annotation or RNA against)
+MtrunA17_Chr8g0380051		MtTPS10	MtrunA17_Chr8g0380061	Trehalose phosphate synthase 10 (MtTPS10)	B1: 1 contradicting line

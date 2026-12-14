@@ -1,0 +1,686 @@
+<?xml version="1.0"?>
+<AnnotationReports>
+  <BuildInfo>
+  <Taxid>3880</Taxid>
+  <ScientificName>Medicago truncatula</ScientificName>
+  <FreezeDate>Apr 3 2025</FreezeDate>
+  <FreezeDateId>20250403</FreezeDateId>
+  <AssemblyForReport>GCF_003473485.1</AssemblyForReport>
+  <FullAnnotationName>GCF_003473485.1-RS_2025_04</FullAnnotationName>
+  <AnnotationName>RS_2025_04</AnnotationName>
+  <PreviousReportPath>Medicago_truncatula/102</PreviousReportPath>
+  <PreviousAnnotationName>NCBI Medicago truncatula Annotation Release 102</PreviousAnnotationName>
+  <IdLoadDate>Apr 4 2025</IdLoadDate>
+  <SoftwareMajorVersion>10</SoftwareMajorVersion>
+  <SoftwareMinorVersion>3</SoftwareMinorVersion>
+  <MaskingSoftware>windowmasker</MaskingSoftware>
+  <FtpSite>ftp://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3880/GCF_003473485.1-RS_2025_04</FtpSite>
+</BuildInfo>
+  <BUSCOAnalysis>
+  <BUSCOVersion>5.7.1</BUSCOVersion>
+  <BUSCOLineage>fabales_odb10</BUSCOLineage>
+  <BUSCOGroups_Count>5366</BUSCOGroups_Count>
+  <CurrentAssembly AnnotationRelease="RS_2025_04">
+    <BUSCOScores Accession="GCF_003473485.1" Organism="Medicago truncatula" Taxid="3880">
+      <Complete>99.1</Complete>
+      <Single_copy>96.3</Single_copy>
+      <Duplicated>2.7</Duplicated>
+      <Fragmented>0.5</Fragmented>
+      <Missing>0.4</Missing>
+    </BUSCOScores>
+  </CurrentAssembly>
+  <Comparison>
+    <BUSCOScores Accession="GCF_003473485.1" Organism="Medicago truncatula" Taxid="3880" AnnotationRelease="102" Category="previous stats for same organism">
+      <Complete>99.3</Complete>
+      <Single_copy>96.6</Single_copy>
+      <Duplicated>2.7</Duplicated>
+      <Fragmented>0.3</Fragmented>
+      <Missing>0.4</Missing>
+    </BUSCOScores>
+    <BUSCOScores Accession="GCF_004193775.1" Organism="Glycine soja" Taxid="3848" AnnotationRelease="100" Category="high scoring for lineage">
+      <Complete>99.3</Complete>
+      <Single_copy>38.8</Single_copy>
+      <Duplicated>60.4</Duplicated>
+      <Fragmented>0.1</Fragmented>
+      <Missing>0.7</Missing>
+    </BUSCOScores>
+    <BUSCOScores Accession="GCF_000004515.6" Organism="Glycine max" Taxid="3847" AnnotationRelease="RS_2025_01" Category="high scoring for lineage">
+      <Complete>99.2</Complete>
+      <Single_copy>39.1</Single_copy>
+      <Duplicated>60.1</Duplicated>
+      <Fragmented>0.3</Fragmented>
+      <Missing>0.5</Missing>
+    </BUSCOScores>
+    <BUSCOScores Accession="GCF_016808095.1" Organism="Vigna angularis" Taxid="3914" AnnotationRelease="RS_2022_12" Category="median scoring for lineage">
+      <Complete>98.1</Complete>
+      <Single_copy>96.1</Single_copy>
+      <Duplicated>1.9</Duplicated>
+      <Fragmented>0.1</Fragmented>
+      <Missing>1.8</Missing>
+    </BUSCOScores>
+  </Comparison>
+</BUSCOAnalysis>
+  <AssembliesReport target_set_accession="GCF_016906985.1">
+  <FullAssembly>
+    <Name>MtrunA17r5.0-ANR</Name>
+    <Accession>GCF_003473485.1</Accession>
+    <IsReference>Yes</IsReference>
+    <SubmitterOrganization>INRA/CNRS</SubmitterOrganization>
+    <SubmitterDate>09-12-2018</SubmitterDate>
+    <AssemblyContents>
+      <Chromosomes>10</Chromosomes>
+      <UnplacedScaffolds/>
+    </AssemblyContents>
+    <Units>
+      <AssemblyUnit>
+        <Name>Primary Assembly</Name>
+        <Accession>GCF_003473505.1</Accession>
+        <IsPrimary>Yes</IsPrimary>
+        <Type>HaploidUnit</Type>
+      </AssemblyUnit>
+      <AssemblyUnit>
+        <Name>non-nuclear</Name>
+        <Accession>GCF_016905045.1</Accession>
+        <IsPrimary>No</IsPrimary>
+        <Type>HaploidUnit</Type>
+      </AssemblyUnit>
+    </Units>
+  </FullAssembly>
+</AssembliesReport>
+  <FeatureCounts>
+  <OverallCounts>
+    <Counts feature_type="genes">
+      <Total>39590</Total>
+      <Subcount subtype="other">0</Subcount>
+      <Subcount subtype="non-transcribed pseudo">1571</Subcount>
+      <Subcount subtype="transcribed pseudo">47</Subcount>
+      <Subcount subtype="has variants">7205</Subcount>
+      <Subcount subtype="partial">112</Subcount>
+      <Subcount subtype="Ig TCR segment">0</Subcount>
+      <Subcount subtype="non coding">6044</Subcount>
+      <Subcount subtype="protein coding">31928</Subcount>
+      <Subcount subtype="major correction">316</Subcount>
+      <Subcount subtype="minor correction">4</Subcount>
+      <Subcount subtype="premature stop">293</Subcount>
+      <Subcount subtype="has frameshifts">252</Subcount>
+    </Counts>
+    <Counts feature_type="mRNAs">
+      <Total>42580</Total>
+      <Subcount subtype="exon &lt;= 3nt">12</Subcount>
+      <Subcount subtype="partial">111</Subcount>
+      <Subcount subtype="correction">252</Subcount>
+      <Subcount subtype="model RefSeq">42416</Subcount>
+      <Subcount subtype="known RefSeq">164</Subcount>
+      <Subcount subtype="known RefSeq with correction">1</Subcount>
+      <Subcount subtype="fully supported">37139</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">4617</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+      <Subcount subtype="model RefSeq with correction">251</Subcount>
+    </Counts>
+    <Counts feature_type="non-coding RNAs">
+      <Total>8989</Total>
+      <Subcount subtype="exon &lt;= 3nt">7</Subcount>
+      <Subcount subtype="partial">0</Subcount>
+      <Subcount subtype="correction">0</Subcount>
+      <Subcount subtype="model RefSeq">8180</Subcount>
+      <Subcount subtype="known RefSeq">5</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">5570</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+    </Counts>
+    <Counts feature_type="pseudo transcripts">
+      <Total>47</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">0</Subcount>
+      <Subcount subtype="correction">0</Subcount>
+      <Subcount subtype="model RefSeq">46</Subcount>
+      <Subcount subtype="known RefSeq">1</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">46</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+    </Counts>
+    <Counts feature_type="CDSs">
+      <Total>42687</Total>
+      <Subcount subtype="exon &lt;= 3nt">484</Subcount>
+      <Subcount subtype="partial">111</Subcount>
+      <Subcount subtype="correction">260</Subcount>
+      <Subcount subtype="model RefSeq">42523</Subcount>
+      <Subcount subtype="known RefSeq">164</Subcount>
+      <Subcount subtype="known RefSeq with correction">1</Subcount>
+      <Subcount subtype="fully supported">37139</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">4706</Subcount>
+      <Subcount subtype="model RefSeq with correction">259</Subcount>
+      <Subcount subtype="major correction">316</Subcount>
+      <Subcount subtype="minor correction">4</Subcount>
+      <Subcount subtype="premature stop">293</Subcount>
+      <Subcount subtype="has frameshifts">252</Subcount>
+    </Counts>
+  </OverallCounts>
+  <AssemblyCounts Accession="GCF_003473485.1" Type="full assembly">
+    <Counts feature_type="genes">
+      <Total>39590</Total>
+      <Subcount subtype="other">0</Subcount>
+      <Subcount subtype="non-transcribed pseudo">1571</Subcount>
+      <Subcount subtype="transcribed pseudo">47</Subcount>
+      <Subcount subtype="has variants">7205</Subcount>
+      <Subcount subtype="partial">112</Subcount>
+      <Subcount subtype="Ig TCR segment">0</Subcount>
+      <Subcount subtype="non coding">6044</Subcount>
+      <Subcount subtype="protein coding">31928</Subcount>
+      <Subcount subtype="multiply placed">0</Subcount>
+      <Subcount subtype="major correction">316</Subcount>
+      <Subcount subtype="minor correction">4</Subcount>
+      <Subcount subtype="premature stop">293</Subcount>
+      <Subcount subtype="has frameshifts">252</Subcount>
+    </Counts>
+    <Counts feature_type="mRNAs">
+      <Total>42580</Total>
+      <Subcount subtype="exon &lt;= 3nt">12</Subcount>
+      <Subcount subtype="partial">111</Subcount>
+      <Subcount subtype="correction">252</Subcount>
+      <Subcount subtype="model RefSeq">42416</Subcount>
+      <Subcount subtype="known RefSeq">164</Subcount>
+      <Subcount subtype="known RefSeq with correction">1</Subcount>
+      <Subcount subtype="fully supported">37139</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">4617</Subcount>
+      <Subcount subtype="multiply placed">0</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+      <Subcount subtype="model RefSeq with correction">251</Subcount>
+    </Counts>
+    <Counts feature_type="non-coding RNAs">
+      <Total>8989</Total>
+      <Subcount subtype="exon &lt;= 3nt">7</Subcount>
+      <Subcount subtype="partial">0</Subcount>
+      <Subcount subtype="correction">0</Subcount>
+      <Subcount subtype="model RefSeq">8180</Subcount>
+      <Subcount subtype="known RefSeq">5</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">5570</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="multiply placed">0</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+    </Counts>
+    <Counts feature_type="pseudo transcripts">
+      <Total>47</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">0</Subcount>
+      <Subcount subtype="correction">0</Subcount>
+      <Subcount subtype="model RefSeq">46</Subcount>
+      <Subcount subtype="known RefSeq">1</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">46</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="multiply placed">0</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+    </Counts>
+    <Counts feature_type="CDSs">
+      <Total>42687</Total>
+      <Subcount subtype="exon &lt;= 3nt">484</Subcount>
+      <Subcount subtype="partial">111</Subcount>
+      <Subcount subtype="correction">260</Subcount>
+      <Subcount subtype="model RefSeq">42523</Subcount>
+      <Subcount subtype="known RefSeq">164</Subcount>
+      <Subcount subtype="known RefSeq with correction">1</Subcount>
+      <Subcount subtype="fully supported">37139</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">4706</Subcount>
+      <Subcount subtype="model RefSeq with correction">259</Subcount>
+      <Subcount subtype="major correction">316</Subcount>
+      <Subcount subtype="minor correction">4</Subcount>
+      <Subcount subtype="premature stop">293</Subcount>
+      <Subcount subtype="has frameshifts">252</Subcount>
+    </Counts>
+  </AssemblyCounts>
+  <AssemblyCounts Accession="GCF_003473505.1" Type="assembly unit">
+    <Counts feature_type="genes">
+      <Total>39431</Total>
+      <Subcount subtype="other">0</Subcount>
+      <Subcount subtype="non-transcribed pseudo">1571</Subcount>
+      <Subcount subtype="transcribed pseudo">47</Subcount>
+      <Subcount subtype="has variants">7205</Subcount>
+      <Subcount subtype="partial">111</Subcount>
+      <Subcount subtype="Ig TCR segment">0</Subcount>
+      <Subcount subtype="non coding">5992</Subcount>
+      <Subcount subtype="protein coding">31821</Subcount>
+      <Subcount subtype="major correction">316</Subcount>
+      <Subcount subtype="minor correction">0</Subcount>
+      <Subcount subtype="premature stop">293</Subcount>
+      <Subcount subtype="has frameshifts">252</Subcount>
+    </Counts>
+    <Counts feature_type="mRNAs">
+      <Total>42580</Total>
+      <Subcount subtype="exon &lt;= 3nt">12</Subcount>
+      <Subcount subtype="partial">111</Subcount>
+      <Subcount subtype="correction">252</Subcount>
+      <Subcount subtype="model RefSeq">42416</Subcount>
+      <Subcount subtype="known RefSeq">164</Subcount>
+      <Subcount subtype="known RefSeq with correction">1</Subcount>
+      <Subcount subtype="fully supported">37139</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">4617</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+      <Subcount subtype="model RefSeq with correction">251</Subcount>
+    </Counts>
+    <Counts feature_type="non-coding RNAs">
+      <Total>8937</Total>
+      <Subcount subtype="exon &lt;= 3nt">7</Subcount>
+      <Subcount subtype="partial">0</Subcount>
+      <Subcount subtype="correction">0</Subcount>
+      <Subcount subtype="model RefSeq">8180</Subcount>
+      <Subcount subtype="known RefSeq">5</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">5570</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+    </Counts>
+    <Counts feature_type="pseudo transcripts">
+      <Total>47</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">0</Subcount>
+      <Subcount subtype="correction">0</Subcount>
+      <Subcount subtype="model RefSeq">46</Subcount>
+      <Subcount subtype="known RefSeq">1</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">46</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">0</Subcount>
+    </Counts>
+    <Counts feature_type="CDSs">
+      <Total>42580</Total>
+      <Subcount subtype="exon &lt;= 3nt">484</Subcount>
+      <Subcount subtype="partial">111</Subcount>
+      <Subcount subtype="correction">252</Subcount>
+      <Subcount subtype="model RefSeq">42416</Subcount>
+      <Subcount subtype="known RefSeq">164</Subcount>
+      <Subcount subtype="known RefSeq with correction">1</Subcount>
+      <Subcount subtype="fully supported">37139</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">4706</Subcount>
+      <Subcount subtype="model RefSeq with correction">251</Subcount>
+      <Subcount subtype="major correction">316</Subcount>
+      <Subcount subtype="minor correction">0</Subcount>
+      <Subcount subtype="premature stop">293</Subcount>
+      <Subcount subtype="has frameshifts">252</Subcount>
+    </Counts>
+  </AssemblyCounts>
+</FeatureCounts>
+  <FeatureStats>
+  <OverallStats>
+    <TranscriptsPerGene>
+      <Min>1</Min>
+      <Max>31</Max>
+      <Mean>1.36977</Mean>
+      <Median>1</Median>
+    </TranscriptsPerGene>
+    <ExonsPerTranscript>
+      <Min>1</Min>
+      <Max>78</Max>
+      <Mean>5.73367</Mean>
+      <Median>4</Median>
+    </ExonsPerTranscript>
+    <LengthStats category="All transcripts">
+      <Count>51569</Count>
+      <Min>54</Min>
+      <Max>16702</Max>
+      <Mean>1782.81</Mean>
+      <Median>1548</Median>
+    </LengthStats>
+    <LengthStats category="CDSs">
+      <Count>42687</Count>
+      <Min>90</Min>
+      <Max>16161</Max>
+      <Mean>1439.94</Mean>
+      <Median>1179</Median>
+    </LengthStats>
+    <LengthStats category="Genes">
+      <Count>37972</Count>
+      <Min>54</Min>
+      <Max>220834</Max>
+      <Mean>3665.44</Mean>
+      <Median>2734</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts">
+      <Count>5775</Count>
+      <Min>94</Min>
+      <Max>5337</Max>
+      <Mean>1259.36</Mean>
+      <Median>1076</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts in coding models">
+      <Count>5775</Count>
+      <Min>94</Min>
+      <Max>5337</Max>
+      <Mean>1259.36</Mean>
+      <Median>1076</Median>
+    </LengthStats>
+    <LengthStats category="lncRNA">
+      <Count>3644</Count>
+      <Min>107</Min>
+      <Max>12639</Max>
+      <Mean>1278.59</Mean>
+      <Median>961</Median>
+    </LengthStats>
+    <LengthStats category="mRNA">
+      <Count>42580</Count>
+      <Min>94</Min>
+      <Max>16702</Max>
+      <Mean>1932.84</Mean>
+      <Median>1661</Median>
+    </LengthStats>
+    <LengthStats category="misc_RNA">
+      <Count>1927</Count>
+      <Min>259</Min>
+      <Max>13632</Max>
+      <Mean>2386.92</Mean>
+      <Median>2127</Median>
+    </LengthStats>
+    <LengthStats category="rRNA">
+      <Count>1425</Count>
+      <Min>104</Min>
+      <Max>3362</Max>
+      <Mean>128.876</Mean>
+      <Median>119</Median>
+    </LengthStats>
+    <LengthStats category="snRNA">
+      <Count>210</Count>
+      <Min>100</Min>
+      <Max>204</Max>
+      <Mean>151.929</Mean>
+      <Median>154</Median>
+    </LengthStats>
+    <LengthStats category="snoRNA">
+      <Count>986</Count>
+      <Min>54</Min>
+      <Max>223</Max>
+      <Mean>105.117</Mean>
+      <Median>107</Median>
+    </LengthStats>
+    <LengthStats category="tRNA">
+      <Count>797</Count>
+      <Min>70</Min>
+      <Max>89</Max>
+      <Mean>74.4755</Mean>
+      <Median>73</Median>
+    </LengthStats>
+  </OverallStats>
+  <AssemblyStats Accession="GCF_003473485.1" Type="full assembly">
+    <TranscriptsPerGene>
+      <Min>1</Min>
+      <Max>31</Max>
+      <Mean>1.36977</Mean>
+      <Median>1</Median>
+    </TranscriptsPerGene>
+    <ExonsPerTranscript>
+      <Min>1</Min>
+      <Max>78</Max>
+      <Mean>5.73367</Mean>
+      <Median>4</Median>
+    </ExonsPerTranscript>
+    <LengthStats category="All exons">
+      <Count>196380</Count>
+      <Min>1</Min>
+      <Max>11536</Max>
+      <Mean>342.498</Mean>
+      <Median>177</Median>
+    </LengthStats>
+    <LengthStats category="All introns">
+      <Count>155519</Count>
+      <Min>30</Min>
+      <Max>97218</Max>
+      <Mean>565.393</Mean>
+      <Median>231</Median>
+    </LengthStats>
+    <LengthStats category="All transcripts">
+      <Count>51569</Count>
+      <Min>54</Min>
+      <Max>16702</Max>
+      <Mean>1782.81</Mean>
+      <Median>1548</Median>
+    </LengthStats>
+    <LengthStats category="CDSs">
+      <Count>42687</Count>
+      <Min>90</Min>
+      <Max>16161</Max>
+      <Mean>1439.94</Mean>
+      <Median>1179</Median>
+    </LengthStats>
+    <LengthStats category="Exons in coding models">
+      <Count>183997</Count>
+      <Min>1</Min>
+      <Max>7926</Max>
+      <Mean>339.472</Mean>
+      <Median>174</Median>
+    </LengthStats>
+    <LengthStats category="Exons in non-coding models">
+      <Count>18094</Count>
+      <Min>2</Min>
+      <Max>11536</Max>
+      <Mean>337.941</Mean>
+      <Median>178</Median>
+    </LengthStats>
+    <LengthStats category="Genes">
+      <Count>37972</Count>
+      <Min>54</Min>
+      <Max>220834</Max>
+      <Mean>3665.44</Mean>
+      <Median>2734</Median>
+    </LengthStats>
+    <LengthStats category="Introns in coding models">
+      <Count>147432</Count>
+      <Min>30</Min>
+      <Max>97218</Max>
+      <Mean>554.152</Mean>
+      <Median>229</Median>
+    </LengthStats>
+    <LengthStats category="Introns in non-coding models">
+      <Count>13614</Count>
+      <Min>30</Min>
+      <Max>63454</Max>
+      <Mean>666.209</Mean>
+      <Median>250</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts">
+      <Count>5775</Count>
+      <Min>94</Min>
+      <Max>5337</Max>
+      <Mean>1259.36</Mean>
+      <Median>1076</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts in coding models">
+      <Count>5775</Count>
+      <Min>94</Min>
+      <Max>5337</Max>
+      <Mean>1259.36</Mean>
+      <Median>1076</Median>
+    </LengthStats>
+    <LengthStats category="lncRNA">
+      <Count>3644</Count>
+      <Min>107</Min>
+      <Max>12639</Max>
+      <Mean>1278.59</Mean>
+      <Median>961</Median>
+    </LengthStats>
+    <LengthStats category="mRNA">
+      <Count>42580</Count>
+      <Min>94</Min>
+      <Max>16702</Max>
+      <Mean>1932.84</Mean>
+      <Median>1661</Median>
+    </LengthStats>
+    <LengthStats category="misc_RNA">
+      <Count>1927</Count>
+      <Min>259</Min>
+      <Max>13632</Max>
+      <Mean>2386.92</Mean>
+      <Median>2127</Median>
+    </LengthStats>
+    <LengthStats category="rRNA">
+      <Count>1425</Count>
+      <Min>104</Min>
+      <Max>3362</Max>
+      <Mean>128.876</Mean>
+      <Median>119</Median>
+    </LengthStats>
+    <LengthStats category="snRNA">
+      <Count>210</Count>
+      <Min>100</Min>
+      <Max>204</Max>
+      <Mean>151.929</Mean>
+      <Median>154</Median>
+    </LengthStats>
+    <LengthStats category="snoRNA">
+      <Count>986</Count>
+      <Min>54</Min>
+      <Max>223</Max>
+      <Mean>105.117</Mean>
+      <Median>107</Median>
+    </LengthStats>
+    <LengthStats category="tRNA">
+      <Count>797</Count>
+      <Min>70</Min>
+      <Max>89</Max>
+      <Mean>74.4755</Mean>
+      <Median>73</Median>
+    </LengthStats>
+  </AssemblyStats>
+  <AssemblyStats Accession="GCF_003473505.1" Type="assembly unit">
+    <TranscriptsPerGene>
+      <Min>1</Min>
+      <Max>31</Max>
+      <Mean>1.36977</Mean>
+      <Median>1</Median>
+    </TranscriptsPerGene>
+    <ExonsPerTranscript>
+      <Min>1</Min>
+      <Max>78</Max>
+      <Mean>5.73367</Mean>
+      <Median>4</Median>
+    </ExonsPerTranscript>
+    <LengthStats category="All exons">
+      <Count>196380</Count>
+      <Min>1</Min>
+      <Max>11536</Max>
+      <Mean>342.498</Mean>
+      <Median>177</Median>
+    </LengthStats>
+    <LengthStats category="All introns">
+      <Count>155519</Count>
+      <Min>30</Min>
+      <Max>97218</Max>
+      <Mean>565.393</Mean>
+      <Median>231</Median>
+    </LengthStats>
+    <LengthStats category="All transcripts">
+      <Count>51517</Count>
+      <Min>54</Min>
+      <Max>16702</Max>
+      <Mean>1784.36</Mean>
+      <Median>1549</Median>
+    </LengthStats>
+    <LengthStats category="CDSs">
+      <Count>42580</Count>
+      <Min>94</Min>
+      <Max>16161</Max>
+      <Mean>1441.35</Mean>
+      <Median>1179</Median>
+    </LengthStats>
+    <LengthStats category="Exons in coding models">
+      <Count>183997</Count>
+      <Min>1</Min>
+      <Max>7926</Max>
+      <Mean>339.472</Mean>
+      <Median>174</Median>
+    </LengthStats>
+    <LengthStats category="Exons in non-coding models">
+      <Count>18094</Count>
+      <Min>2</Min>
+      <Max>11536</Max>
+      <Mean>337.941</Mean>
+      <Median>178</Median>
+    </LengthStats>
+    <LengthStats category="Genes">
+      <Count>37813</Count>
+      <Min>54</Min>
+      <Max>135899</Max>
+      <Mean>3663.04</Mean>
+      <Median>2744</Median>
+    </LengthStats>
+    <LengthStats category="Introns in coding models">
+      <Count>147432</Count>
+      <Min>30</Min>
+      <Max>97218</Max>
+      <Mean>554.152</Mean>
+      <Median>229</Median>
+    </LengthStats>
+    <LengthStats category="Introns in non-coding models">
+      <Count>13614</Count>
+      <Min>30</Min>
+      <Max>63454</Max>
+      <Mean>666.209</Mean>
+      <Median>250</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts">
+      <Count>5775</Count>
+      <Min>94</Min>
+      <Max>5337</Max>
+      <Mean>1259.36</Mean>
+      <Median>1076</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts in coding models">
+      <Count>5775</Count>
+      <Min>94</Min>
+      <Max>5337</Max>
+      <Mean>1259.36</Mean>
+      <Median>1076</Median>
+    </LengthStats>
+    <LengthStats category="lncRNA">
+      <Count>3644</Count>
+      <Min>107</Min>
+      <Max>12639</Max>
+      <Mean>1278.59</Mean>
+      <Median>961</Median>
+    </LengthStats>
+    <LengthStats category="mRNA">
+      <Count>42580</Count>
+      <Min>94</Min>
+      <Max>16702</Max>
+      <Mean>1932.84</Mean>
+      <Median>1661</Median>
+    </LengthStats>
+    <LengthStats category="misc_RNA">
+      <Count>1927</Count>
+      <Min>259</Min>
+      <Max>13632</Max>
+      <Mean>2386.92</Mean>
+      <Median>2127</Median>
+    </LengthStats>
+    <LengthStats category="rRNA">
+      <Count>1418</Count>
+      <Min>116</Min>
+      <Max>3362</Max>
+      <Mean>122.623</Mean>
+      <Median>119</Median>
+    </LengthStats>
+    <LengthStats category="snRNA">
+      <Count>210</Count>
+      <Min>100</Min>
+      <Max>204</Max>
+      <Mean>151.929</Mean>
+      <Median>154</Median>
+    </LengthStats>
+    <LengthStats category="snoRNA">
+      <Count>986</Count>
+      <Min>54</Min>
+      <Max>223</Max>
+      <Mean>105.117</Mean>
+      <Median>107</Median>
+    </LengthStats>
+    <LengthStats category="tRNA">
+      <Count>752</Count>
+      <Min>70</Min>
+      <Max>89</Max>
+      <Mean>74.4122</Mean>
+      <Median>73</Median>
+    </LengthStats>
+  </AssemblyStats>
+</FeatureStats>
+</AnnotationReports>

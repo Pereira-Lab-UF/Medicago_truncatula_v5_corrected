@@ -1,0 +1,55 @@
+gene_id	change	description	v6_gene_ids	chr	start	end	strand	protein_length
+MtrunA17_Chr1g0148591	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Late nodulin domain-containing protein	MtA17v6_Chr1g002990	MtrunA17Chr1	1986854	1988544	-	82
+MtrunA17_Chr1g0157061	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Expansin-A11 (EXPA11-like)	MtA17v6_Chr1g013400	MtrunA17Chr1	8441573	8443625	-	255
+MtrunA17_Chr1g0179081	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Dicer-like 2b (MtDCL2b)	MtA17v6_Chr1g043200	MtrunA17Chr1	30425370	30434024	+	1385
+MtrunA17_Chr1g0183661	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Fructokinase-7	MtA17v6_Chr1g049120	MtrunA17Chr1	34340890	34343022	-	299
+MtrunA17_Chr1g0199681	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Auxin response factor (MtARF1)	MtA17v6_Chr1g068650	MtrunA17Chr1	46385712	46388696	+	619
+MtrunA17_Chr1g0202201	model replaced by the v6 model (v5 model disrupted by a sequence correction)	L-type lectin-domain containing receptor kinase (LECRKS6-like)	MtA17v6_Chr1g071920	MtrunA17Chr1	48449040	48451085	+	681
+MtrunA17_Chr2g0283311	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Large ribosomal subunit protein uL2my, C-terminal part (RPL2-C-like)	MtA17v6_Chr2g008870	MtrunA17Chr2	4554955	4556922	-	196
+MtrunA17_Chr2g0299101	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Disease resistance RPP13-like protein	MtA17v6_Chr2g030250	MtrunA17Chr2	17089011	17092742	+	1243
+MtrunA17_Chr2g0302244	model replaced by the v6 model (v5 CDS invalid)	Uncharacterized protein	MtA17v6_Chr2g034800	MtrunA17Chr2	19852209	19853618	+	225
+MtrunA17_Chr2g0312631	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Kinesin-like protein (KIN-14 family)	MtA17v6_Chr2g050450	MtrunA17Chr2	35463153	35469123	+	1034
+MtrunA17_Chr2g0317651	model replaced by the v6 model (v5 model disrupted by a sequence correction)	SWEET-like domain-containing protein	MtA17v6_Chr2g056790	MtrunA17Chr2	39505542	39508551	+	915
+MtrunA17_Chr2g0333211	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Ubiquitin system component Cue protein	MtA17v6_Chr2g077220	MtrunA17Chr2	51070839	51073724	+	261
+MtrunA17_Chr3g0088991	model replaced by the v6 model (v5 model disrupted by a sequence correction)	F-box protein	MtA17v6_Chr3g015780	MtrunA17Chr3	10178949	10180022	+	357
+MtrunA17_Chr3g0090891	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Protein Ycf2-like (organelle-derived sequence in the nuclear genome, possible NUPT/NUMT)	MtA17v6_Chr3g018500	MtrunA17Chr3	12210752	12211843	-	363
+MtrunA17_Chr3g0095081	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Leucine-rich repeat receptor-like serine/threonine-protein kinase	MtA17v6_Chr3g025540	MtrunA17Chr3	18375388	18380336	+	985
+MtrunA17_Chr3g0099941	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Uncharacterized protein	MtA17v6_Chr3g032620	MtrunA17Chr3	24652207	24653324	+	119
+MtrunA17_Chr3g0105981	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Glucan endo-1,3-beta-glucosidase	MtA17v6_Chr3g040680	MtrunA17Chr3	29914870	29919381	+	478
+MtrunA17_Chr3g0124631	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Long chain acyl-CoA synthetase, chloroplastic (LACS9-like)	MtA17v6_Chr3g064050	MtrunA17Chr3	43331833	43341731	+	694
+MtrunA17_Chr4g0011441	model replaced by the v6 model (v5 model disrupted by a sequence correction)	F-box associated beta-propeller domain-containing protein	MtA17v6_Chr4g014690	MtrunA17Chr4	8964026	8965186	-	386
+MtrunA17_Chr4g0015291	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Small ribosomal subunit protein uS4c	MtA17v6_Chr4g019960	MtrunA17Chr4	12540351	12540956	+	201
+MtrunA17_Chr4g0030041	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Adenosine kinase 2	MtA17v6_Chr4g039810	MtrunA17Chr4	30688887	30691481	+	341
+MtrunA17_Chr4g0041341	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Large ribosomal subunit protein uL1	MtA17v6_Chr4g053980	MtrunA17Chr4	39019807	39026172	+	407
+MtrunA17_Chr4g0041981	model replaced by the longer v6 model (v5 model truncated)	Disease resistance protein Roq1-like, winged-helix domain-containing protein	MtA17v6_Chr4g054800	MtrunA17Chr4	39465063	39466314	+	335
+MtrunA17_Chr4g0042501	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Myeloblastosis (MYB) transcription factor 94 (MtMYB094)	MtA17v6_Chr4g055380	MtrunA17Chr4	39750961	39752788	-	427
+MtrunA17_Chr4g0050641	model replaced by the v6 model (v5 model disrupted by a sequence correction)	FAD/NAD(P)-binding oxidoreductase family protein	MtA17v6_Chr4g065420	MtrunA17Chr4	45547938	45549350	+	470
+MtrunA17_Chr4g0052121	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Ketoacyl-ACP synthase II (MtKAS II)	MtA17v6_Chr4g067100	MtrunA17Chr4	46379698	46383907	+	479
+MtrunA17_Chr4g0063851	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Uncharacterized protein	MtA17v6_Chr8g067650	MtrunA17Chr4	55300014	55301517	+	198
+MtrunA17_Chr4g0070881	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Uncharacterized protein	MtA17v6_Chr8g076070	MtrunA17Chr4	60371961	60383380	-	1310
+MtrunA17_Chr4g0071431	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Bifunctional lysine-specific demethylase and histidyl-hydroxylase NO66	MtA17v6_Chr8g076720	MtrunA17Chr4	60791900	60798244	-	784
+MtrunA17_Chr4g0076081	model replaced by the v6 model (v5 model disrupted by a sequence correction)	F-box/LRR-repeat protein	MtA17v6_Chr8g082760	MtrunA17Chr4	64085079	64086878	+	599
+MtrunA17_Chr4g0076591	model replaced by the v6 model (v5 model disrupted by a sequence correction)	ATP-dependent 6-phosphofructokinase (PFK2-like)	MtA17v6_Chr8g083350	MtrunA17Chr4	64396652	64398402	-	460
+MtrunA17_Chr5g0415091	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Gibberellic Acid-Stimulated in Arabidopsis (MtGASA14)	MtA17v6_Chr5g027300	MtrunA17Chr5	16008163	16008708	+	92
+MtrunA17_Chr5g0415271	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Phospholipid-transporting ATPase (ALA3-like)	MtA17v6_Chr5g027510	MtrunA17Chr5	16149204	16166620	-	1207
+MtrunA17_Chr5g0425221	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Nodule-specific Cysteine-Rich peptide (MtNCR262)	MtA17v6_Chr5g046350	MtrunA17Chr5	27240005	27240388	+	89
+MtrunA17_Chr5g0434801	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Uncharacterized protein	MtA17v6_Chr5g059230	MtrunA17Chr5	34957277	34960142	-	180
+MtrunA17_Chr5g0438171	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Nodule-specific Glycine-rich (MtNodGRP32)	MtA17v6_Chr5g063460	MtrunA17Chr5	37474784	37475530	-	214
+MtrunA17_Chr5g0445021	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Syntaxin (SYP51-like)	MtA17v6_Chr5g072010	MtrunA17Chr5	42260092	42264411	+	167
+MtrunA17_Chr6g0456191	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Protein MAINTENANCE OF MERISTEMS-like	MtA17v6_Chr6g009860	MtrunA17Chr6	6158936	6160189	+	417
+MtrunA17_Chr6g0462291	model replaced by the v6 model (v5 model disrupted by a sequence correction)	ABA-responsive protein (ABR18-like)	MtA17v6_Chr6g017760	MtrunA17Chr6	11327067	11327893	-	158
+MtrunA17_Chr7g0221881	model replaced by the v6 model (v5 model disrupted by a sequence correction)	NAD(P)H-quinone oxidoreductase subunit, chloroplastic (ndhG-like)	MtA17v6_Chr7g011880	MtrunA17Chr7	7365319	7366348	+	280
+MtrunA17_Chr7g0221921	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Cytochrome c biogenesis protein (ccsA-like)	MtA17v6_Chr7g011900	MtrunA17Chr7	7368756	7369596	-	257
+MtrunA17_Chr7g0229931	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Late nodulin domain-containing protein	MtA17v6_Chr7g024330	MtrunA17Chr7	17719470	17719743	-	61
+MtrunA17_Chr7g0230381	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Plasmodesmata-located protein (PDLP8-like)	MtA17v6_Chr7g025030	MtrunA17Chr7	19060678	19063720	+	287
+MtrunA17_Chr7g0232841	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Histone methyltransferase SDG subfamily (MtSDG55)	MtA17v6_Chr7g028700	MtrunA17Chr7	23170387	23172018	+	543
+MtrunA17_Chr7g0245431	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Stigma1 / GRI (MtSTIG/GRI/14)	MtA17v6_Chr7g046830	MtrunA17Chr7	34480495	34481010	-	171
+MtrunA17_Chr7g0254804	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Alpha-L-arabinofuranosidase (ASD1-like)	MtA17v6_Chr7g059720	MtrunA17Chr7	40959473	40963960	+	660
+MtrunA17_Chr7g0255351	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Mpv17/PMP22	MtA17v6_Chr7g060430	MtrunA17Chr7	41315366	41325505	+	267
+MtrunA17_Chr7g0260771	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Histone H1 (MtH1.4)	MtA17v6_Chr7g067810	MtrunA17Chr7	45494388	45495662	+	306
+MtrunA17_Chr8g0336781	model replaced by the v6 model (v5 model disrupted by a sequence correction)	1-aminocyclopropane-1-carboxylate oxidase homolog (ACO homolog 3-like)	MtA17v6_Chr8g003040	MtrunA17Chr8	1892797	1895370	+	365
+MtrunA17_Chr8g0343211	model replaced by the v6 model (v5 model disrupted by a sequence correction)	PGG domain-containing protein	MtA17v6_Chr8g011090	MtrunA17Chr8	6663237	6663986	+	249
+MtrunA17_Chr8g0353071	model replaced by the v6 model (v5 model disrupted by a sequence correction)	RNA PolV (MtNRPE1 )	MtA17v6_Chr8g023980	MtrunA17Chr8	14826959	14846072	+	2160
+MtrunA17_Chr8g0374631	model replaced by the v6 model (v5 model disrupted by a sequence correction)	WEB family protein	MtA17v6_Chr8g053780	MtrunA17Chr8	36560550	36561515	-	321
+MtrunA17_Chr8g0383131	model replaced by the v6 model (v5 model disrupted by a sequence correction)	Large ribosomal subunit protein eL6x	MtA17v6_Chr4g077890	MtrunA17Chr8	42517199	42519142	+	234
+MtrunA17_Chr8g0391111	model replaced by the v6 model (v5 model disrupted by a sequence correction)	AMSH-like ubiquitin thioesterase (AMSH1-like)	MtA17v6_Chr4g087700	MtrunA17Chr8	48066579	48074978	-	511

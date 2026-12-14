@@ -1,0 +1,41 @@
+idx	gene_id	my_tf	my_family	note
+1	MtrunA17_Chr1g0181381	yes	C2H2	MtJKD IDD/BIRD
+2	MtrunA17_Chr1g0194121	yes	SBP	MtSPL1
+3	MtrunA17_Chr1g0198651	yes	C2H2	MtWIP6
+4	MtrunA17_Chr1g0199681	yes	ARF	B3+ARF
+5	MtrunA17_Chr2g0282441	yes	Dof	MtDASH
+6	MtrunA17_Chr2g0312321	yes	NAC	MtNAC1
+7	MtrunA17_Chr2g0326381	yes	C2H2	MtBIB IDD
+8	MtrunA17_Chr3g0114841	yes	GRAS	MtNSP2 (PlantTFDB GRAS)
+9	MtrunA17_Chr3g0122351	yes	CAMTA	MtCAMTA3
+10	MtrunA17_Chr3g0141931	yes	TALE	BELL + KN homeobox
+11	MtrunA17_Chr4g0042481	yes	Dof	CDF
+12	MtrunA17_Chr4g0050401	yes	CAMTA	MtCAMTA4
+13	MtrunA17_Chr4g0061561	yes	TCP	MtTCP5B
+14	MtrunA17_Chr5g0400241	yes	G2-like/ARR-B	APRR2-like receiver + GARP Myb
+15	MtrunA17_Chr5g0402631	yes	G2-like	HHO5-like GARP (SHLQKYR); curated name 'Nodule-specific Glycine-rich' contradicted
+16	MtrunA17_Chr5g0405951	yes	bZIP	MtFDa
+17	MtrunA17_Chr5g0412461	yes	MIKC_MADS	SVP-like
+18	MtrunA17_Chr5g0417211	yes	ARF	MtARF14
+19	MtrunA17_Chr5g0417561	yes	Dof	CDF
+20	MtrunA17_Chr5g0425561	yes	ERF	MtWXP1 RAP2-4-like
+21	MtrunA17_Chr5g0440591	yes	EIL	MtEIN3
+22	MtrunA17_Chr6g0453321	yes	Dof	CDF
+23	MtrunA17_Chr6g0473781	yes	ERF	MtCBF3 DREB1
+24	MtrunA17_Chr6g0474371	yes	MIKC_MADS	AGL6-like
+25	MtrunA17_Chr7g0219461	yes	TCP	MtTCP13
+26	MtrunA17_Chr7g0223971	yes	ARR-B	divergent GARP: B-motif SHLQKYR at 167 not detected by r87
+27	MtrunA17_Chr7g0229101	yes	MYB	MtRH1 MYB113-like (one repeat detected)
+28	MtrunA17_Chr7g0233521	yes	B3	VRN1-like 2xB3
+29	MtrunA17_Chr7g0233561	yes	B3	VRN1-like 2xB3
+30	MtrunA17_Chr7g0239441	yes	C2H2	MtRSD single C2H2 TAC1-like (characterized repressor)
+31	MtrunA17_Chr7g0249811	yes	bHLH	MtTSAR1
+32	MtrunA17_Chr7g0275891	yes	ARR-B	receiver + GARP
+33	MtrunA17_Chr8g0335311	yes	ERF	MtEDN1
+34	MtrunA17_Chr8g0343451	yes	NF-YA	MtNF-YA8
+35	MtrunA17_Chr8g0344101	yes	GRAS	MtNSP1
+36	MtrunA17_Chr8g0350761	no	-	MtRRB8: receiver only, no GARP motif or Myb signature; weak RR homology (29%)
+37	MtrunA17_Chr8g0353981	yes	LBD	MtAS2
+38	MtrunA17_Chr8g0371411	fragment	bZIP	MtFDb 139 aa: basic region at 108-124 then ends, no leucine zipper (truncated)
+39	MtrunA17_Chr8g0376881	yes	ARR-B	receiver + GARP
+40	MtrunA17_Chr8g0390971	yes	CO-like	B-box + CCT

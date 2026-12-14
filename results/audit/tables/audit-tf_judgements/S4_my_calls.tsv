@@ -1,0 +1,41 @@
+idx	gene_id	my_support	note
+1	MtrunA17_Chr1g0192691	no	RNA pseudouridine synthase, not pyrophosphatase
+2	MtrunA17_Chr1g0193981	no	L-cysteine desulfhydrase (66% full), not isopenicillin-N epimerase
+3	MtrunA17_Chr1g0201781	partly	thioredoxin y1: reduces protein disulfides but is not the EC enzyme
+4	MtrunA17_Chr1g0208221	partly	cyclase-like (family includes bacterial kynurenine formamidase KynB); plant activity unknown
+5	MtrunA17_Chr2g0286271	no	monothiol glutaredoxin, not thioredoxin reductase
+6	MtrunA17_Chr2g0293471	partly	96-aa fragment of a TOP2 homolog
+7	MtrunA17_Chr2g0298371	yes	EF-1alpha (EC 3.6.5.3 is the EF-Tu/EF-1a GTPase name); model lacks G-domain
+8	MtrunA17_Chr2g0303881	partly	subtilase SBT1.9-like: S8 family right, TPPII wrong
+9	MtrunA17_Chr2g0318291	yes	EF-1alpha G-domain piece; EC name correct
+10	MtrunA17_Chr2g0327971	no	ACT-domain protein ACR9, not GlnD uridylyltransferase
+11	MtrunA17_Chr3g0082411	partly	flavodoxin-like NAD(P)H:quinone reductase: first EC right, complex-I EC wrong
+12	MtrunA17_Chr3g0097491	no	LRR-RLP fragment, no kinase domain
+13	MtrunA17_Chr3g0126651	no	71-aa CSLD fragment; xylan synthase unsupported
+14	MtrunA17_Chr3g0139081	yes	xyloglucan glycosyltransferase CSLC5 (80%): generic name correct
+15	MtrunA17_Chr4g0000751	no	NdhE/ND4L 98%: methanogen hydrogenase name wrong
+16	MtrunA17_Chr4g0005161	yes	MIF/D-dopachrome tautomerase (EC 5.3.x): generic name correct
+17	MtrunA17_Chr4g0006921	no	LRR-RLP, no kinase
+18	MtrunA17_Chr4g0006961	no	LRR-RLP, no kinase
+19	MtrunA17_Chr4g0008191	no	LRR-RLP, no kinase
+20	MtrunA17_Chr4g0047431	partly	GRXS17 (Trx+3 GRX): generic disulfide-reductase, imprecise
+21	MtrunA17_Chr4g0057941	no	ABC1/ADCK atypical kinase, not ABC transporter
+22	MtrunA17_Chr4g0065631	yes	dual-specificity phosphatase: phosphoric monoester hydrolase correct (generic)
+23	MtrunA17_Chr4g0066801	no	monothiol glutaredoxin S2, not thioredoxin reductase
+24	MtrunA17_Chr4g0067421	partly	kinesin-13 (depolymerase): kinesin yes, plus-end-directed no
+25	MtrunA17_Chr4g0069141	partly	kinesin-12 (POK-like): kinesin yes, direction unverified
+26	MtrunA17_Chr5g0396251	no	generic alpha/beta hydrolase; palmitoyl-CoA hydrolase unsupported
+27	MtrunA17_Chr5g0398521	partly	ARK kinesin: kinesin yes, direction unverified
+28	MtrunA17_Chr5g0440331	yes	CNX1 (MogA/MoeA transferase activities): generic name correct
+29	MtrunA17_Chr5g0441491	no	LRR-RLP fragment, no kinase
+30	MtrunA17_Chr6g0459531	partly	FIGL1 AAA ATPase (MT-severing clade; plant role in recombination)
+31	MtrunA17_Chr6g0469721	no	LRR-RLP fragment, no kinase
+32	MtrunA17_Chr6g0485471	partly	kinesin-13B: kinesin yes, plus-end-directed no
+33	MtrunA17_Chr7g0215451	no	alpha/beta hydrolase (S33), not acyltransferase
+34	MtrunA17_Chr7g0226941	partly	GDSL esterase/lipase; GDSL family has one alpha-fucosidase (FXG1) but this is not it
+35	MtrunA17_Chr7g0235781	partly	DPM3 non-catalytic subunit of DPM synthase
+36	MtrunA17_Chr7g0254961	partly	TOC34 GTPase, not a small monomeric (Ras-type) GTPase
+37	MtrunA17_Chr7g0269971	partly	S9 glutamyl endopeptidase; acylaminoacyl-peptidase over-specific
+38	MtrunA17_Chr7g0275431	no	gamma-tubulin 96%: purine-nucleoside phosphorylase wrong
+39	MtrunA17_Chr8g0353761	no	85-aa LRR fragment, no kinase
+40	MtrunA17_Chr8g0375611	no	61-aa 2OG-oxygenase fragment; codeine demethylase unsupported

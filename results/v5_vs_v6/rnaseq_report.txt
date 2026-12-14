@@ -1,0 +1,101 @@
+== mapping / assignment (% of 3M pairs)
+      sample genome  mapped_pct  mapq10_pct  organelle_pct  assigned_pct  no_feature_pct  ambiguous_pct  low_mapq_pct
+  root_0h_r1     v5       99.56       95.31           0.04         84.47           10.84           0.36          3.94
+  root_0h_r1  v6org       99.57       95.28           0.02         84.45           10.90           0.29          3.98
+  root_0h_r2     v5       99.53       96.93           0.04         86.10           10.77           0.38          2.33
+  root_0h_r2  v6org       99.53       96.92           0.02         86.09           10.87           0.29          2.35
+  root_0h_r3     v5       99.44       96.42           0.06         86.49            9.91           0.37          2.74
+  root_0h_r3  v6org       99.44       96.42           0.03         86.42           10.07           0.27          2.75
+ root_48h_r1     v5       99.14       97.01           0.03         87.29            9.72           0.32          1.86
+ root_48h_r1  v6org       99.14       97.00           0.02         87.18            9.88           0.24          1.89
+ root_48h_r2     v5       99.37       97.21           0.03         86.79           10.39           0.34          1.92
+ root_48h_r2  v6org       99.37       97.22           0.02         86.70           10.56           0.25          1.92
+ root_48h_r3     v5       98.66       96.36           0.03         86.80            9.60           0.31          2.00
+ root_48h_r3  v6org       98.67       96.31           0.02         86.68            9.73           0.25          2.06
+shoot_48h_r1     v5       98.94       95.76           0.07         92.09            2.18           1.77          2.92
+shoot_48h_r1  v6org       98.94       95.77           0.07         92.20            2.37           1.48          2.91
+        mapped_pct  mapq10_pct  assigned_pct  no_feature_pct  ambiguous_pct  low_mapq_pct
+genome                                                                                   
+v5           99.23       96.43         87.15            9.06           0.55          2.53
+v6org        99.24       96.42         87.10            9.20           0.44          2.55
+
+== v5<->v6 gene groups (root samples, mean CPM)
+                                                          groups  v5_reads  v6_reads  median_abs_log2  frac_change_gt_1_5x  v5_read_pct  v6_read_pct
+type                                                                                                                                                
+1:1 same                                                   19670  13448989  13366134         0.001199             0.038027        86.55        86.09
+1:1 modified                                                1132    727138    730376         0.013155             0.091873         4.68         4.70
+n:1                                                          496    468769    481589         0.038573             0.042339         3.02         3.10
+n:n                                                          301    410836    413479         0.025784             0.059801         2.64         2.66
+1:1 v5 model (lifted)                                       1249    334539    309760         0.001032             0.138511         2.15         2.00
+1:n                                                          117    101817    102867         0.041208             0.162393         0.66         0.66
+v6 only (lncRNA)                                             186         0     44847         1.998014             1.000000         0.00         0.29
+v6 only (new)                                                329         0     37064         1.986736             1.000000         0.00         0.24
+v6 only ()                                                     2         0        92         1.864207             1.000000         0.00         0.00
+v5 only (no v6 model)                                          7      1588         0         3.856302             1.000000         0.01         0.00
+v5 only (not placed on v6 (Liftoff))                           9      1648         0         3.373647             1.000000         0.01         0.00
+v5 only (organelle gene (v6 has no organelle sequences))      15      3668         0         2.057229             1.000000         0.02         0.00
+
+1:1 expressed groups: 22051; Pearson r of log2(CPM+1) = 0.9742; >1.5x different: 1025 (4.6%); >2x: 671
+  1:1 modified: 1132 groups, >1.5x different 9.2%, >2x 4.9%
+  1:1 same: 19670 groups, >1.5x different 3.8%, >2x 2.3%
+  1:1 v5 model (lifted): 1249 groups, >1.5x different 13.9%, >2x 13.5%
+
+v6-only gene groups: 13992; expressed (mean CPM >= 1): 517; reads 0.56% of v6 assigned
+v6_classes
+lncRNA                  186
+unsupported_orf         167
+protein_coding           80
+gene_fragment            39
+lncRNA_candidate         28
+transposable_element      8
+pseudogene                7
+                          2
+
+== DE root 48h vs 0h (padj<0.05, |log2FC|>=1): v5 1006 genes, v6 971 genes
+as gene groups: v5 994, v6 968, shared 934 (Jaccard 0.909); v5-only 60, v6-only 34
+v6-only DE groups by group type: [('v6 only (new)', 10), ('1:1 same', 8), ('v6 only (lncRNA)', 6), ('n:1', 5), ('1:n', 3), ('n:n', 1), ('1:1 modified', 1)]
+v5-only DE groups by group type: [('1:1 same', 31), ('n:n', 12), ('n:1', 8), ('v5 only (organelle gene (v6 has no organelle sequences))', 3), ('1:1 v5 model (lifted)', 3), ('1:1 modified', 2), ('1:n', 1)]
+of the v6-only DE groups, 15 are borderline in v5 (padj<0.2 & |lfc|>=0.8); of the v5-only, 37 are borderline in v6
+shared DE groups: log2FC correlation 0.9986; sign agreement 1.0000
+top v6-only DE genes:
+   MtA17v6_Chr4g012510 v6 only (new) -1.64 2.63e-05 316.8 Unsupported ORF (no transcript, homology or domain evidence) 
+   MtA17v6_Chr1g027130 1:1 same -1.48 4.74e-02 248.4 1-aminocyclopropane-1-carboxylate oxidase homolog 1-like MtrunA17_Chr1g0167911
+   MtA17v6_Chr6g039590 v6 only (new) -3.76 1.87e-04 154.2 Trypsin and protease inhibitor domain-containing protein 
+   MtA17v6_Chr7g051700 n:1 -1.42 2.59e-02 119.5 Cytochrome P450 monooxygenase MtrunA17_Chr7g0248981;MtrunA17_Chr7g0248991;MtrunA17_Chr7g02
+   MtA17v6_Chr8g042410 1:n -1.42 3.57e-03 115.4 Gallate 1-beta-glucosyltransferase 84A24 (UGT84A24-like) MtrunA17_Chr8g0365811
+   MtA17v6_Chr5g046630 1:1 same -1.0 3.41e-02 101.5 CRAL-TRIO lipid binding domain, CRAL/TRIO domain-containing protein MtrunA17_Chr5g0425421
+   MtA17v6_Chr6g040250 1:n -1.03 1.40e-02 97.6 Carboxylesterase (CXE18-like) MtrunA17_Chr6g0477251
+   MtA17v6_Chr5g028480 1:1 same -1.45 4.65e-02 84.4 2-oxoadipate dioxygenase/decarboxylase, chloroplastic MtrunA17_Chr5g0416021
+   MtA17v6_Chr1g074410 n:1 1.14 2.16e-02 81.2 PTI1-like tyrosine-protein kinase MtrunA17_Chr1g0204221;MtrunA17_Chr1g0204231
+   MtA17v6_Chr2g014410 1:n -1.75 4.54e-02 80.6 Aspartic proteinase MtrunA17_Chr2g0287781
+   MtA17v6_Chr2g050620 v6 only (lncRNA) -1.53 7.94e-03 79.1 Long non-coding RNA 
+   MtA17v6_Chr4g083210 v6 only (lncRNA) -2.54 5.15e-03 79.1 Long non-coding RNA 
+   MtA17v6_Chr5g072520 v6 only (lncRNA) -3.76 7.86e-03 68.7 Long non-coding RNA 
+   MtA17v6_Chr4g056070 v6 only (new) -5.13 6.24e-03 54.2 Uncharacterized protein 
+   MtA17v6_Chr5g056110 v6 only (new) -1.6 4.30e-02 49.8 Unsupported ORF (no transcript, homology or domain evidence) 
+   MtA17v6_Chr4g075510 v6 only (new) -2.73 9.38e-03 46.2 Possible non-coding RNA (short ORF of 53 aa without coding evidence) 
+   MtA17v6_Chr7g008340 n:1 -1.46 7.34e-03 46.1 NLI interacting factor-like phosphatase domain-containing protein MtrunA17_Chr7g0219511;MtrunA17_Chr7g0219521
+   MtA17v6_Chr7g009320 v6 only (new) -1.9 4.67e-02 45.4 Possible non-coding RNA (short ORF of 49 aa without coding evidence) 
+   MtA17v6_Chr3g081690 1:1 same -1.89 4.65e-02 39.3 Cyclic nucleotide-gated channel (MtCNGC14) MtrunA17_Chr3g0139071
+   MtA17v6_Chr4g061290 1:1 same -2.97 4.52e-02 34.0 Plant-specific domain TIGR01615 family protein MtrunA17_Chr4g0047221
+   MtA17v6_Chr2g014440 1:n -3.65 6.13e-03 30.1 Aspartic proteinase MtrunA17_Chr2g0287781
+   MtA17v6_Chr4g064630 v6 only (new) 3.78 7.03e-06 27.9 Uncharacterized protein 
+   MtA17v6_Chr5g075550 1:1 same -1.67 4.11e-02 25.1 NAD(P)H-dependent 6'-deoxychalcone synthase MtrunA17_Chr5g0447941
+   MtA17v6_Chr3g088040 v6 only (new) -2.28 8.22e-03 22.8 Unsupported ORF (no transcript, homology or domain evidence) 
+   MtA17v6_Chr3g069220 v6 only (new) -2.06 4.78e-02 17.0 Unsupported ORF (no transcript, homology or domain evidence) 
+
+== read flow, root_0h_r1 (read pairs)
+    2492569  83.09%  assigned in both: same gene group
+     306161  10.21%  v5 Unassigned_NoFeatures -> v6 Unassigned_NoFeatures
+     113996   3.80%  v5 Unassigned_MappingQuality -> v6 Unassigned_MappingQuality
+      20014   0.67%  v5 assigned -> v6 Unassigned_NoFeatures
+      18207   0.61%  v5 Unassigned_NoFeatures -> v6 assigned
+      13883   0.46%  assigned in both: DIFFERENT gene group
+      11508   0.38%  v5 Unassigned_Unmapped -> v6 Unassigned_Unmapped
+       5438   0.18%  v5 Unassigned_Ambiguity -> v6 Unassigned_Ambiguity
+       5161   0.17%  v5 Unassigned_Ambiguity -> v6 assigned
+       4585   0.15%  v5 assigned -> v6 Unassigned_MappingQuality
+       3688   0.12%  v5 Unassigned_MappingQuality -> v6 assigned
+       3057   0.10%  v5 assigned -> v6 Unassigned_Ambiguity
+        808   0.03%  v5 Unassigned_NoFeatures -> v6 Unassigned_MappingQuality
+        571   0.02%  v5 Unassigned_MappingQuality -> v6 Unassigned_NoFeatures

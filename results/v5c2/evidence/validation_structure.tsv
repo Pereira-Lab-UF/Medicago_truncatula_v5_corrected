@@ -1,0 +1,48 @@
+group	check	result	failures	checked	note
+genome	sequences as in chrom.sizes	ok	0	42	
+genome	masked contigs are all N	ok	0	10	
+genome	only upper-case A, C, G, T, N	ok	0	42	
+gff3	gene and transcript IDs unique	ok	0	122717	
+gff3	every gene has a transcript	ok	0	51883	
+gff3	every transcript has an exon	ok	0	70834	
+gff3	transcript inside its gene (sequence, strand, span)	ok	0	70834	
+gff3	exons on the transcript's sequence and strand, spanning it exactly	ok	0	70834	
+gff3	exons of a transcript do not overlap	ok	0	70834	
+gff3	CDS segments inside exons	ok	0	60624	
+gff3	no feature on a masked contig	ok	0	879440	
+gff3	coordinates inside the sequence	ok	0	879440	
+cds	protein-coding CDS: length a multiple of 3 (models changed or added here)	ok	0	52900	
+cds	protein-coding CDS: no internal stop codon (models changed or added here)	ok	0	52900	
+cds	r1.9 models published with a partial or read-through CDS	ok	0	52900	none
+cds	protein-coding CDS without ATG start / without stop codon (partial models; not an error)	ok	0	52900	6 / 3
+introns	canonical ends, INRAE r1.9 transcripts	ok	0	135621	135612 canonical (99.99 %)
+introns	canonical ends, transcripts from v6 or RefSeq models	ok	0	130625	130592 canonical (99.97 %)
+gtf	check_gtf.py on the five GTFs	ok	0	5	MtrunA17r5.0c2.all.gtf.gz 51883 genes 70834 tx OK | MtrunA17r5.0c2.counting.gtf.gz 51595 genes 70546 tx OK | MtrunA17r5.0c2.scRNA.gtf.gz 49430 genes 68381 tx OK | MtrunA17r5.0c2_on_MtrunA17r5.0.counting.gtf.gz 51595 genes 70546 tx OK | MtrunA17r5.0c2_on_MtrunA17r5.0.scRNA.gtf.gz 49430 genes 68381 tx OK
+gtf	all GTF = genes and transcripts of the GFF3	ok	0	122717	
+gtf	counting GTF = all GTF minus the listed exclusions	ok	0	51883	
+gtf	scRNA GTF is a subset of the counting GTF	ok	0	49430	
+gtf	counting GTF on published coordinates: genes also in the all GTF	ok	0	51595	
+sequences	proteins without internal stop	ok	0	52898	
+sequences	protein IDs are transcripts of protein-coding genes	ok	0	52898	
+sequences	primary proteins: one per protein-coding gene of the counting GTF	ok	0	33952	
+sequences	transcript FASTA = transcripts of the counting GTF	ok	0	70546	
+tables	gene table = genes of the GFF3	ok	0	51883	
+tables	gene table class = GFF3 gene_class	ok	0	51883	
+tables	every r1.9 gene has a row in the r1.9 ID map	ok	0	52689	
+tables	targets of the r1.9 ID map exist	ok	0	52689	
+tables	every release-1 gene has a row in the release map	ok	0	51768	
+tables	every gene of this release is in the release map	ok	0	51883	
+tables	tx2gene = transcripts of the GFF3, and covers the transcript FASTA	ok	0	70834	
+original	same genes and transcripts as on the corrected genome	ok	0	122717	
+original	every transcript has an exon	ok	0	70834	
+original	CDS of models from v6 or RefSeq translate on the published genome	ok	0	2878	
+original	coordinates inside the published sequences	ok	0	877679	
+vcf	corrections_v5_coordinates.vcf.gz: sorted	ok	0	36146	
+vcf	corrections_v5_coordinates.vcf.gz: REF matches the published genome	ok	0	36146	
+vcf	corrections_v5_coordinates.vcf.gz: records do not overlap	ok	0	36146	
+vcf	corrections_v5_coordinates.vcf.gz: tabix query MtrunA17Chr1:1-1,000,000	ok	0	43	
+vcf	differences_not_applied_v5_coordinates.vcf.gz: sorted	ok	0	16096	
+vcf	differences_not_applied_v5_coordinates.vcf.gz: REF matches the published genome	ok	0	16096	
+vcf	differences_not_applied_v5_coordinates.vcf.gz: tabix query MtrunA17Chr1:1-1,000,000	ok	0	15	
+vcf	records flagged LRC do not overlap each other or the corrections	ok	0	1480	
+md5	md5sums.txt verifies	ok	0	95	

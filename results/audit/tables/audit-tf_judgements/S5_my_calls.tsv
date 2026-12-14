@@ -1,0 +1,43 @@
+idx	gene_id	acronym	contradicted	protein_is	likely_origin
+1	MtrunA17_Chr1g0148791	MtFIE.1	yes	LEUNIG ortholog (71%)	A: PcG family survey (Zhao 2021), WD40-based
+2	MtrunA17_Chr1g0156211	MtNodGRP5	yes	DEAH-helicase fragment, no Gly-rich SSP	B: SSP name on overlapping host gene
+3	MtrunA17_Chr1g0183621	MtCYP96J18	yes	VPS2/CHMP2 (ESCRT-III)	C: Mt4.0 fused model split in v5; name followed the VPS2 piece (P450 piece = MtrunA17_Chr1g0183611)
+4	MtrunA17_Chr1g0185501	MtFIE.3	yes	WDR5B	A
+5	MtrunA17_Chr1g0197551	MtFIE.4	yes	coatomer alpha	A
+6	MtrunA17_Chr1g0206111	MtBBPI16	yes	chitinase-like CTL1	B
+7	MtrunA17_Chr2g0295791	MtFIE.5	yes	PRL1	A
+8	MtrunA17_Chr2g0316141	MtLAT52/POE_23	yes	class III peroxidase	B/D: SSP name; Mt4 gene is a peroxidase paralog
+9	MtrunA17_Chr2g0321211	MtFIE.6	yes	HIRA	A
+10	MtrunA17_Chr2g0331961	MtFIE.7	yes	coatomer beta' fragment	A
+11	MtrunA17_Chr2g0331981	MtFIE.8	yes	coatomer beta'	A
+12	MtrunA17_Chr2g0332761	MtLP17	yes	NUP93	B
+13	MtrunA17_Chr3g0092161	MtNodGRP20	yes	EMB514 (DUF3223)	B
+14	MtrunA17_Chr3g0103361	MtFIE.9	yes	THO3	A
+15	MtrunA17_Chr3g0123651	MtZR1	yes	DUF617/MIZ1-like, not PRAF	D: wrong gene ID in curated list/source
+16	MtrunA17_Chr3g0124951	MtHDMA4	yes	SWI3C	A: HMG survey (Lopez 2022), SWIRM-based
+17	MtrunA17_Chr3g0132021	MtHDMA5	yes	SWI3A	A
+18	MtrunA17_Chr3g0136971	MtFIE.10	yes	TAF5	A
+19	MtrunA17_Chr3g0144301	MtHDMA7	yes	SWI3B	A
+20	MtrunA17_Chr4g0004241	MtFIE.12	yes	coatomer beta'	A
+21	MtrunA17_Chr4g0026671	MtFIE.13	yes	HIRA	A
+22	MtrunA17_Chr4g0034851	MtHDMA8	yes	SWI3D	A
+23	MtrunA17_Chr4g0035611	MtFIE.14	yes	coatomer alpha	A
+24	MtrunA17_Chr4g0053451	MtNodGRP24	yes	MRG1 chromodomain protein	B
+25	MtrunA17_Chr4g0053651	MtFIE.15	yes	HOS15/TBL1-like	A
+26	MtrunA17_Chr4g0065301	MtSTP7_5|MtSTP7.2	yes	TM9SF11 (EMP70)	D: LeGOO Mt4 ID maps to another v5 gene (INRAE table)
+27	MtrunA17_Chr4g0067151	MtFIE.16	yes	WDR5A	A
+28	MtrunA17_Chr4g0070791	MtFIE.17	yes	VIP3/SKI8	A
+29	MtrunA17_Chr5g0394641	MtHAG28	yes	NETWORKED 1A (NET/KIP1-like)	A: HMG survey (51 HAGs vs 3 in Arabidopsis)
+30	MtrunA17_Chr5g0405851	MtFIE.18	yes	PRP4	A
+31	MtrunA17_Chr5g0438861	MtHDMA9	yes	SWI3B	A
+32	MtrunA17_Chr5g0439331	MtWAKL8	yes	LysM-RLK (= MtLYR4, same Mt4 gene)	D: two names on one Mt4 gene; r1.6-only locus
+33	MtrunA17_Chr6g0448921	MtFIE.19	yes	katanin p80	A
+34	MtrunA17_Chr6g0461061	MtFLOT7|MtVPY	partly	VAPYRIN 100% (MtVPY correct; FLOT7 co-name wrong, absent from current LeGOO)	E: EST-contig (TC117648) co-name only
+35	MtrunA17_Chr6g0484041	MtNCR674	yes	PR5-like receptor kinase	B/D (no Mt4 ID)
+36	MtrunA17_Chr6g0484701	MtPDF2	yes	PP2A A subunit	D
+37	MtrunA17_Chr7g0237271	MtFIE.20	yes	LEUNIG_HOMOLOG	A
+38	MtrunA17_Chr7g0238381	MtLFL	yes	52-aa ORF, no domain; RefSeq: no WOX at locus (TM9SF8 3' region)	D: locus assignment error
+39	MtrunA17_Chr7g0253321	MtNodGRP45	yes	H/ACA RNP GAR1	B
+40	MtrunA17_Chr7g0265601	MtLMI1b	yes	LRR-RLK PXC1-like	D
+41	MtrunA17_Chr8g0334831	MtF3'5'H-2	yes	UGT72B1-like glycosyltransferase	D
+42	MtrunA17_Chr8g0377441	MtMSI1.5	yes	GRWD1/HSD1 ortholog (shares RbAp48-type N-terminal domain)	A: PcG survey

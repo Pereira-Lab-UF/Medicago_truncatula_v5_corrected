@@ -1,0 +1,11 @@
+# r1.9 exon and CDS boundaries on v5c mapped back to v5 through the correction list (insertions.tsv)
+# a shift means the feature ends inside a homopolymer/tandem repeat whose inserted unit can sit on either side
+feature	back_mapping	features
+CDS	exact	158300
+CDS	start +0, end +1	12
+CDS	start +0, end +2	1
+exon	exact	184474
+exon	start +0, end +1	82
+exon	start +0, end +2	13
+exon	start +0, end +4	1
+exon	start +0, end +6	1

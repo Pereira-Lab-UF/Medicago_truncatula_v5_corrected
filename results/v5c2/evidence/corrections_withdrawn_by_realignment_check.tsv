@@ -1,0 +1,436 @@
+v5_seq	v5_pos_1based	type	len	cluster	rule	not_confirmed_because
+MtrunA17Chr1	23402504	INS	1	c3243	R3	v6 still differs from the corrected genome within 3 bp (deletion in v6 of 1 bp at 23402504); 2 regions of v6 align to the site
+MtrunA17Chr1	23402536	INS	1	c3243	R3	2 regions of v6 align to the site
+MtrunA17Chr1	23402638	INS	1	c3244	R3	v6 still differs from the corrected genome within 3 bp (deletion in v6 of 2 bp at 23402638); 2 regions of v6 align to the site
+MtrunA17Chr1	23402656	INS	1	c3244	R3	v6 still differs from the corrected genome within 3 bp (deletion in v6 of 1 bp at 23402656); 2 regions of v6 align to the site
+MtrunA17Chr2	26286971	SNV	1	c9159	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 26286971); 9 regions of v6 align to the site
+MtrunA17Chr2	30888119	INS	1	c9973	C	no confident alignment of v6 covers the site
+MtrunA17Chr2	37894803	INS	1	c10692	M2	v6 still differs from the corrected genome within 3 bp (deletion in v6 of 2 bp at 37894803); 2 regions of v6 align to the site
+MtrunA17Chr2	48492899	INS	1	c11657	C	2 regions of v6 align to the site
+MtrunA17Chr2	48493303	INS	1	c11658	R3	v6 still differs from the corrected genome within 3 bp (insertion in v6 of 4 bp at 48493303); 2 regions of v6 align to the site
+MtrunA17Chr2	51965250	DEL	3	c11937	R3	2 regions of v6 align to the site
+MtrunA17Chr2	51965272	DEL	1	c11937	R3	2 regions of v6 align to the site
+MtrunA17Chr2	51965330	DEL	5	c11938	R3	2 regions of v6 align to the site
+MtrunA17Chr2	51965358	INS	1	c11938	R3	2 regions of v6 align to the site
+MtrunA17Chr2	51965742	DEL	3	c11941	R3	2 regions of v6 align to the site
+MtrunA17Chr2	51965773	DEL	1	c11941	R3	v6 still differs from the corrected genome within 3 bp (deletion in v6 of 1 bp at 51965772); 2 regions of v6 align to the site
+MtrunA17Chr3	14334752	SNV	1	c13421	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14334752); 2 regions of v6 align to the site
+MtrunA17Chr3	14335347	SNV	1	c13428	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14335347); 2 regions of v6 align to the site
+MtrunA17Chr3	14335360	DEL	38	c13428	H	2 regions of v6 align to the site
+MtrunA17Chr3	14335414	SNV	1	c13428	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14335414); 2 regions of v6 align to the site
+MtrunA17Chr3	14341273	SNV	1	c13459	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14341273); 2 regions of v6 align to the site
+MtrunA17Chr3	14341288	SNV	1	c13459	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14341288); 2 regions of v6 align to the site
+MtrunA17Chr3	14349993	INS	1	c13518	C	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14349993); 2 regions of v6 align to the site
+MtrunA17Chr3	14350313	SNV	1	c13522	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14350313); 2 regions of v6 align to the site
+MtrunA17Chr3	14350635	SNV	1	c13524	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14350635); 2 regions of v6 align to the site
+MtrunA17Chr3	14350756	SNV	1	c13525	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14350756); 2 regions of v6 align to the site
+MtrunA17Chr3	14350916	SNV	1	c13526	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14350916); 2 regions of v6 align to the site
+MtrunA17Chr3	14351007	SNV	1	c13527	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14351007); 2 regions of v6 align to the site
+MtrunA17Chr3	14351082	SNV	1	c13528	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14351082); 2 regions of v6 align to the site
+MtrunA17Chr3	14351178	SNV	1	c13529	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14351178); 2 regions of v6 align to the site
+MtrunA17Chr3	14351197	SNV	1	c13529	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14351197); 2 regions of v6 align to the site
+MtrunA17Chr3	14351300	SNV	1	c13530	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14351300); 2 regions of v6 align to the site
+MtrunA17Chr3	14351314	DEL	2	c13530	M2	v6 still differs from the corrected genome within 3 bp (insertion in v6 of 2 bp at 14351316); 2 regions of v6 align to the site
+MtrunA17Chr3	14351316	SNV	1	c13530	M2	v6 still differs from the corrected genome within 3 bp (insertion in v6 of 2 bp at 14351316); 2 regions of v6 align to the site
+MtrunA17Chr3	14351501	SNV	1	c13532	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14351501); 2 regions of v6 align to the site
+MtrunA17Chr3	14352094	SNV	1	c13534	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14352094); 2 regions of v6 align to the site
+MtrunA17Chr3	14352203	SNV	1	c13535	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14352203); 2 regions of v6 align to the site
+MtrunA17Chr3	14352241	SNV	1	c13535	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14352241); 2 regions of v6 align to the site
+MtrunA17Chr3	14352454	SNV	1	c13537	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14352454); 2 regions of v6 align to the site
+MtrunA17Chr3	14352775	SNV	1	c13538	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14352775); 2 regions of v6 align to the site
+MtrunA17Chr3	14352932	SNV	1	c13539	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14352932); 2 regions of v6 align to the site
+MtrunA17Chr3	14353040	SNV	1	c13540	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14353040); 2 regions of v6 align to the site
+MtrunA17Chr3	14353246	SNV	1	c13541	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 14353246); 2 regions of v6 align to the site
+MtrunA17Chr3	33514043	INS	1	c15291	R3	2 regions of v6 align to the site
+MtrunA17Chr4	19251656	INS	1	c19420	R3	2 regions of v6 align to the site
+MtrunA17Chr4	19653414	INS	1	c19751	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19653414); 3 regions of v6 align to the site
+MtrunA17Chr4	19653513	INS	1	c19752	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19653513); 3 regions of v6 align to the site
+MtrunA17Chr4	19653523	SNV	1	c19752	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19653523); 3 regions of v6 align to the site
+MtrunA17Chr4	19653737	INS	1	c19754	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19653737); 3 regions of v6 align to the site
+MtrunA17Chr4	19653767	SNV	1	c19754	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19653767); 3 regions of v6 align to the site
+MtrunA17Chr4	19653834	INS	1	c19755	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19653831); 3 regions of v6 align to the site
+MtrunA17Chr4	19654253	SNV	1	c19759	R3	3 regions of v6 align to the site
+MtrunA17Chr4	19654289	INS	1	c19759	R3	3 regions of v6 align to the site
+MtrunA17Chr4	19654838	INS	1	c19763	R3	3 regions of v6 align to the site
+MtrunA17Chr4	19655478	INS	1	c19764	R3	3 regions of v6 align to the site
+MtrunA17Chr4	19655568	INS	1	c19765	C	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19655569); 3 regions of v6 align to the site
+MtrunA17Chr4	19655843	INS	1	c19767	R3	3 regions of v6 align to the site
+MtrunA17Chr4	19655918	INS	1	c19768	R3	4 regions of v6 align to the site
+MtrunA17Chr4	22940647	INS	1	c20123	C	2 regions of v6 align to the site
+MtrunA17Chr5	35658445	INS	1	c28106	R3	v6 still differs from the corrected genome within 3 bp (insertion in v6 of 1 bp at 35658445); 5 regions of v6 align to the site
+MtrunA17Chr6	20319496	SNV	1	c31159	R3	5 regions of v6 align to the site
+MtrunA17Chr6	20319522	INS	1	c31159	R3	5 regions of v6 align to the site
+MtrunA17Chr6	20320208	INS	1	c31162	R3	2 regions of v6 align to the site
+MtrunA17Chr6	20320212	SNV	1	c31162	R3	2 regions of v6 align to the site
+MtrunA17Chr6	20320497	INS	2	c31163	R3	2 regions of v6 align to the site
+MtrunA17Chr6	20320867	INS	1	c31165	C	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20320864); 3 regions of v6 align to the site
+MtrunA17Chr6	20320998	INS	1	c31166	R3	3 regions of v6 align to the site
+MtrunA17Chr6	20321016	SNV	1	c31166	R3	3 regions of v6 align to the site
+MtrunA17Chr6	20321281	INS	1	c31168	M2	3 regions of v6 align to the site
+MtrunA17Chr6	20321767	INS	1	c31171	C	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20321765); 4 regions of v6 align to the site
+MtrunA17Chr6	20321866	INS	1	c31172	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20321866); 4 regions of v6 align to the site
+MtrunA17Chr6	20321875	INS	1	c31172	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20321878); 4 regions of v6 align to the site
+MtrunA17Chr6	20322135	SNV	1	c31174	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20322135); 5 regions of v6 align to the site
+MtrunA17Chr6	20322167	SNV	1	c31174	H	5 regions of v6 align to the site
+MtrunA17Chr6	20322175	SNV	1	c31174	H	5 regions of v6 align to the site
+MtrunA17Chr6	20322186	SNV	1	c31174	H	5 regions of v6 align to the site
+MtrunA17Chr6	20322190	SNV	1	c31174	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20322190); 5 regions of v6 align to the site
+MtrunA17Chr6	20322216	INS	1	c31174	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20322213); 5 regions of v6 align to the site
+MtrunA17Chr6	20322218	SNV	1	c31174	H	5 regions of v6 align to the site
+MtrunA17Chr6	20322226	SNV	1	c31174	H	5 regions of v6 align to the site
+MtrunA17Chr6	20322240	SNV	1	c31174	H	5 regions of v6 align to the site
+MtrunA17Chr6	20322258	SNV	1	c31174	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20322258); 5 regions of v6 align to the site
+MtrunA17Chr6	20322289	INS	1	c31174	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20322289); 5 regions of v6 align to the site
+MtrunA17Chr6	20322428	SNV	1	c31175	R3	5 regions of v6 align to the site
+MtrunA17Chr6	20322436	SNV	1	c31175	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20322436); 5 regions of v6 align to the site
+MtrunA17Chr6	20322440	INS	1	c31175	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20322440); 5 regions of v6 align to the site
+MtrunA17Chr6	20322470	SNV	1	c31175	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20322470); 5 regions of v6 align to the site
+MtrunA17Chr6	20322688	INS	1	c31177	H	3 regions of v6 align to the site
+MtrunA17Chr6	20322714	INS	1	c31177	H	3 regions of v6 align to the site
+MtrunA17Chr6	20322723	INS	1	c31177	H	3 regions of v6 align to the site
+MtrunA17Chr6	20322745	INS	1	c31177	H	3 regions of v6 align to the site
+MtrunA17Chr6	20322767	INS	1	c31177	H	3 regions of v6 align to the site
+MtrunA17Chr6	20322775	INS	2	c31177	H	3 regions of v6 align to the site
+MtrunA17Chr6	20322863	INS	1	c31178	R3	3 regions of v6 align to the site
+MtrunA17Chr6	20322878	INS	1	c31178	R3	4 regions of v6 align to the site
+MtrunA17Chr6	20323045	INS	1	c31180	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20323045); 5 regions of v6 align to the site
+MtrunA17Chr6	20323056	DEL	8	c31180	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323069	INS	11	c31180	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323088	INS	1	c31180	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20323088); 5 regions of v6 align to the site
+MtrunA17Chr6	20323128	INS	2	c31180	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20323128); 5 regions of v6 align to the site
+MtrunA17Chr6	20323164	SNV	1	c31180	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20323164); 5 regions of v6 align to the site
+MtrunA17Chr6	20323534	INS	1	c31184	R3	6 regions of v6 align to the site
+MtrunA17Chr6	20323537	INS	1	c31184	R3	6 regions of v6 align to the site
+MtrunA17Chr6	20323547	SNV	1	c31184	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 20323546); 6 regions of v6 align to the site
+MtrunA17Chr6	20323593	INS	1	c31185	R3	5 regions of v6 align to the site
+MtrunA17Chr6	20323599	INS	1	c31185	R3	5 regions of v6 align to the site
+MtrunA17Chr6	20323667	SNV	1	c31186	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323677	SNV	1	c31186	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323696	INS	1	c31186	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323707	INS	2	c31186	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323707	SNV	1	c31186	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323714	INS	1	c31186	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323729	INS	2	c31186	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323775	INS	1	c31187	R3	5 regions of v6 align to the site
+MtrunA17Chr6	20323780	INS	1	c31187	R3	5 regions of v6 align to the site
+MtrunA17Chr6	20323818	INS	1	c31187	R3	5 regions of v6 align to the site
+MtrunA17Chr6	20323863	INS	1	c31188	C	5 regions of v6 align to the site
+MtrunA17Chr6	20323923	INS	1	c31189	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323930	SNV	1	c31189	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323968	INS	1	c31189	H	5 regions of v6 align to the site
+MtrunA17Chr6	20323992	SNV	1	c31189	H	5 regions of v6 align to the site
+MtrunA17Chr6	26399734	INS	1	c32417	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26399781	INS	1	c32418	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26399782	SNV	1	c32418	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26399783	SNV	1	c32418	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26399829	SNV	1	c32419	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26399835	SNV	1	c32419	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26400165	INS	1	c32420	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26400575	INS	1	c32421	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26401498	INS	1	c32423	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26401677	INS	2	c32424	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26401678	SNV	1	c32424	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26401837	INS	1	c32425	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26401874	INS	1	c32425	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26402851	INS	1	c32426	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26403580	INS	1	c32427	C	2 regions of v6 align to the site
+MtrunA17Chr6	26403607	INS	1	c32427	C	2 regions of v6 align to the site
+MtrunA17Chr6	26403631	INS	1	c32427	C	2 regions of v6 align to the site
+MtrunA17Chr6	26403865	INS	1	c32428	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26404447	INS	1	c32429	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26404560	INS	1	c32430	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26404968	INS	1	c32431	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26405152	SNV	1	c32432	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 26405152); 2 regions of v6 align to the site
+MtrunA17Chr6	26405162	INS	1	c32432	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26405501	INS	1	c32433	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26405939	INS	1	c32434	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26405961	INS	1	c32434	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26406151	INS	1	c32435	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26406185	INS	1	c32435	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26406235	INS	1	c32436	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26406311	INS	1	c32437	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26406475	SNV	1	c32438	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26406478	SNV	1	c32438	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26406480	SNV	1	c32438	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26406481	SNV	1	c32438	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26406570	INS	1	c32439	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26407376	INS	2	c32440	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26407377	SNV	1	c32440	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26407541	DEL	1	c32441	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26407741	INS	1	c32442	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26407760	INS	1	c32442	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408004	INS	1	c32443	C	2 regions of v6 align to the site
+MtrunA17Chr6	26408019	INS	1	c32443	C	2 regions of v6 align to the site
+MtrunA17Chr6	26408053	DEL	1	c32443	C	2 regions of v6 align to the site
+MtrunA17Chr6	26408265	INS	1	c32444	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408301	INS	1	c32444	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408445	INS	1	c32445	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408453	INS	1	c32445	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408603	INS	1	c32446	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408617	INS	1	c32446	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408766	SNV	1	c32447	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 26408766); 2 regions of v6 align to the site
+MtrunA17Chr6	26408769	INS	1	c32447	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 26408766); 2 regions of v6 align to the site
+MtrunA17Chr6	26408807	INS	1	c32447	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408876	INS	2	c32448	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408876	SNV	1	c32448	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26408997	DEL	1	c32449	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409038	INS	1	c32449	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409155	DEL	1	c32450	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409213	INS	2	c32451	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409214	SNV	1	c32451	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409247	INS	1	c32451	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409333	INS	1	c32452	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409370	INS	1	c32452	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409416	INS	1	c32453	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409445	INS	1	c32453	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409516	INS	1	c32454	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409569	INS	1	c32455	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409791	INS	1	c32457	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409823	INS	1	c32457	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26409964	INS	1	c32458	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26410048	INS	1	c32459	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26410070	INS	1	c32459	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26410148	DEL	1	c32460	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26410311	INS	1	c32461	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26410393	INS	1	c32462	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26410407	INS	1	c32462	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26410491	INS	1	c32463	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26410552	INS	1	c32464	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26410885	INS	1	c32465	C	2 regions of v6 align to the site
+MtrunA17Chr6	26410948	INS	1	c32466	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26411505	INS	1	c32467	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26411576	INS	1	c32468	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26411695	INS	1	c32469	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26411975	INS	1	c32470	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26412052	INS	1	c32471	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26412158	INS	1	c32472	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26412308	INS	1	c32473	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26412488	INS	1	c32474	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26412625	INS	1	c32475	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26413686	INS	1	c32476	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26414328	INS	1	c32477	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26419991	INS	1	c32478	C	2 regions of v6 align to the site
+MtrunA17Chr6	26420129	INS	1	c32479	C	2 regions of v6 align to the site
+MtrunA17Chr6	26422078	INS	1	c32480	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26423097	INS	1	c32481	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26423157	INS	1	c32482	C	2 regions of v6 align to the site
+MtrunA17Chr6	26424236	INS	1	c32483	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26428328	INS	1	c32484	C	2 regions of v6 align to the site
+MtrunA17Chr6	26434231	INS	1	c32486	C	2 regions of v6 align to the site
+MtrunA17Chr6	26438181	INS	11	c32487	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26484312	INS	1	c32490	C	2 regions of v6 align to the site
+MtrunA17Chr6	26493263	INS	1	c32491	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26493287	INS	1	c32491	R3	2 regions of v6 align to the site
+MtrunA17Chr6	26495284	INS	1	c32492	C	2 regions of v6 align to the site
+MtrunA17Chr6	30069474	INS	2	c32773	R3	3 regions of v6 align to the site
+MtrunA17Chr6	30070943	INS	1	c32780	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30070944); 3 regions of v6 align to the site
+MtrunA17Chr6	30070981	SNV	1	c32780	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30070981); 3 regions of v6 align to the site
+MtrunA17Chr6	30071021	INS	1	c32780	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30071021); 3 regions of v6 align to the site
+MtrunA17Chr6	30071039	INS	9	c32780	H	v6 still differs from the corrected genome within 3 bp (deletion in v6 of 10 bp at 30071039); 3 regions of v6 align to the site
+MtrunA17Chr6	30071064	INS	1	c32780	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30071064); 3 regions of v6 align to the site
+MtrunA17Chr6	30071086	SNV	1	c32780	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30071086); 3 regions of v6 align to the site
+MtrunA17Chr6	30071193	INS	1	c32781	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30071193); 3 regions of v6 align to the site
+MtrunA17Chr6	30071491	SNV	1	c32783	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30071491); 3 regions of v6 align to the site
+MtrunA17Chr6	30071523	SNV	1	c32783	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30071523); 3 regions of v6 align to the site
+MtrunA17Chr6	30071539	INS	1	c32783	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30071539); 3 regions of v6 align to the site
+MtrunA17Chr6	30073007	SNV	1	c32789	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30073007); 3 regions of v6 align to the site
+MtrunA17Chr6	30073010	SNV	1	c32789	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30073007); 3 regions of v6 align to the site
+MtrunA17Chr6	30073011	SNV	1	c32789	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30073010); 3 regions of v6 align to the site
+MtrunA17Chr6	30073044	SNV	1	c32789	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30073044); 3 regions of v6 align to the site
+MtrunA17Chr6	30073064	INS	1	c32789	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30073064); 3 regions of v6 align to the site
+MtrunA17Chr6	30073095	INS	1	c32789	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30073095); 3 regions of v6 align to the site
+MtrunA17Chr6	30073109	INS	1	c32789	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30073110); 3 regions of v6 align to the site
+MtrunA17Chr6	30074181	SNV	1	c32796	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30074181); 3 regions of v6 align to the site
+MtrunA17Chr6	30074399	SNV	1	c32798	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30074399); 3 regions of v6 align to the site
+MtrunA17Chr6	30074400	SNV	1	c32798	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30074399); 3 regions of v6 align to the site
+MtrunA17Chr6	42058703	INS	1	c33884	M2	2 regions of v6 align to the site
+MtrunA17Chr7	15873895	INS	1	c35590	H	2 regions of v6 align to the site
+MtrunA17Chr7	15873912	INS	4	c35590	H	v6 still differs from the corrected genome within 3 bp (deletion in v6 of 4 bp at 15873912); 2 regions of v6 align to the site
+MtrunA17Chr7	15873948	SNV	1	c35590	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 15873948); 2 regions of v6 align to the site
+MtrunA17Chr7	15873976	INS	5	c35590	H	v6 still differs from the corrected genome within 3 bp (deletion in v6 of 4 bp at 15873976); 2 regions of v6 align to the site
+MtrunA17Chr7	15873985	SNV	1	c35590	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 15873985); 2 regions of v6 align to the site
+MtrunA17Chr7	15873991	SNV	1	c35590	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 15873991); 2 regions of v6 align to the site
+MtrunA17Chr7	15874089	INS	32	c35592	R3	2 regions of v6 align to the site
+MtrunA17Chr7	15874098	DEL	7	c35592	R3	2 regions of v6 align to the site
+MtrunA17Chr7	15874297	SNV	1	c35594	R3	2 regions of v6 align to the site
+MtrunA17Chr7	15874311	INS	1	c35594	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 15874311); 2 regions of v6 align to the site
+MtrunA17Chr7	15874507	INS	2	c35596	R3	2 regions of v6 align to the site
+MtrunA17Chr7	17041188	INS	1	c35773	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 17041188); 2 regions of v6 align to the site
+MtrunA17Chr7	17041320	INS	1	c35774	C	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 17041320); 2 regions of v6 align to the site
+MtrunA17Chr7	17080726	INS	1	c35783	C	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 17080726); 2 regions of v6 align to the site
+MtrunA17Chr7	17081627	SNV	1	c35785	R3	v6 still differs from the corrected genome within 3 bp (insertion in v6 of 4 bp at 17081627); 2 regions of v6 align to the site
+MtrunA17Chr7	17081628	SNV	1	c35785	R3	v6 still differs from the corrected genome within 3 bp (insertion in v6 of 4 bp at 17081627); 2 regions of v6 align to the site
+MtrunA17Chr7	17083405	INS	1	c35787	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 17083407); 2 regions of v6 align to the site
+MtrunA17Chr7	17084450	INS	1	c35789	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 17084450); 2 regions of v6 align to the site
+MtrunA17Chr7	51922024	INS	1	c39603	C	2 regions of v6 align to the site
+MtrunA17Chr8	20572494	INS	1	c42197	C	2 regions of v6 align to the site
+MtrunA17Chr8	22127826	INS	1	c42337	H	2 regions of v6 align to the site
+MtrunA17Chr8	22127854	SNV	1	c42337	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22127854); 8 regions of v6 align to the site
+MtrunA17Chr8	22127868	SNV	1	c42337	H	8 regions of v6 align to the site
+MtrunA17Chr8	22127876	INS	1	c42337	H	8 regions of v6 align to the site
+MtrunA17Chr8	22127876	SNV	1	c42337	H	8 regions of v6 align to the site
+MtrunA17Chr8	22127894	SNV	1	c42337	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22127896); 8 regions of v6 align to the site
+MtrunA17Chr8	22127896	SNV	1	c42337	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22127896); 17 regions of v6 align to the site
+MtrunA17Chr8	22128131	SNV	1	c42339	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22128129); 24 regions of v6 align to the site
+MtrunA17Chr8	22128142	SNV	1	c42339	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22128139); 24 regions of v6 align to the site
+MtrunA17Chr8	22128169	INS	1	c42339	R3	24 regions of v6 align to the site
+MtrunA17Chr8	22128230	INS	1	c42340	R3	24 regions of v6 align to the site
+MtrunA17Chr8	22128235	SNV	1	c42340	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22128234); 24 regions of v6 align to the site
+MtrunA17Chr8	22128268	INS	1	c42340	R3	24 regions of v6 align to the site
+MtrunA17Chr8	22128478	INS	1	c42344	H	2 regions of v6 align to the site
+MtrunA17Chr8	22128515	SNV	1	c42344	H	2 regions of v6 align to the site
+MtrunA17Chr8	22128529	INS	1	c42344	H	2 regions of v6 align to the site
+MtrunA17Chr8	22128546	SNV	1	c42344	H	2 regions of v6 align to the site
+MtrunA17Chr8	22128568	SNV	1	c42344	H	2 regions of v6 align to the site
+MtrunA17Chr8	22128590	SNV	1	c42344	H	2 regions of v6 align to the site
+MtrunA17Chr8	22128591	SNV	1	c42344	H	2 regions of v6 align to the site
+MtrunA17Chr8	22128617	SNV	1	c42344	H	2 regions of v6 align to the site
+MtrunA17Chr8	22128618	SNV	1	c42344	H	2 regions of v6 align to the site
+MtrunA17Chr8	22129852	INS	1	c42348	R3	4 regions of v6 align to the site
+MtrunA17Chr8	22129863	INS	1	c42348	R3	4 regions of v6 align to the site
+MtrunA17Chr8	22129953	INS	1	c42349	C	4 regions of v6 align to the site
+MtrunA17Chr8	22131599	SNV	1	c42362	R3	2 regions of v6 align to the site
+MtrunA17Chr8	22131610	INS	2	c42362	R3	2 regions of v6 align to the site
+MtrunA17Chr8	22131612	SNV	1	c42362	R3	2 regions of v6 align to the site
+MtrunA17Chr8	22131700	SNV	1	c42363	H	2 regions of v6 align to the site
+MtrunA17Chr8	22131712	SNV	1	c42363	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22131712); 2 regions of v6 align to the site
+MtrunA17Chr8	22131750	SNV	1	c42363	H	2 regions of v6 align to the site
+MtrunA17Chr8	22131792	SNV	1	c42364	H	2 regions of v6 align to the site
+MtrunA17Chr8	22131813	SNV	1	c42364	H	2 regions of v6 align to the site
+MtrunA17Chr8	22131818	SNV	1	c42364	H	2 regions of v6 align to the site
+MtrunA17Chr8	22131852	SNV	1	c42364	H	2 regions of v6 align to the site
+MtrunA17Chr8	22131875	SNV	1	c42364	H	2 regions of v6 align to the site
+MtrunA17Chr8	22279836	INS	1	c42369	C	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22279837); 4 regions of v6 align to the site
+MtrunA17Chr8	22279888	INS	1	c42370	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22279888); 4 regions of v6 align to the site
+MtrunA17Chr8	22279911	SNV	1	c42370	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22279910); 4 regions of v6 align to the site
+MtrunA17Chr8	22279912	SNV	1	c42370	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22279910); 4 regions of v6 align to the site
+MtrunA17Chr8	22280010	INS	1	c42372	H	4 regions of v6 align to the site
+MtrunA17Chr8	22280048	SNV	1	c42372	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22280048); 4 regions of v6 align to the site
+MtrunA17Chr8	22280061	INS	1	c42372	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22280061); 4 regions of v6 align to the site
+MtrunA17Chr8	22280077	INS	1	c42372	H	v6 still differs from the corrected genome within 3 bp (insertion in v6 of 168 bp at 22280074); 5 regions of v6 align to the site
+MtrunA17Chr8	22280166	INS	1	c42373	C	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22280167); 5 regions of v6 align to the site
+MtrunA17Chr8	22280218	SNV	1	c42374	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22280218); 5 regions of v6 align to the site
+MtrunA17Chr8	22280240	INS	1	c42374	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22280240); 5 regions of v6 align to the site
+MtrunA17Chr8	22280341	INS	1	c42376	R3	5 regions of v6 align to the site
+MtrunA17Chr8	22280379	SNV	1	c42376	R3	5 regions of v6 align to the site
+MtrunA17Chr8	22280536	SNV	1	c42377	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22280536); 5 regions of v6 align to the site
+MtrunA17Chr8	22280576	INS	1	c42377	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22280575); 5 regions of v6 align to the site
+MtrunA17Chr8	22281182	INS	1	c42382	C	5 regions of v6 align to the site
+MtrunA17Chr8	22702435	INS	1	c42431	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22702435); 4 regions of v6 align to the site
+MtrunA17Chr8	22703392	INS	1	c42433	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22703393); 4 regions of v6 align to the site
+MtrunA17Chr8	22703987	INS	1	c42434	M2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22703987); 4 regions of v6 align to the site
+MtrunA17Chr8	22706615	INS	1	c42436	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22706617); 3 regions of v6 align to the site
+MtrunA17Chr8	22706633	INS	1	c42436	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22706633); 3 regions of v6 align to the site
+MtrunA17Chr8	22707461	INS	1	c42437	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22707461); 3 regions of v6 align to the site
+MtrunA17Chr8	22708177	INS	1	c42438	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22708177); 3 regions of v6 align to the site
+MtrunA17Chr8	22708199	INS	1	c42438	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22708199); 3 regions of v6 align to the site
+MtrunA17Chr8	22708263	INS	7	c42439	R3	3 regions of v6 align to the site
+MtrunA17Chr0c07	42273	INS	2	c444	R3	2 regions of v6 align to the site
+MtrunA17Chr0c07	42276	SNV	1	c444	R3	2 regions of v6 align to the site
+MtrunA17Chr0c07	42286	INS	1	c444	R3	2 regions of v6 align to the site
+MtrunA17Chr0c07	43902	INS	1	c457	R3	2 regions of v6 align to the site
+MtrunA17Chr0c07	43907	INS	2	c457	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 43907); 2 regions of v6 align to the site
+MtrunA17Chr0c07	43910	SNV	1	c457	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 43907); 2 regions of v6 align to the site
+MtrunA17Chr0c07	43920	INS	1	c457	R3	2 regions of v6 align to the site
+MtrunA17Chr0c07	56805	SNV	1	c541	R3	2 regions of v6 align to the site
+MtrunA17Chr0c07	56831	SNV	1	c541	R3	2 regions of v6 align to the site
+MtrunA17Chr0c07	56846	INS	1	c541	R3	2 regions of v6 align to the site
+MtrunA17Chr0c07	56848	SNV	1	c541	R3	2 regions of v6 align to the site
+MtrunA17Chr1	22807606	INS	1	c2985	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22807606); 4 regions of v6 align to the site
+MtrunA17Chr1	22807613	SNV	1	c2985	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22807613); 4 regions of v6 align to the site
+MtrunA17Chr1	22807625	SNV	1	c2985	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22807625); 4 regions of v6 align to the site
+MtrunA17Chr1	22807668	INS	1	c2986	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22807668); 4 regions of v6 align to the site
+MtrunA17Chr1	22807669	SNV	1	c2986	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22807668); 4 regions of v6 align to the site
+MtrunA17Chr1	22808207	INS	1	c2989	R3	4 regions of v6 align to the site
+MtrunA17Chr1	22808222	INS	1	c2989	R3	4 regions of v6 align to the site
+MtrunA17Chr1	22808235	INS	1	c2989	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22808235); 4 regions of v6 align to the site
+MtrunA17Chr1	22821565	INS	1	c3031	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22821565); 2 regions of v6 align to the site
+MtrunA17Chr1	22821594	INS	1	c3031	H	2 regions of v6 align to the site
+MtrunA17Chr1	22821666	INS	1	c3032	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22821666); 2 regions of v6 align to the site
+MtrunA17Chr1	22821674	SNV	1	c3032	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22821674); 2 regions of v6 align to the site
+MtrunA17Chr1	22823039	INS	1	c3041	H	2 regions of v6 align to the site
+MtrunA17Chr1	22823073	INS	1	c3041	H	2 regions of v6 align to the site
+MtrunA17Chr1	22823087	SNV	1	c3041	H	2 regions of v6 align to the site
+MtrunA17Chr1	22823095	INS	1	c3041	H	2 regions of v6 align to the site
+MtrunA17Chr1	22823132	INS	1	c3041	H	2 regions of v6 align to the site
+MtrunA17Chr1	22823149	INS	1	c3041	H	2 regions of v6 align to the site
+MtrunA17Chr1	22823151	INS	1	c3041	H	2 regions of v6 align to the site
+MtrunA17Chr1	22823162	SNV	1	c3041	H	2 regions of v6 align to the site
+MtrunA17Chr1	22826412	SNV	1	c3043	R3	5 regions of v6 align to the site
+MtrunA17Chr1	22826424	INS	1	c3043	R3	5 regions of v6 align to the site
+MtrunA17Chr1	22826746	SNV	1	c3045	H	2 regions of v6 align to the site
+MtrunA17Chr1	22826773	SNV	1	c3045	H	2 regions of v6 align to the site
+MtrunA17Chr1	22826791	INS	1	c3045	H	2 regions of v6 align to the site
+MtrunA17Chr1	22826802	SNV	1	c3045	H	2 regions of v6 align to the site
+MtrunA17Chr1	22826869	SNV	1	c3046	R2	2 regions of v6 align to the site
+MtrunA17Chr1	22826907	INS	2	c3046	R2	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 22826904); 2 regions of v6 align to the site
+MtrunA17Chr1	22826936	SNV	1	c3046	R2	2 regions of v6 align to the site
+MtrunA17Chr2	24351092	SNV	1	c8579	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 24351092)
+MtrunA17Chr2	30715829	INS	1	c9736	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 30715829)
+MtrunA17Chr2	30823974	INS	2	c9835	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30823997	INS	1	c9835	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30826056	INS	1	c9839	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30826065	INS	2	c9839	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30826065	SNV	1	c9839	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30826074	INS	1	c9839	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30826081	INS	2	c9839	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30826081	SNV	1	c9839	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30834306	INS	1	c9864	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30834315	INS	2	c9864	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30834315	SNV	1	c9864	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30834334	INS	1	c9864	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30841303	INS	1	c9872	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30841321	SNV	1	c9872	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30841333	INS	1	c9872	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30886067	INS	1	c9970	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30886076	INS	1	c9970	R3	no confident alignment of v6 covers the site
+MtrunA17Chr2	30886110	INS	1	c9970	R3	no confident alignment of v6 covers the site
+MtrunA17Chr3	16865686	INS	1	c13761	H	4 regions of v6 align to the site
+MtrunA17Chr3	16865725	SNV	1	c13761	H	4 regions of v6 align to the site
+MtrunA17Chr3	16865733	SNV	1	c13761	H	4 regions of v6 align to the site
+MtrunA17Chr3	16865755	SNV	1	c13761	H	4 regions of v6 align to the site
+MtrunA17Chr3	16865893	INS	1	c13763	H	4 regions of v6 align to the site
+MtrunA17Chr3	16865968	INS	1	c13764	R3	3 regions of v6 align to the site
+MtrunA17Chr3	16865970	INS	1	c13764	R3	3 regions of v6 align to the site
+MtrunA17Chr3	16865984	INS	1	c13764	R3	3 regions of v6 align to the site
+MtrunA17Chr3	16865989	INS	1	c13764	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16865989); 3 regions of v6 align to the site
+MtrunA17Chr3	16866090	SNV	1	c13766	H	3 regions of v6 align to the site
+MtrunA17Chr3	16866120	SNV	1	c13766	H	3 regions of v6 align to the site
+MtrunA17Chr3	16866134	INS	1	c13766	H	3 regions of v6 align to the site
+MtrunA17Chr3	16866135	SNV	1	c13766	H	3 regions of v6 align to the site
+MtrunA17Chr3	16866148	INS	1	c13766	H	3 regions of v6 align to the site
+MtrunA17Chr3	16866175	SNV	1	c13766	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16866177); 3 regions of v6 align to the site
+MtrunA17Chr3	16866297	SNV	1	c13767	H	2 regions of v6 align to the site
+MtrunA17Chr3	16866300	SNV	1	c13767	H	2 regions of v6 align to the site
+MtrunA17Chr3	16866302	SNV	1	c13767	H	2 regions of v6 align to the site
+MtrunA17Chr3	16866315	INS	1	c13767	H	2 regions of v6 align to the site
+MtrunA17Chr3	16866517	INS	1	c13769	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16866517); 2 regions of v6 align to the site
+MtrunA17Chr3	16866552	INS	1	c13769	H	2 regions of v6 align to the site
+MtrunA17Chr3	16866555	SNV	1	c13769	H	2 regions of v6 align to the site
+MtrunA17Chr3	16866585	SNV	1	c13769	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16866585); 2 regions of v6 align to the site
+MtrunA17Chr3	16866625	SNV	1	c13769	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16866625); 2 regions of v6 align to the site
+MtrunA17Chr3	16866638	SNV	1	c13769	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16866638); 2 regions of v6 align to the site
+MtrunA17Chr3	16866639	SNV	1	c13769	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16866638); 2 regions of v6 align to the site
+MtrunA17Chr3	16866650	INS	2	c13769	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16866650); 2 regions of v6 align to the site
+MtrunA17Chr3	16866651	SNV	1	c13769	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16866650); 2 regions of v6 align to the site
+MtrunA17Chr3	16866675	INS	1	c13769	H	v6 still differs from the corrected genome within 3 bp (insertion in v6 of 169 bp at 16866675); 2 regions of v6 align to the site
+MtrunA17Chr3	16866799	SNV	1	c13770	R3	2 regions of v6 align to the site
+MtrunA17Chr3	16866814	INS	1	c13770	R3	2 regions of v6 align to the site
+MtrunA17Chr3	16866819	INS	1	c13770	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 16866818); 2 regions of v6 align to the site
+MtrunA17Chr4	19650628	SNV	1	c19746	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19650630); 4 regions of v6 align to the site
+MtrunA17Chr4	19650633	SNV	1	c19746	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19650630); 4 regions of v6 align to the site
+MtrunA17Chr4	19650661	INS	1	c19746	H	4 regions of v6 align to the site
+MtrunA17Chr4	19650723	SNV	1	c19747	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19650723); 3 regions of v6 align to the site
+MtrunA17Chr4	19650749	SNV	1	c19747	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19650749); 3 regions of v6 align to the site
+MtrunA17Chr4	19650750	SNV	1	c19747	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19650749); 3 regions of v6 align to the site
+MtrunA17Chr4	19650752	INS	2	c19747	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19650749); 3 regions of v6 align to the site
+MtrunA17Chr4	19650754	SNV	1	c19747	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19650752); 3 regions of v6 align to the site
+MtrunA17Chr4	19650775	INS	1	c19747	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19650775); 3 regions of v6 align to the site
+MtrunA17Chr4	19650807	INS	1	c19747	H	3 regions of v6 align to the site
+MtrunA17Chr4	19650811	SNV	1	c19747	H	3 regions of v6 align to the site
+MtrunA17Chr4	19650839	INS	1	c19747	H	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19650839); 3 regions of v6 align to the site
+MtrunA17Chr4	19652789	SNV	1	c19748	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19652789); 2 regions of v6 align to the site
+MtrunA17Chr4	19652811	INS	1	c19748	R3	v6 still differs from the corrected genome within 3 bp (single-base of 1 bp at 19652811); 2 regions of v6 align to the site
+MtrunA17Chr5	23303616	INS	1	c26812	R3	2 regions of v6 align to the site
+MtrunA17Chr6	20325182	INS	1	c31197	H	no confident alignment of v6 covers the site
+MtrunA17Chr6	20500788	INS	1	c31304	R3	no confident alignment of v6 covers the site

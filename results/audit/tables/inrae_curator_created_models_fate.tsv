@@ -1,0 +1,91 @@
+release	gene_id	seq	start	end	strand	replaced	old_name	new_name	product	note	in_r19	r19_aa	fate	v5c_class	curated_name	r19_desc
+r1.9	MtrunA17_Chr1g0161654	MtrunA17Chr1	11791559	11797224	-	MtrunA17_Chr1g0161651	Medtr1g032980.1	MtCYP88D11	putative cytochrome P450		True	399	unchanged	protein_coding	MtCYP88D11	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr1g0182864	MtrunA17Chr1	33731519	33735521	-	MtrunA17_Chr1g0182861	Medtr1g069200.1	MtCYP715A29	putative cytochrome P450		True	512	unchanged	protein_coding	MtCYP715A29	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr2g0280084	MtrunA17Chr2	2335233	2340896	+	MtrunA17_Chr2g0280081	Medtr2g010320.1	MtCYP89A32	putative cyrochrome P450		True	504	unchanged	protein_coding	MtCYP89A32	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr2g0280087	MtrunA17Chr2	2338796	2340914	+	MtrunA17_Chr2g0280081	Medtr2g010330.1	MtCYP89A33	putative cytochrome P450		True	508	2 isoform(s) added from v6 (transcript-supported)	protein_coding	MtCYP89A33	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr2g0299354	MtrunA17Chr2	17276712	17280296	+	MtrunA17_Chr2g0299351	MtrunA17Chr2g0299351a	MtCKX9	cytokinin oxidase	Manually dissociate transcript from gene	True	507	unchanged	protein_coding	MtCKX9	cytokinin oxydase 9
+r1.9	MtrunA17_Chr2g0302244	MtrunA17Chr2	19849666	19852303	+	MtrunA17_Chr2g0302241	MtrunA17Chr2g0302241	MtEPP1-like	hypothetical protein	1 SNP compared to MtEPP1 at 1459%2C creating a stop codon: set readthrough stop codon to get the same protein as MtEPP1	True	369	model replaced by the v6 model (v5 CDS invalid)	protein_coding		Putative molybdenum cofactor sulfurtransferase
+r1.9	MtrunA17_Chr2g0308637	MtrunA17Chr2	31491633	31492696	+	MtrunA17_Chr2g0308634	MtrunA17Chr2g0308641	MtrunA17Chr2g0308637	hypothetical protein		True	69	reclassified: unsupported orf	unsupported_orf		hypothetical protein
+r1.9	MtrunA17_Chr2g0310354	MtrunA17Chr2	33203436	33206127	-	MtrunA17_Chr2g0310351	Medtr0638s0020.1	MtCYP736A129	putative cytochrome P450		True	430	unchanged	protein_coding	MtCYP736A129	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr2g0310374	MtrunA17Chr2	33205684	33206127	-	MtrunA17_Chr2g0310371	Medtr0638s0020.1d	MtrunA17Chr2g0310374		Manually dissociate transcript from gene	False	0	not in r1.9			
+r1.9	MtrunA17_Chr3g0082994	MtrunA17Chr3	4701368	4702332	-	MtrunA17_Chr3g0082991	Medtr3g415670.1	MtENOD11	early nodulin 11		True	174	unchanged	protein_coding		Early nodulin-11
+r1.9	MtrunA17_Chr3g0089374	MtrunA17Chr3	10486794	10491236	+	MtrunA17_Chr3g0089371	MtrunA17Chr3g0089371	MtCYP729A26	putative cytochrome P450		True	429	unchanged	protein_coding	MtCYP729A26	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr3g0099264	MtrunA17Chr3	24081605	24085883	-	MtrunA17_Chr3g0099261	Medtr3g052700.1	MtrunA17Chr3g0099264	putative indole-3-methyl-transferase		True	390	1 isoform(s) added from v6 (transcript-supported)	protein_coding		Putative indole-3-acetate O-methyltransferase
+r1.9	MtrunA17_Chr3g0104604	MtrunA17Chr3	28694984	28699517	-	MtrunA17_Chr3g0104601	MtrunA17Chr3g0104601	MtrunA17Chr3g0104604	HSP20-like chaperone	non-canonical splicing sites	True	158	unchanged	protein_coding		Putative CS domain, HSP20-like chaperone, NudC family
+r1.9	MtrunA17_Chr3g0107554	MtrunA17Chr3	31157987	31162118	-	MtrunA17_Chr3g0107551	MtrunA17Chr3g0107551	MtCYP79D44	putative cytochrome P450		True	528	unchanged	protein_coding	MtCYP79D44	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr3g0117104	MtrunA17Chr3	38121201	38133429	+	MtrunA17_Chr3g0117101	Medtr3g077120.1	MtHDA3	hypothetical protein		True	244	merged split gene	protein_coding	MtHDA3	Histone deacetylase 3
+r1.9	MtrunA17_Chr3g0117107	MtrunA17Chr3	38127225	38133429	+	MtrunA17_Chr3g0117101	MtrunA17Chr3g0117101	HDAC-like 7	hypothetical protein	Manually dissociate transcript from gene	True	476	merged into MtrunA17_Chr3g0117104			
+r1.9	MtrunA17_Chr4g0000154	MtrunA17Chr4	147292	154070	-	MtrunA17_Chr4g0000151	Medtr4g005230.1	MtCYP88D1	putative cytochrome P450		True	487	unchanged	protein_coding	MtCYP88D1	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr4g0046634	MtrunA17Chr4	42972907	42976761	+	MtrunA17_Chr4g0046631	Medtr4g088405.1	MtrunA17Chr4g0046634	putative cytochrome P450		True	440	reclassified: gene fragment	gene_fragment		Putative cytochrome P450
+r1.9	MtrunA17_Chr4g0046694	MtrunA17Chr4	42987337	42991906	+	MtrunA17_Chr4g0046691	MtrunA17Chr4g0046691	MtCYP82D97	putative cytochrome P450		True	510	unchanged	protein_coding	MtCYP82D97	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr5g0394634	MtrunA17Chr5	939404	940249	-	MtrunA17_Chr5g0394631	MtrunA17Chr5g0394631c	MtrunA17Chr5g0394634	putative N-acetyl transferase		True	193	unchanged	protein_coding		Putative diamine N-acetyltransferase transcription regulator GNAT family
+r1.9	MtrunA17_Chr5g0394637	MtrunA17Chr5	941721	942540	-	MtrunA17_Chr5g0394631	Medtr5g006470.1	MtrunA17Chr5g0394637	putative N-acetyl transferase		True	188	unchanged	protein_coding		Putative amino-acid N-acetyltransferase transcription regulator GNAT family
+r1.9	MtrunA17_Chr5g0394640	MtrunA17Chr5	948872	953458	-	MtrunA17_Chr5g0394631	MtrunA17Chr5g0394631	MtrunA17Chr5g0394640	putative  N-acetyl transferase		True	398	unchanged	protein_coding		Putative transcription regulator GNAT family
+r1.9	MtrunA17_Chr5g0423604	MtrunA17Chr5	25386625	25388865	+	MtrunA17_Chr5g0423601	MtrunA17Chr5g0423601d	MtCYP76D2			True	151	1 isoform(s) added from v6 (transcript-supported)	protein_coding	MtCYP76D2	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr5g0424407	MtrunA17Chr5	26328981	26334814	-	MtrunA17_Chr5g0424401	Medtr5g059445.1	MtNCR092	NCR peptide		True	93	unchanged	protein_coding	MtNCR092	Nodule-specific Cysteine-Rich peptide
+r1.9	MtrunA17_Chr5g0431464	MtrunA17Chr5	32326712	32333474	-	MtrunA17_Chr5g0431461	MtrunA17Chr5g0431461	MtCYP83G1v1a	putative cytochrome P450		True	506	unchanged	protein_coding	MtCYP83G1v1a	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr5g0436974	MtrunA17Chr5	36670550	36678248	+	MtrunA17_Chr5g0436971	Medtr5g082520.1	MtCYP90A40	putative cytochrome P450		True	472	unchanged	protein_coding	MtCYP90A40	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr6g0451794	MtrunA17Chr6	2291583	2295039	+	MtrunA17_Chr6g0451791	MtrunA17Chr6g0451801	MtCYP82A12	putative cytochrome P450		True	531	merged split gene	protein_coding	MtCYP82A12	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr6g0458617	MtrunA17Chr6	8049153	8050208	+	MtrunA17_Chr6g0458614	Medtr6g022530.1	MtPDF38	peptide	truncated MtN1%3B possible pseudogene	False	0	not in r1.9			
+r1.9	MtrunA17_Chr6g0463544	MtrunA17Chr6	12722749	12727204	-	MtrunA17_Chr6g0463541	Medtr6g034940.1	MtCYP733A1	putative cytochrome P450		True	481	unchanged	protein_coding	MtCYP733A1	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr6g0483267	MtrunA17Chr6	37803254	37806009	-	MtrunA17_Chr6g0483264	Medtr6g081310.1	MtMATE31	putative antimicrobial extrusion protein		True	223	unchanged	protein_coding	MtMATE31	multidrug and toxic compound extrusion family
+r1.9	MtrunA17_Chr7g0223344	MtrunA17Chr7	8593864	8594564	-	MtrunA17_Chr7g0223341	Medtr7g024760.1	MtrunA17Chr7g0223344	putative acetyl transferase		True	176	merged split gene	protein_coding		Putative aminoglycoside 6'-N-acetyltransferase transcription regulator GNAT family
+r1.9	MtrunA17_Chr7g0223354	MtrunA17Chr7	8596139	8597264	-	MtrunA17_Chr7g0223351	Medtr7g024765.1	MtrunA17Chr7g0223354	putative acetyl transferase		True	177	unchanged	protein_coding		Putative transcription regulator GNAT family
+r1.9	MtrunA17_Chr7g0231134	MtrunA17Chr7	20692857	20694719	-	MtrunA17_Chr7g0231131	Medtr0262s0060.1	MtSPX3	hypothetical protein		True	219	unchanged	protein_coding	MtSPX3	SPX domain protein 3 (from Suppressor of Yeast gpa1 (Syg1),cyclin-dependent kinase inhibitor in the yeast PHO pathway (Pho81),  Xenotropic and Polytropic Retrovirus receptor 1 (Xpr1))
+r1.9	MtrunA17_Chr7g0235264	MtrunA17Chr7	25635935	25637474	+	MtrunA17_Chr7g0235261	Medtr7g055783.1	MtrunA17Chr7g0235264	hypothetical protein		True	58	reclassified: pseudogene	pseudogene		Putative Late nodulin
+r1.9	MtrunA17_Chr7g0235274	MtrunA17Chr7	25642739	25646461	+	MtrunA17_Chr7g0235271	Medtr7g055793.1	MtCYP714E1	putative cytochrome P450		True	524	1 isoform(s) added from v6 (transcript-supported)	protein_coding	MtCYP714E1	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr7g0246384	MtrunA17Chr7	35171987	35178640	+	MtrunA17_Chr7g0246381	Medtr7g075850.1	MtrunA17Chr7g0246384	Putative transcription factor MADS-type1 family		True	250	unchanged	protein_coding		Putative transcription factor MADS-MIKC family
+r1.9	MtrunA17_Chr8g0370340	MtrunA17Chr8	33490461	33491177	+	MtrunA17_Chr8g0370334	MtrunA17Chr8g0370331	MtNFS1	NCR peptide Nitrogen Fixation Specificity 1		True	68	unchanged	protein_coding	MtNFS1	nitrogen fixation specificity 1|nodule-specific Cysteine-Rich peptide (NCR-alpha)
+r1.9	MtrunA17_Chr8g0372324	MtrunA17Chr8	34818812	34820805	-	MtrunA17_Chr8g0372321	MtrunA17Chr8g0372331	MtCYP79D14	putative cytochrome P450		True	407	unchanged	protein_coding	MtCYP79D14	Cytochrome P450 monooxygenase
+r1.9	MtrunA17_Chr8g0390424	MtrunA17Chr8	47654306	47657055	+	MtrunA17_Chr8g0390421	SYMBIMICS-Pa-R-100TVV05381	MtrunA17Chr8g0390424	hypothetical protein		True	62	reclassified: pseudogene	pseudogene		hypothetical protein
+r1.9	MtrunA17_Chr8g0390444	MtrunA17Chr8	47659331	47664180	+	MtrunA17_Chr8g0390441	Medtr8g103440.1	MtrunA17Chr8g0390444	putative ABC transporter		True	171	reclassified: gene fragment	gene_fragment		Putative ABC-2 type transporter, plant PDR ABC transporter associated
+r1.8	MtrunA17_Chr1g0187294	MtrunA17Chr1	37360543	37362505	+						True	59	unchanged	protein_coding	MtNCR395	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr1g0198154	MtrunA17Chr1	45227958	45233693	-						True	73	reclassified: unsupported orf	unsupported_orf		putative protein
+r1.8	MtrunA17_Chr1g0198984	MtrunA17Chr1	45859543	45860441	+						True	113	reclassified: pseudogene	pseudogene		Putative U-box domain, Zinc finger, RING/FYVE/PHD-type
+r1.8	MtrunA17_Chr1g0199044	MtrunA17Chr1	45883163	45885943	+						True	381	unchanged	protein_coding		Putative transcription regulator Homeodomain-LIKE family
+r1.8	MtrunA17_Chr2g0295104	MtrunA17Chr2	13608494	13610171	+						True	157	merged split gene	protein_coding		Putative Bet v I/Major latex protein
+r1.8	MtrunA17_Chr2g0295124	MtrunA17Chr2	13613351	13614427	+						True	157	merged into MtrunA17_Chr2g0295104			
+r1.8	MtrunA17_Chr2g0296624	MtrunA17Chr2	14983563	14984625	+						True	130	1 isoform(s) added from v6 (transcript-supported)	protein_coding		putative protein
+r1.8	MtrunA17_Chr2g0302354	MtrunA17Chr2	19908130	19909713	-						True	72	1 isoform(s) added from v6 (transcript-supported)	protein_coding	MtNCR396	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr2g0308634	MtrunA17Chr2	31488000	31489428	+						True	82	reclassified: unsupported orf	unsupported_orf		putative protein
+r1.8	MtrunA17_Chr2g0320884	MtrunA17Chr2	42067577	42070959	+						True	329	unchanged	protein_coding	MtHDT2	Histone deacetylase 2 (AFK45592)|bad Mt5.0 gene model
+r1.8	MtrunA17_Chr3g0090924	MtrunA17Chr3	12215002	12216500	+						True	263	unchanged	protein_coding		Putative ribosomal protein L2
+r1.8	MtrunA17_Chr3g0094604	MtrunA17Chr3	17713228	17714717	-						True	263	unchanged	protein_coding		ribosomal protein L2
+r1.8	MtrunA17_Chr3g0094634	MtrunA17Chr3	17714734	17715000	-						True	44	unchanged	protein_coding		Putative ribosomal protein L23/L25
+r1.8	MtrunA17_Chr3g0094654	MtrunA17Chr3	17717031	17717610	-						True	49	reclassified: pseudogene	pseudogene		Putative ribosomal protein S19/S15
+r1.8	MtrunA17_Chr3g0121674	MtrunA17Chr3	41457359	41462021	-						True	307	2 isoform(s) added from v6 (transcript-supported)	protein_coding		Putative major facilitator, sugar transporter, major facilitator superfamily
+r1.8	MtrunA17_Chr4g0012234	MtrunA17Chr4	9718859	9721991	-						True	67	unchanged	protein_coding	MtNCR119e	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr4g0012237	MtrunA17Chr4	9723360	9725607	-						True	67	unchanged	protein_coding	MtNCR119d	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr4g0012244	MtrunA17Chr4	9727581	9729939	-						True	67	unchanged	protein_coding	MtNCR119c	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr4g0012247	MtrunA17Chr4	9731793	9733122	-						True	67	unchanged	protein_coding	MtNCR119b	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr4g0012274	MtrunA17Chr4	9736015	9737683	-						True	67	unchanged	protein_coding	MtNCR119a	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr4g0015984	MtrunA17Chr4	12606170	12607757	-						True	263	unchanged	protein_coding		ribosomal protein L2
+r1.8	MtrunA17_Chr4g0016034	MtrunA17Chr4	12607765	12608372	-						True	93	unchanged	protein_coding		Putative ribosomal protein L25/L23
+r1.8	MtrunA17_Chr4g0017184	MtrunA17Chr4	12742553	12744083	-						True	258	CDS disrupted by sequence correction (kept as non-coding); reclassified: pseudogene	pseudogene		Putative ribosomal protein L2
+r1.8	MtrunA17_Chr4g0018034	MtrunA17Chr4	13134188	13136665	+						True	86	reclassified: unsupported orf	unsupported_orf		putative protein
+r1.8	MtrunA17_Chr4g0022124	MtrunA17Chr4	21536928	21547295	+						True	57	unchanged	protein_coding	MtNCR249	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr4g0022134	MtrunA17Chr4	21543458	21552455	+						True	57	unchanged	protein_coding	MtNCR249b	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr4g0022144	MtrunA17Chr4	21550715	21552429	+						True	57	unchanged	protein_coding	MtNCR249c	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr4g0024444	MtrunA17Chr4	25132816	25134128	-						True	203	unchanged	protein_coding		Putative ribosomal protein L2
+r1.8	MtrunA17_Chr4g0065324	MtrunA17Chr4	56467686	56470775	+						True	505	5 isoform(s) added from v6 (transcript-supported)	protein_coding	MtSTP7_6	Sugar transport protein 7 (Hexose transporter)
+r1.8	MtrunA17_Chr5g0424394	MtrunA17Chr5	26328976	26329606	-						True	62	unchanged	protein_coding	MtNCR-new87	Nodule-specific Cysteine-Rich peptide
+r1.8	MtrunA17_Chr5g0424404	MtrunA17Chr5	26333773	26334814	-						False	0	not in r1.9			
+r1.8	MtrunA17_Chr5g0443184	MtrunA17Chr5	41089457	41094739	-						True	61	reclassified: transposable element	transposable_element		hypothetical protein
+r1.8	MtrunA17_Chr6g0458614	MtrunA17Chr6	8049153	8050208	+						True	70	unchanged	protein_coding	MtPDF38	Plant Defensin
+r1.8	MtrunA17_Chr6g0458674	MtrunA17Chr6	8061344	8061610	+						True	24	reclassified: unsupported orf	unsupported_orf		putative protein
+r1.8	MtrunA17_Chr6g0458734	MtrunA17Chr6	8073582	8073800	+						True	24	reclassified: unsupported orf	unsupported_orf		putative protein
+r1.8	MtrunA17_Chr6g0458744	MtrunA17Chr6	8078057	8086641	+						True	109	unchanged	protein_coding	MtN1c	early nodulin 1 gene cluster
+r1.8	MtrunA17_Chr6g0458784	MtrunA17Chr6	8085548	8085809	+						True	24	reclassified: unsupported orf	unsupported_orf		putative protein
+r1.8	MtrunA17_Chr6g0458787	MtrunA17Chr6	8090446	8104918	+						True	73	unchanged	protein_coding	MtN1d	early nodulin 1 gene cluster
+r1.8	MtrunA17_Chr6g0458804	MtrunA17Chr6	8097800	8098013	+						True	24	reclassified: unsupported orf	unsupported_orf		putative protein
+r1.8	MtrunA17_Chr6g0458807	MtrunA17Chr6	8102475	8105728	+						True	73	unchanged	protein_coding	MtN1e	early nodulin 1 gene cluster
+r1.8	MtrunA17_Chr6g0483264	MtrunA17Chr6	37803254	37806008	-						False	0	not in r1.9			
+r1.8	MtrunA17_Chr6g0483354	MtrunA17Chr6	37868503	37873220	-						True	108	reclassified: unsupported orf	unsupported_orf		hypothetical protein
+r1.8	MtrunA17_Chr7g0235484	MtrunA17Chr7	25829797	25833451	-						True	72	unchanged	protein_coding		Putative Late nodulin
+r1.8	MtrunA17_Chr7g0252784	MtrunA17Chr7	39606925	39618489	+						True	176	unchanged	protein_coding	MtFTa1	FLOWERING LOCUS T a1 (HQ721813)
+r1.8	MtrunA17_Chr7g0252794	MtrunA17Chr7	39609129	39611551	+						True	43	reclassified: unsupported orf	unsupported_orf		putative protein
+r1.8	MtrunA17_Chr7g0252797	MtrunA17Chr7	39616791	39621812	+						True	90	reclassified: unsupported orf	unsupported_orf		hypothetical protein
+r1.8	MtrunA17_Chr7g0252800	MtrunA17Chr7	39626436	39629218	+						True	177	unchanged	protein_coding		Putative phosphatidylethanolamine-binding protein
+r1.8	MtrunA17_Chr8g0367734	MtrunA17Chr8	31387983	31394220	-						True	540	1 isoform(s) added from v6 (transcript-supported)	protein_coding		Putative transcription factor interactor and regulator FHA-SMAD family
+r1.8	MtrunA17_Chr8g0368434	MtrunA17Chr8	31906589	31909515	+						True	77	reclassified: unsupported orf	unsupported_orf		putative protein
+r1.8	MtrunA17_CPg0492514	MtrunA17CP	39914	41437	+						True	263	unchanged	protein_coding		Putative ribosomal protein L2

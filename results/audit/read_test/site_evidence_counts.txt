@@ -1,0 +1,31 @@
+corrected	INS	not decided by reads	23222
+corrected	INS	read sets disagree	6
+corrected	INS	reads mixed	306
+corrected	INS	v5 error (independent reads carry the v6 allele)	13339
+corrected	INS	v6 allele absent from reads (v5 allele not testable)	2
+corrected	INS	v6 allele present in reads (v5 allele not testable)	16
+corrected	INS	v6-specific (independent reads carry the v5 allele)	64
+corrected	SNV	not decided by reads	472
+corrected	SNV	read sets disagree	1
+corrected	SNV	v5 error (independent reads carry the v6 allele)	56
+corrected	SNV	v6 allele present in reads (v5 allele not testable)	305
+corrected	SNV	v6-specific (independent reads carry the v5 allele)	1
+kept as v5	DEL	not decided by reads	1814
+kept as v5	DEL	reads mixed	2
+kept as v5	DEL	v5 error (independent reads carry the v6 allele)	190
+kept as v5	DEL	v6 allele absent from reads (v5 allele not testable)	3
+kept as v5	DEL	v6 allele present in reads (v5 allele not testable)	15
+kept as v5	DEL	v6-specific (independent reads carry the v5 allele)	31
+kept as v5	INS	not decided by reads	507
+kept as v5	INS	v5 error (independent reads carry the v6 allele)	69
+kept as v5	INS	v6 allele absent from reads (v5 allele not testable)	1
+kept as v5	INS	v6 allele present in reads (v5 allele not testable)	1
+kept as v5	INS	v6-specific (independent reads carry the v5 allele)	9
+kept as v5	SNV	both alleles present in reads	8
+kept as v5	SNV	not decided by reads	4462
+kept as v5	SNV	read sets disagree	1
+kept as v5	SNV	reads mixed	4
+kept as v5	SNV	v5 error (independent reads carry the v6 allele)	394
+kept as v5	SNV	v6 allele absent from reads (v5 allele not testable)	24
+kept as v5	SNV	v6 allele present in reads (v5 allele not testable)	637
+kept as v5	SNV	v6-specific (independent reads carry the v5 allele)	141

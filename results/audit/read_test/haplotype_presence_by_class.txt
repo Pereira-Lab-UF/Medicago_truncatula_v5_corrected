@@ -1,0 +1,128 @@
+
+===== HM101: 59.3 M reads, 20.8x raw; control reads per probe: 41 bp 6.51, 61 bp 4.18, 81 bp 3.22, 101 bp 1.87, 121 bp 0.88; probes <= 100 bp
+decision	class	v6-unique probes	expected reads	observed	presence of v6 haplotype	v5-unique probes	expected reads	observed	presence of v5 haplotype
+corrected	INS 1 bp, v5 run 12-19	12202	58392	8681	0.15	12267	60144	2003	0.03
+corrected	INS 1 bp, v5 run 4-11	8052	44458	14805	0.33	9423	53522	632	0.01
+corrected	INS 1 bp, v5 run<=3	491	3119	2121	0.68	1225	7843	92	0.01
+corrected	INS 1 bp, v5 run>=20	1571	6294	56	0.01	1575	6411	50	0.01
+corrected	INS 2-49 bp, non-repetitive	124	718	209	0.29	153	989	14	0.01
+corrected	INS 2-49 bp, tandem>=3	5497	17176	475	0.03	5745	18532	63	0.00
+corrected	SNV organelle-like	163	1061	1502	1.42	13	85	24	0.28
+corrected	cluster, other	385	1242	188	0.15	692	2445	1	0.00
+corrected	cluster, with organelle-derived SNVs	87	375	491	1.31	22	96	2	0.02
+kept as v5	DEL 1 bp, v5 run 12-19	87	419	111	0.26	85	397	19	0.05
+kept as v5	DEL 1 bp, v5 run 4-11	33	192	107	0.56	36	207	24	0.12
+kept as v5	DEL 1 bp, v5 run<=3	31	200	132	0.66	40	255	24	0.09
+kept as v5	DEL 1 bp, v5 run>=20	468	1835	12	0.01	467	1806	11	0.01
+kept as v5	DEL 2-49 bp, tandem1-2	70	420	380	0.90	80	430	58	0.13
+kept as v5	DEL 2-49 bp, tandem>=3	443	1506	94	0.06	410	1384	20	0.01
+kept as v5	DEL >=50 bp	4	20	14	0.69	2	5	2	-
+kept as v5	INS 1 bp, v5 run 12-19	5	24	2	0.08	5	24	0	0.00
+kept as v5	INS 1 bp, v5 run 4-11	1	5	1	0.18	1	6	0	0.00
+kept as v5	INS 1 bp, v5 run<=3	2	12	0	0.00	2	13	23	1.82
+kept as v5	INS 2-49 bp, non-repetitive	3	16	0	0.00	2	13	1	0.08
+kept as v5	INS 2-49 bp, tandem1-2	35	207	55	0.27	44	272	29	0.11
+kept as v5	INS 2-49 bp, tandem>=3	2	10	0	0.00	2	10	11	1.09
+kept as v5	INS >=50 bp	1	2	1	-	9	55	0	0.00
+kept as v5	SNV organelle-like	4	26	22	0.85	1	7	0	0.00
+kept as v5	SNV other	737	4795	5504	1.15	328	2134	1589	0.74
+kept as v5	cluster, other	51	185	143	0.77	91	368	0	0.00
+kept as v5	cluster, with organelle-derived SNVs	228	1052	851	0.81	179	877	110	0.13
+mixed	cluster, other	5	13	5	0.37	16	46	0	0.00
+mixed	cluster, with organelle-derived SNVs	162	723	497	0.69	253	1168	22	0.02
+
+===== EMS: 93.8 M reads, 21.8x raw; control reads per probe: 41 bp 9.27, 61 bp 6.30, 81 bp 2.98, 101 bp 0.00, 121 bp 0.00; probes <= 70 bp
+decision	class	v6-unique probes	expected reads	observed	presence of v6 haplotype	v5-unique probes	expected reads	observed	presence of v5 haplotype
+corrected	INS 1 bp, v5 run 12-19	12202	86336	29185	0.34	12267	88633	1456	0.02
+corrected	INS 1 bp, v5 run 4-11	8052	64529	51447	0.80	9423	77421	666	0.01
+corrected	INS 1 bp, v5 run<=3	491	4456	3867	0.87	1225	11193	164	0.01
+corrected	INS 1 bp, v5 run>=20	1416	8366	175	0.02	1441	8720	43	0.00
+corrected	INS 2-49 bp, non-repetitive	114	981	376	0.38	153	1410	19	0.01
+corrected	INS 2-49 bp, tandem>=3	1055	6193	988	0.16	1268	7672	151	0.02
+corrected	SNV organelle-like	163	1511	1232	0.82	13	121	33	0.27
+corrected	cluster, other	93	553	319	0.58	262	1661	0	0.00
+corrected	cluster, with organelle-derived SNVs	57	410	328	0.80	16	111	0	0.00
+kept as v5	DEL 1 bp, v5 run 12-19	87	619	270	0.44	85	590	28	0.05
+kept as v5	DEL 1 bp, v5 run 4-11	33	278	140	0.50	36	299	77	0.26
+kept as v5	DEL 1 bp, v5 run<=3	31	285	192	0.67	40	364	44	0.12
+kept as v5	DEL 1 bp, v5 run>=20	367	2115	34	0.02	346	1959	2	0.00
+kept as v5	DEL 2-49 bp, tandem1-2	70	604	494	0.82	76	606	56	0.09
+kept as v5	DEL 2-49 bp, tandem>=3	189	1146	152	0.13	144	856	34	0.04
+kept as v5	DEL >=50 bp	4	30	7	0.23	0	0	0	-
+kept as v5	INS 1 bp, v5 run 12-19	5	35	4	0.11	5	36	0	0.00
+kept as v5	INS 1 bp, v5 run 4-11	1	8	1	0.13	1	8	0	0.00
+kept as v5	INS 1 bp, v5 run<=3	2	18	0	0.00	2	18	12	0.66
+kept as v5	INS 2-49 bp, non-repetitive	2	18	5	0.28	2	19	0	0.00
+kept as v5	INS 2-49 bp, tandem1-2	34	293	67	0.23	42	380	53	0.14
+kept as v5	INS 2-49 bp, tandem>=3	2	14	0	0.00	2	15	10	0.67
+kept as v5	INS >=50 bp	0	0	0	-	9	79	0	0.00
+kept as v5	SNV organelle-like	4	37	31	0.84	1	9	0	0.00
+kept as v5	SNV other	737	6832	5058	0.74	328	3041	1599	0.53
+kept as v5	cluster, other	20	124	72	0.58	53	361	4	0.01
+kept as v5	cluster, with organelle-derived SNVs	156	1195	826	0.69	135	1070	37	0.03
+mixed	cluster, other	0	0	0	-	0	0	0	-
+mixed	cluster, with organelle-derived SNVs	107	814	610	0.75	169	1314	8	0.01
+
+===== IBRC: 27.9 M reads, 6.5x raw; control reads per probe: 41 bp 3.17, 61 bp 2.01, 81 bp 0.98, 101 bp 0.00, 121 bp 0.00; probes <= 70 bp
+decision	class	v6-unique probes	expected reads	observed	presence of v6 haplotype	v5-unique probes	expected reads	observed	presence of v5 haplotype
+corrected	INS 1 bp, v5 run 12-19	12202	28268	9155	0.32	12267	29133	1408	0.05
+corrected	INS 1 bp, v5 run 4-11	8052	21591	15839	0.73	9423	26007	405	0.02
+corrected	INS 1 bp, v5 run<=3	491	1519	1148	0.76	1225	3819	57	0.01
+corrected	INS 1 bp, v5 run>=20	1416	2681	54	0.02	1441	2797	49	0.02
+corrected	INS 2-49 bp, non-repetitive	114	332	115	0.35	153	482	8	0.02
+corrected	INS 2-49 bp, tandem>=3	1055	1998	471	0.24	1268	2481	156	0.06
+corrected	SNV organelle-like	163	517	500	0.97	13	41	11	0.27
+corrected	cluster, other	93	179	96	0.54	262	541	0	0.00
+corrected	cluster, with organelle-derived SNVs	57	135	108	0.80	16	37	0	0.00
+kept as v5	DEL 1 bp, v5 run 12-19	87	203	109	0.54	85	192	13	0.07
+kept as v5	DEL 1 bp, v5 run 4-11	33	94	62	0.66	36	101	22	0.22
+kept as v5	DEL 1 bp, v5 run<=3	31	98	56	0.57	40	124	26	0.21
+kept as v5	DEL 1 bp, v5 run>=20	367	679	17	0.03	346	629	7	0.01
+kept as v5	DEL 2-49 bp, tandem1-2	70	204	173	0.85	76	203	18	0.09
+kept as v5	DEL 2-49 bp, tandem>=3	189	371	63	0.17	144	277	9	0.03
+kept as v5	DEL >=50 bp	4	10	3	0.30	0	0	0	-
+kept as v5	INS 1 bp, v5 run 12-19	5	12	1	0.09	5	12	0	0.00
+kept as v5	INS 1 bp, v5 run 4-11	1	3	1	-	1	3	0	-
+kept as v5	INS 1 bp, v5 run<=3	2	6	0	0.00	2	6	8	1.30
+kept as v5	INS 2-49 bp, non-repetitive	2	6	1	0.16	2	6	0	0.00
+kept as v5	INS 2-49 bp, tandem1-2	34	99	29	0.29	42	129	12	0.09
+kept as v5	INS 2-49 bp, tandem>=3	2	5	1	-	2	5	3	-
+kept as v5	INS >=50 bp	0	0	0	-	9	27	0	0.00
+kept as v5	SNV organelle-like	4	13	7	0.55	1	3	0	-
+kept as v5	SNV other	737	2336	1819	0.78	328	1040	444	0.43
+kept as v5	cluster, other	20	40	29	0.72	53	118	3	0.03
+kept as v5	cluster, with organelle-derived SNVs	156	399	272	0.68	135	359	9	0.03
+mixed	cluster, other	0	0	0	-	0	0	0	-
+mixed	cluster, with organelle-derived SNVs	107	271	211	0.78	169	440	3	0.01
+
+===== JCVI: 35.0 M reads, 8.2x raw; control reads per probe: 41 bp 4.00, 61 bp 2.66, 81 bp 1.35, 101 bp 0.07, 121 bp 0.00; probes <= 70 bp
+decision	class	v6-unique probes	expected reads	observed	presence of v6 haplotype	v5-unique probes	expected reads	observed	presence of v5 haplotype
+corrected	INS 1 bp, v5 run 12-19	12202	36712	12989	0.35	12267	37736	1493	0.04
+corrected	INS 1 bp, v5 run 4-11	8052	27632	24630	0.89	9423	33196	686	0.02
+corrected	INS 1 bp, v5 run<=3	491	1920	1596	0.83	1225	4824	78	0.02
+corrected	INS 1 bp, v5 run>=20	1416	3546	74	0.02	1441	3693	26	0.01
+corrected	INS 2-49 bp, non-repetitive	114	422	215	0.51	153	608	11	0.02
+corrected	INS 2-49 bp, tandem>=3	1055	2635	687	0.26	1268	3264	158	0.05
+corrected	SNV organelle-like	163	652	572	0.88	13	52	19	0.37
+corrected	cluster, other	93	235	180	0.77	262	708	0	0.00
+corrected	cluster, with organelle-derived SNVs	57	175	173	0.99	16	47	0	0.00
+kept as v5	DEL 1 bp, v5 run 12-19	87	263	162	0.62	85	250	18	0.07
+kept as v5	DEL 1 bp, v5 run 4-11	33	119	55	0.46	36	128	45	0.35
+kept as v5	DEL 1 bp, v5 run<=3	31	123	86	0.70	40	157	24	0.15
+kept as v5	DEL 1 bp, v5 run>=20	367	899	20	0.02	346	833	6	0.01
+kept as v5	DEL 2-49 bp, tandem1-2	70	260	210	0.81	76	260	23	0.09
+kept as v5	DEL 2-49 bp, tandem>=3	189	488	81	0.17	144	365	11	0.03
+kept as v5	DEL >=50 bp	4	13	7	0.55	0	0	0	-
+kept as v5	INS 1 bp, v5 run 12-19	5	15	1	0.07	5	15	0	0.00
+kept as v5	INS 1 bp, v5 run 4-11	1	3	2	-	1	3	0	-
+kept as v5	INS 1 bp, v5 run<=3	2	8	0	0.00	2	8	13	1.67
+kept as v5	INS 2-49 bp, non-repetitive	2	8	1	0.13	2	8	0	0.00
+kept as v5	INS 2-49 bp, tandem1-2	34	126	41	0.33	42	163	19	0.12
+kept as v5	INS 2-49 bp, tandem>=3	2	6	0	0.00	2	6	1	0.16
+kept as v5	INS >=50 bp	0	0	0	-	9	34	0	0.00
+kept as v5	SNV organelle-like	4	16	10	0.63	1	4	0	-
+kept as v5	SNV other	737	2946	2158	0.73	328	1311	701	0.53
+kept as v5	cluster, other	20	53	40	0.76	53	154	4	0.03
+kept as v5	cluster, with organelle-derived SNVs	156	512	328	0.64	135	459	24	0.05
+mixed	cluster, other	0	0	0	-	0	0	0	-
+mixed	cluster, with organelle-derived SNVs	107	348	270	0.78	169	563	4	0.01

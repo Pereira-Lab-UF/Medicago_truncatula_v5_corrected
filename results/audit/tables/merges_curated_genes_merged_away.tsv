@@ -1,0 +1,155 @@
+merged_away	merged_into	curated_name	legoo	pubmed	literature_mt4	keeper_name	audit_category	homology
+MtrunA17_Chr1g0154171	MtrunA17_Chr1g0154161	MtVRN1.8	MtrunA17_Chr1g0154171	PMID:34299158	1 articles (30923654)	MtVRN1.7	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr1g0154191	MtrunA17_Chr1g0154161	MtVRN1.9	MtrunA17_Chr1g0154191	PMID:34299158	1 articles (30923654)	MtVRN1.7	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr1g0154211	MtrunA17_Chr1g0154161	MtVRN1.10	MtrunA17_Chr1g0154211	PMID:34299158		MtVRN1.7	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr1g0154441	MtrunA17_Chr1g0154451	MtMATE12	MtrunA17_Chr1g0154441	PMID:25922487|PMID:28052433	1 articles (27777610)		A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr1g0154991	MtrunA17_Chr1g0155001	MtBG42	MtrunA17_Chr1g0154991	PMID:30416059			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr1g0164341	MtrunA17_Chr1g0164351	MtCYP86B1-2	MtrunA17_Chr1g0164341	PMID:25922487		MtCYP86B19	A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr1g0165821	MtrunA17_Chr1g0165811				1 articles (33995430)		B1: 1 contradicting line	e2e_complementary
+MtrunA17_Chr1g0175021	MtrunA17_Chr1g0175031	MtSPL15B	MtrunA17_Chr1g0175021	PMID:31277566			A1: 1 independent support, no contra	e2e_complementary
+MtrunA17_Chr1g0177281	MtrunA17_Chr1g0177271	MtPUB4	MtrunA17_Chr1g0177281	PMID:28771553		MtPUB3	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr1g0179591	MtrunA17_Chr1g0179581	MtLMI1a	MtrunA17_Chr1g0179591	PMID:34618141			A1: 1 independent support, no contra	e2e_partial
+MtrunA17_Chr1g0180071	MtrunA17_Chr1g0180081				1 articles (35463395)		A1: 1 independent support, no contra	e2e_complementary
+MtrunA17_Chr1g0180251	MtrunA17_Chr1g0180241				2 articles (42521979;32386062)	MtN6	A2: >=2 independent supports, no contra	weak
+MtrunA17_Chr1g0182091	MtrunA17_Chr1g0182071				1 articles (33679827)		B1: 1 contradicting line	e2e_complementary
+MtrunA17_Chr1g0183511	MtrunA17_Chr1g0183501	MtRIC1	MtrunA17_Chr1g0183511	PMID:34236765			A1: 1 independent support, no contra	e2e_partial
+MtrunA17_Chr1g0189851	MtrunA17_Chr1g0189861	secret agent	MtrunA17_Chr1g0189851	PMID:28592666			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr1g0193031	MtrunA17_Chr1g0193021	MtGolS2	MtrunA17_Chr1g0193031	PMID:34528312	1 articles (34685916)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr1g0195241	MtrunA17_Chr1g0195231				1 articles (33968107)		A2: >=2 independent supports, no contra	e2e_no_gain
+MtrunA17_Chr1g0213141	MtrunA17_Chr1g0213131	MtSDG17	MtrunA17_Chr1g0213141	PMID:35161303			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr1g0213631	MtrunA17_Chr1g0213641	MtINT1_2|MtINT1.2 	MtrunA17_Chr1g0213631	PMID:32016431|PMID:31568488			A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr2g0286031	MtrunA17_Chr2g0286041				1 articles (37653976)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr2g0288281	MtrunA17_Chr2g0288291	MtMATE6	MtrunA17_Chr2g0288281	PMID:28052433			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr2g0291231	MtrunA17_Chr2g0291251				1 articles (36142539)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr2g0292241	MtrunA17_Chr2g0292211	MtRip7|MtPrx11|MtPRX3	MtrunA17_Chr2g0292241	PMID:27375649|PMID:19571306	1 articles (23248635)	MtPrx12	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr2g0294821	MtrunA17_Chr2g0294811	MtMYB038	MtrunA17_Chr2g0294821	PMID:31188936	1 articles (31188936)		A1: 1 independent support, no contra	weak
+MtrunA17_Chr2g0295021	MtrunA17_Chr2g0295001	MtPR10-2	MtrunA17_Chr2g0295021	PMID:15305612		MtPR10-1	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr2g0295051	MtrunA17_Chr2g0295001	MtPR10-3	MtrunA17_Chr2g0295051	PMID:15305612		MtPR10-1	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr2g0295141	MtrunA17_Chr2g0295104	MtPR10-4	MtrunA17_Chr2g0295141	PMID:21726379			D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr2g0297871	MtrunA17_Chr2g0297861				1 articles (35154199)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr2g0305541	MtrunA17_Chr2g0305551	MtPhytogb1.3|MtGlb1-3	MtrunA17_Chr2g0305541	PMID:32003030|PMID:32442331	2 articles (33453107;29868087)		C: tandem-duplicate signature only	tandem_dup
+MtrunA17_Chr2g0308271	MtrunA17_Chr2g0308251	MtFULa	MtrunA17_Chr2g0308271	PMID:25745430	3 articles (42327663;30923654;25745430)		B1: 1 contradicting line	e2e_complementary
+MtrunA17_Chr2g0308651	MtrunA17_Chr2g0308661	MtCYP714A2|MtCYP714H6	MtrunA17_Chr2g0308651	PMID:30976084|PMID:34576120			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr2g0310401	MtrunA17_Chr2g0310411	MtTPS14	MtrunA17_Chr2g0310401	PMID:25075527			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr2g0310461	MtrunA17_Chr2g0310451				1 articles (30923654)		A1: 1 independent support, no contra	partial_gain
+MtrunA17_Chr2g0314841	MtrunA17_Chr2g0314871				2 articles (32426691;32899802)		D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr2g0315171	MtrunA17_Chr2g0315181				1 articles (27458463)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr2g0317031	MtrunA17_Chr2g0317041	MtSPL5A	MtrunA17_Chr2g0317031	PMID:31277566			A1: 1 independent support, no contra	partial_gain
+MtrunA17_Chr2g0317221	MtrunA17_Chr2g0317211	MtMATE42|MtMATE45	MtrunA17_Chr2g0317221	PMID:28052433			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr2g0318561	MtrunA17_Chr2g0318551	MtCNGC4a	MtrunA17_Chr2g0318561	PMID:27230377			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr2g0319051	MtrunA17_Chr2g0319061	MtTPS8	MtrunA17_Chr2g0319051	PMID:25075527			A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr2g0326451	MtrunA17_Chr2g0326441	MtBGAL5	MtrunA17_Chr2g0326451	PMID:34451684	1 articles (34451684)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0082091	MtrunA17_Chr3g0082081				1 articles (32867687)		A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr3g0082631	MtrunA17_Chr3g0082621	MtNPF5.16	MtrunA17_Chr3g0082631	PMID:27375649			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0089351	MtrunA17_Chr3g0089341	MtCYP729A5	MtrunA17_Chr3g0089351	PMID:34576120			A1: 1 independent support, no contra	e2e_small_gain
+MtrunA17_Chr3g0089441	MtrunA17_Chr3g0089431				1 articles (35154199)		B1: 1 contradicting line	e2e_complementary
+MtrunA17_Chr3g0093341	MtrunA17_Chr3g0093351				1 articles (35154199)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0095821	MtrunA17_Chr3g0095811				1 articles (33606812)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0096591	MtrunA17_Chr3g0096581	MtGPAT-2	MtrunA17_Chr3g0096591	PMID:25922487			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0098781	MtrunA17_Chr3g0098791				1 articles (27049397)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0107651	MtrunA17_Chr3g0107661				1 articles (40365565)		A2: >=2 independent supports, no contra	merged_too_long
+MtrunA17_Chr3g0107741	MtrunA17_Chr3g0107731				1 articles (33606812)		D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr3g0112381	MtrunA17_Chr3g0112371				1 articles (34384381)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0113001	MtrunA17_Chr3g0113011				1 articles (28461723)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0114461	MtrunA17_Chr3g0114491	MtPrx37	MtrunA17_Chr3g0114461	PMID:27375649			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0117107	MtrunA17_Chr3g0117104	HDAC-like7	MtrunA17_Chr3g0117101			MtHDA3	D: false merge (tandem duplicates + an independent annotation or RNA against)	e2e_no_gain
+MtrunA17_Chr3g0117251	MtrunA17_Chr3g0117241				1 articles (30593671)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0123381	MtrunA17_Chr3g0123371				1 articles (35975700)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0123411	MtrunA17_Chr3g0123401	MtABAB10	MtrunA17_Chr3g0123411	PMID:26228273			A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr3g0123441	MtrunA17_Chr3g0123421				1 articles (25901015)		A1: 1 independent support, no contra	e2e_complementary
+MtrunA17_Chr3g0128111	MtrunA17_Chr3g0128121				1 articles (28461723)		A0: no independent support, no contra	weak
+MtrunA17_Chr3g0128171	MtrunA17_Chr3g0128161	MtSTP1_3|MtSTP1.7 	MtrunA17_Chr3g0128171	PMID:32016431|PMID:31568488			A1: 1 independent support, no contra	e2e_small_gain
+MtrunA17_Chr3g0128391	MtrunA17_Chr3g0128401	MtABAB11|MtABCB20	MtrunA17_Chr3g0128391	PMID:26228273|PMID:27249190	1 articles (38589485)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr3g0134471	MtrunA17_Chr3g0134481				1 articles (31088345)	MtRRB1|MtRR1	A2: >=2 independent supports, no contra	weak
+MtrunA17_Chr3g0137261	MtrunA17_Chr3g0137271	MtFLOT2	MtrunA17_Chr3g0137261	PMID:20018678	2 articles (26858743;32386062)	MtFLOT4	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr3g0138101	MtrunA17_Chr3g0138111				1 articles (29452030)		D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr4g0009991	MtrunA17_Chr4g0010001	MtRRB14	MtrunA17_Chr4g0009991	PMID:31088345	1 articles (31088345)		A2: >=2 independent supports, no contra	partial_gain
+MtrunA17_Chr4g0013171	MtrunA17_Chr4g0013181	MtPrx81	MtrunA17_Chr4g0013171	PMID:27375649		MtPrx49	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr4g0030361	MtrunA17_Chr4g0030341				1 articles (28267253)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr4g0030421	MtrunA17_Chr4g0030411				1 articles (30923654)		A2: >=2 independent supports, no contra	partial_gain
+MtrunA17_Chr4g0033171	MtrunA17_Chr4g0033181	MtLOX1	MtrunA17_Chr4g0033171	PMID:17249425		MtLOX5	A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr4g0037121	MtrunA17_Chr4g0037111				2 articles (32426691;28265280)	MtSYT1	A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr4g0037611	MtrunA17_Chr4g0037601	MtGA2ox10	MtrunA17_Chr4g0037611	PMID:30976084	3 articles (42231890;30976084;33819071)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr4g0039231	MtrunA17_Chr4g0039221	MtABCG12	MtrunA17_Chr4g0039231	PMID:32690757	1 articles (35154199)		A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr4g0042621	MtrunA17_Chr4g0042611	MtMYB043	MtrunA17_Chr4g0042621	PMID:31188936	1 articles (31188936)		A2: >=2 independent supports, no contra	merged_too_long
+MtrunA17_Chr4g0046221	MtrunA17_Chr4g0046211				1 articles (29452030)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr4g0046321	MtrunA17_Chr4g0046331	MtCYP93C27	MtrunA17_Chr4g0046321	PMID:34576120	1 articles (38589485)	MtCYP93C19	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr4g0050201	MtrunA17_Chr4g0050191	MtABCG3	MtrunA17_Chr4g0050201	PMID:28596311			A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr4g0052451	MtrunA17_Chr4g0052461	MtPLATZ1	MtrunA17_Chr4g0052451	PMID:31009122			A1: 1 independent support, no contra	e2e_complementary
+MtrunA17_Chr4g0065351	MtrunA17_Chr4g0065341	MtSTP7.1 	MtrunA17_Chr4g0065351	PMID:31568488		MtSTP7_4	A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr4g0072071	MtrunA17_Chr4g0072051				1 articles (25901015)		A1: 1 independent support, no contra	e2e_complementary
+MtrunA17_Chr4g0075001	MtrunA17_Chr4g0075021				1 articles (28620395)		D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr5g0394071	MtrunA17_Chr5g0394081	MtGA2ox11	MtrunA17_Chr5g0394071	PMID:30976084			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr5g0395331	MtrunA17_Chr5g0395321	MtCYP76X4	MtrunA17_Chr5g0395331	PMID:34576120		MtCYP76X3	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr5g0395581	MtrunA17_Chr5g0395571				1 articles (37717250)		A0: no independent support, no contra	e2e_complementary
+MtrunA17_Chr5g0398141	MtrunA17_Chr5g0398131				1 articles (34962045)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr5g0400471	MtrunA17_Chr5g0400481				1 articles (31419945)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr5g0401051	MtrunA17_Chr5g0401041	MtHAG30	MtrunA17_Chr5g0401051	PMID:35161303			B1: 1 contradicting line	e2e_no_gain
+MtrunA17_Chr5g0402571	MtrunA17_Chr5g0402581	MtPrx52	MtrunA17_Chr5g0402571	PMID:27375649		MtPrx58	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr5g0404181	MtrunA17_Chr5g0404191	MtESL6_4	MtrunA17_Chr5g0404181	PMID:32016431		MtESL3.4 	A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr5g0412571	MtrunA17_Chr5g0412561	MtMATE17	MtrunA17_Chr5g0412571	PMID:28052433			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr5g0414761	MtrunA17_Chr5g0414681				1 articles (28973974)		B1: 1 contradicting line	partial_gain
+MtrunA17_Chr5g0415841	MtrunA17_Chr5g0415851	MtNPF2.12	MtrunA17_Chr5g0415841	PMID:27375649			B1: 1 contradicting line	e2e_complementary
+MtrunA17_Chr5g0425501	MtrunA17_Chr5g0425491	MtNCR210	MtrunA17_Chr5g0425501	PMID:28438996|PMID:29030416		MtNCR439	B1: 1 contradicting line	none
+MtrunA17_Chr5g0428581	MtrunA17_Chr5g0428591				1 articles (27049397)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr5g0429781	MtrunA17_Chr5g0429791				1 articles (35154199)		A0: no independent support, no contra	e2e_complementary
+MtrunA17_Chr5g0429871	MtrunA17_Chr5g0429861				1 articles (35154199)		A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr5g0430071	MtrunA17_Chr5g0430051	MtCYP736A131	MtrunA17_Chr5g0430071	PMID:34576120			B1: 1 contradicting line	e2e_complementary
+MtrunA17_Chr5g0430771	MtrunA17_Chr5g0430761				1 articles (40836384)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr5g0432341	MtrunA17_Chr5g0432351	MtPrx02	MtrunA17_Chr5g0432341	PMID:27375649		MtPrx70	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr5g0437061	MtrunA17_Chr5g0437051	MtPLC 8	MtrunA17_Chr5g0437061	PMID:35095980			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr5g0438271	MtrunA17_Chr5g0438281	MtNodGRP1A	MtrunA17_Chr5g0438271	PMID:29030416		MtNodGRP1A	A1: 1 independent support, no contra	none
+MtrunA17_Chr5g0447381	MtrunA17_Chr5g0447371	MtSLB1	MtrunA17_Chr5g0447381	PMID:31981419		MtSLB1	A1: 1 independent support, no contra	e2e_small_gain
+MtrunA17_Chr6g0450901	MtrunA17_Chr6g0450911	MtSWEET5a|MtSWEET5.1 	MtrunA17_Chr6g0450901	PMID:27021190|PMID:31568488	2 articles (37293443;31505820)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr6g0457111	MtrunA17_Chr6g0457121	MtKunitz49	MtrunA17_Chr6g0457111	PMID:29030416		MtKunitz49	A2: >=2 independent supports, no contra	merged_too_long
+MtrunA17_Chr6g0458111	MtrunA17_Chr6g0458091				3 articles (35456473;37409306;35188276)	MtEF1	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr6g0460521	MtrunA17_Chr6g0460531	MtMATE24	MtrunA17_Chr6g0460521	PMID:28052433			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr6g0460541	MtrunA17_Chr6g0460551	MtMATE23	MtrunA17_Chr6g0460541	PMID:28052433			A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr6g0474701	MtrunA17_Chr6g0474711	MtAGLF|MtAGTFL	MtrunA17_Chr6g0474701	PMID:30782811|PMID:30839160	1 articles (30782811)		A0: no independent support, no contra	e2e_complementary
+MtrunA17_Chr6g0476171	MtrunA17_Chr6g0476181	MtVRN1.21	MtrunA17_Chr6g0476171	PMID:34299158			A2: >=2 independent supports, no contra	weak
+MtrunA17_Chr6g0481921	MtrunA17_Chr6g0481931	MtABAB30	MtrunA17_Chr6g0481921	PMID:26228273			A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr6g0483161	MtrunA17_Chr6g0483171	MtMATE33	MtrunA17_Chr6g0483161	PMID:28052433			A1: 1 independent support, no contra	weak
+MtrunA17_Chr6g0484351	MtrunA17_Chr6g0484361				1 articles (37896043)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr6g0487571	MtrunA17_Chr6g0487561				1 articles (32899802)		D: false merge (tandem duplicates + an independent annotation or RNA against)	e2e_no_gain
+MtrunA17_Chr7g0214501	MtrunA17_Chr7g0214491				1 articles (25901015)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0215431	MtrunA17_Chr7g0215421				1 articles (40836384)		D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr7g0217361	MtrunA17_Chr7g0217351	MtTPS15	MtrunA17_Chr7g0217361	PMID:25075527			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0218041	MtrunA17_Chr7g0218031				1 articles (32674471)	MtCPS2	A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0223351	MtrunA17_Chr7g0223344	MtHAG39	MtrunA17_Chr7g0223351	PMID:35161303			C: tandem-duplicate signature only	tandem_dup
+MtrunA17_Chr7g0227151	MtrunA17_Chr7g0227141				1 articles (33013954)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0233661	MtrunA17_Chr7g0233671	MtGA2ox12	MtrunA17_Chr7g0233661	PMID:30976084			A1: 1 independent support, no contra	e2e_complementary
+MtrunA17_Chr7g0234181	MtrunA17_Chr7g0234171	MtNPF4.1	MtrunA17_Chr7g0234181	PMID:27375649			A0: no independent support, no contra	merged_too_long
+MtrunA17_Chr7g0239811	MtrunA17_Chr7g0239801	MtCCD8-2	MtrunA17_Chr7g0239811	PMID:31477892	3 articles (26503135;29545815;27557478)		A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr7g0240631	MtrunA17_Chr7g0240641				1 articles (33606812)		D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr7g0245711	MtrunA17_Chr7g0245701	MtVRC5	MtrunA17_Chr7g0245711	PMID:25527707			A1: 1 independent support, no contra	e2e_small_gain
+MtrunA17_Chr7g0247131	MtrunA17_Chr7g0247141	MtMYB047	MtrunA17_Chr7g0247131	PMID:31188936	1 articles (31188936)		A1: 1 independent support, no contra	e2e_small_gain
+MtrunA17_Chr7g0249911	MtrunA17_Chr7g0249881				1 articles (35154199)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0251891	MtrunA17_Chr7g0251881				2 articles (29312368;33138776)		A2: >=2 independent supports, no contra	e2e_partial
+MtrunA17_Chr7g0257731	MtrunA17_Chr7g0257741				1 articles (33547346)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0261661	MtrunA17_Chr7g0261671	MtNPF5.3	MtrunA17_Chr7g0261661	PMID:27375649			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0269681	MtrunA17_Chr7g0269691				1 articles (32426691)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0270001	MtrunA17_Chr7g0270011	MtMEA.2|MtSDG63	MtrunA17_Chr7g0270001	PMID:34299158|PMID:35161303			A2: >=2 independent supports, no contra	e2e_partial
+MtrunA17_Chr7g0271341	MtrunA17_Chr7g0271331				1 articles (29467740)		A2: >=2 independent supports, no contra	partial_gain
+MtrunA17_Chr7g0273161	MtrunA17_Chr7g0273151				1 articles (33453107)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0273261	MtrunA17_Chr7g0273271	MtESL5_1|MtESL1.1 	MtrunA17_Chr7g0273261	PMID:32016431|PMID:31568488			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0276501	MtrunA17_Chr7g0276511				1 articles (29257077)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr7g0276551	MtrunA17_Chr7g0276541	MtAHA9	MtrunA17_Chr7g0276551	PMID:26188545			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr8g0335571	MtrunA17_Chr8g0335531	MtPCY44|MtUC6	MtrunA17_Chr8g0335571	PMID:29030416|PMID:30649463		MtPCY41|MtUC5	D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr8g0339501	MtrunA17_Chr8g0339511	MtDefNS4|MtPDF7	MtrunA17_Chr8g0339501	PMID:26116977|PMID:29030416		MtPDF8	B1: 1 contradicting line	none
+MtrunA17_Chr8g0340051	MtrunA17_Chr8g0340061				1 articles (27049397)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr8g0343021	MtrunA17_Chr8g0343031	MtLOX3	MtrunA17_Chr8g0343021	PMID:17249425	2 articles (39408738;29257077)		D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup
+MtrunA17_Chr8g0343761	MtrunA17_Chr8g0343751				1 articles (25901015)		A2: >=2 independent supports, no contra	none
+MtrunA17_Chr8g0345811	MtrunA17_Chr8g0345801	MtATG1a	MtrunA17_Chr8g0345811	PMID:34824334	3 articles (38474164;34824334;34961093)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr8g0348201	MtrunA17_Chr8g0348191				1 articles (37717250)		A2: >=2 independent supports, no contra	none
+MtrunA17_Chr8g0352171	MtrunA17_Chr8g0352161	MtMATE70	MtrunA17_Chr8g0352171	PMID:28052433			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr8g0362731	MtrunA17_Chr8g0362721	MtCYP714E22	MtrunA17_Chr8g0362731	PMID:34576120			B1: 1 contradicting line	e2e_complementary
+MtrunA17_Chr8g0364751	MtrunA17_Chr8g0364761	MtMATE5|MtTT12-1	MtrunA17_Chr8g0364751	PMID:28052433|PMID:25922487			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr8g0366451	MtrunA17_Chr8g0366441	MtABAB36	MtrunA17_Chr8g0366451	PMID:26228273			A2: >=2 independent supports, no contra	weak
+MtrunA17_Chr8g0369231	MtrunA17_Chr8g0369221				1 articles (27049397)		B2: >=2 contradicting lines	e2e_complementary
+MtrunA17_Chr8g0371171	MtrunA17_Chr8g0371161				2 articles (32012282;27375649)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr8g0373481	MtrunA17_Chr8g0373491				1 articles (39160162)		A2: >=2 independent supports, no contra	partial_gain
+MtrunA17_Chr8g0377551	MtrunA17_Chr8g0377561	MtSEP3b	MtrunA17_Chr8g0377551	PMID:30108597	1 articles (30108597)		A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr8g0379991	MtrunA17_Chr8g0379981	MtNPF4.13	MtrunA17_Chr8g0379991	PMID:27375649			A2: >=2 independent supports, no contra	e2e_small_gain
+MtrunA17_Chr8g0380061	MtrunA17_Chr8g0380051	MtTPS10	MtrunA17_Chr8g0380061	PMID:33848573	1 articles (31921241)		B1: 1 contradicting line	e2e_complementary
+MtrunA17_Chr8g0384361	MtrunA17_Chr8g0384371	MtHDA10	MtrunA17_Chr8g0384361	PMID:35161303			A2: >=2 independent supports, no contra	e2e_complementary
+MtrunA17_Chr8g0388761	MtrunA17_Chr8g0388671				2 articles (36247618;30712282)		D: false merge (tandem duplicates + an independent annotation or RNA against)	tandem_dup

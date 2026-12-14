@@ -1,0 +1,97 @@
+alignments (primary, mapq>=0): 696
+query total 430008013, aligned 428699029 (99.70%), unaligned 1308984
+target total 494467734, covered 430290128 (87.02%), uncovered 64177606, covered >=2x 883933
+aligned columns 431820096, matches 428557775 (identity 99.2445%)
+SNVs 20283, insertions 3476, deletions 43673; per Mb aligned: SNV 47.0, indel 109.2
+indel size classes: {'ins_1': 1704, 'del_1': 34292, 'del_2-49': 9130, 'ins_2-49': 1629, 'del_>=50': 251, 'ins_>=50': 143}
+query MtrunA17Chr0c01: 1205179 bp, aligned 1205152 (100.0%), unaligned 27
+query MtrunA17Chr0c02: 597968 bp, aligned 597968 (100.0%), unaligned 0
+query MtrunA17Chr0c03: 275140 bp, aligned 275140 (100.0%), unaligned 0
+query MtrunA17Chr0c04: 257632 bp, aligned 251986 (97.8%), unaligned 5646
+query MtrunA17Chr0c05: 150389 bp, aligned 150366 (100.0%), unaligned 23
+query MtrunA17Chr0c06: 113505 bp, aligned 113505 (100.0%), unaligned 0
+query MtrunA17Chr0c07: 103625 bp, aligned 65804 (63.5%), unaligned 37821
+query MtrunA17Chr0c08: 97354 bp, aligned 95672 (98.3%), unaligned 1682
+query MtrunA17Chr0c09: 63286 bp, aligned 63254 (99.9%), unaligned 32
+query MtrunA17Chr0c10: 53388 bp, aligned 53388 (100.0%), unaligned 0
+query MtrunA17Chr0c11: 45761 bp, aligned 45761 (100.0%), unaligned 0
+query MtrunA17Chr0c12: 43307 bp, aligned 43218 (99.8%), unaligned 89
+query MtrunA17Chr0c13: 41540 bp, aligned 41540 (100.0%), unaligned 0
+query MtrunA17Chr0c14: 38627 bp, aligned 38627 (100.0%), unaligned 0
+query MtrunA17Chr0c15: 36939 bp, aligned 36919 (99.9%), unaligned 20
+query MtrunA17Chr0c16: 36837 bp, aligned 0 (0.0%), unaligned 36837
+query MtrunA17Chr0c17: 34091 bp, aligned 34077 (100.0%), unaligned 14
+query MtrunA17Chr0c18: 33035 bp, aligned 33035 (100.0%), unaligned 0
+query MtrunA17Chr0c19: 31600 bp, aligned 31600 (100.0%), unaligned 0
+query MtrunA17Chr0c20: 31121 bp, aligned 31121 (100.0%), unaligned 0
+query MtrunA17Chr0c21: 30237 bp, aligned 26437 (87.4%), unaligned 3800
+query MtrunA17Chr0c22: 28310 bp, aligned 27953 (98.7%), unaligned 357
+query MtrunA17Chr0c23: 27546 bp, aligned 27546 (100.0%), unaligned 0
+query MtrunA17Chr0c24: 26982 bp, aligned 9702 (36.0%), unaligned 17280
+query MtrunA17Chr0c25: 26781 bp, aligned 4851 (18.1%), unaligned 21930
+query MtrunA17Chr0c26: 24993 bp, aligned 24993 (100.0%), unaligned 0
+query MtrunA17Chr0c27: 24837 bp, aligned 24837 (100.0%), unaligned 0
+query MtrunA17Chr0c28: 23812 bp, aligned 23287 (97.8%), unaligned 525
+query MtrunA17Chr0c29: 23547 bp, aligned 23547 (100.0%), unaligned 0
+query MtrunA17Chr0c30: 23407 bp, aligned 23407 (100.0%), unaligned 0
+query MtrunA17Chr0c31: 23291 bp, aligned 23291 (100.0%), unaligned 0
+query MtrunA17Chr0c32: 22751 bp, aligned 22736 (99.9%), unaligned 15
+query MtrunA17Chr1: 56706830 bp, aligned 56670669 (99.9%), unaligned 36161
+query MtrunA17Chr2: 51972579 bp, aligned 51858311 (99.8%), unaligned 114268
+query MtrunA17Chr3: 58931556 bp, aligned 58871506 (99.9%), unaligned 60050
+query MtrunA17Chr4: 64763011 bp, aligned 64598408 (99.7%), unaligned 164603
+query MtrunA17Chr5: 44819618 bp, aligned 44692233 (99.7%), unaligned 127385
+query MtrunA17Chr6: 42866092 bp, aligned 42428898 (99.0%), unaligned 437194
+query MtrunA17Chr7: 56236587 bp, aligned 56135115 (99.8%), unaligned 101472
+query MtrunA17Chr8: 49719271 bp, aligned 49591026 (99.7%), unaligned 128245
+query MtrunA17CP: 124033 bp, aligned 118613 (95.6%), unaligned 5420
+query MtrunA17MT: 271618 bp, aligned 263530 (97.0%), unaligned 8088
+target chr1: 64668130 bp, covered 56923067 (88.0%), covered by >=2 query alignments 41797
+target chr2: 60331346 bp, covered 52194042 (86.5%), covered by >=2 query alignments 75987
+target chr3: 69975685 bp, covered 60088452 (85.9%), covered by >=2 query alignments 65929
+target chr4: 64976975 bp, covered 59498166 (91.6%), covered by >=2 query alignments 191168
+target chr5: 58527949 bp, covered 47601787 (81.3%), covered by >=2 query alignments 85643
+target chr6: 49910596 bp, covered 42592678 (85.3%), covered by >=2 query alignments 61025
+target chr7: 63897308 bp, covered 56382510 (88.2%), covered by >=2 query alignments 136594
+target chr8: 62179745 bp, covered 55009426 (88.5%), covered by >=2 query alignments 225790
+synteny MtrunA17Chr0c01: main chr5 (+) 1205152 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c02: main chr3 (-) 597968 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c03: main chr5 (-) 275140 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c04: main chr5 (+) 251986 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c05: main chr5 (-) 150366 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c06: main chr2 (-) 113505 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c07: main chr2 (-) 100286 bp; on other sequences 502 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c08: main chr2 (+) 149517 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c09: main chr6 (-) 63254 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c10: main chr5 (+) 53388 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c11: main chr4 (+) 45761 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c12: main chr8 (-) 43218 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c13: main chr4 (-) 41540 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c14: main chr5 (-) 38627 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c15: main chr4 (+) 29214 bp; on other sequences 16490 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c17: main chr8 (-) 31653 bp; on other sequences 4237 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c18: main chr4 (-) 33035 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c19: main chr7 (-) 31600 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c20: main chr8 (-) 31121 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c21: main chr4 (+) 22928 bp; on other sequences 9275 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c22: main chr8 (+) 27953 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c23: main chr5 (+) 27546 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c24: main chr4 (-) 9702 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c25: main chr7 (+) 4851 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c26: main chr7 (-) 24993 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c27: main chr8 (-) 24837 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c28: main chr8 (-) 23287 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c29: main chr7 (+) 23547 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c30: main chr8 (-) 23407 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c31: main chr8 (+) 23291 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr0c32: main chr7 (+) 22736 bp; on other sequences 0 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr1: main chr1 (+) 56621995 bp; on other sequences 17048 bp; inverted relative to main 31894 bp
+synteny MtrunA17Chr2: main chr2 (+) 51619557 bp; on other sequences 249831 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr3: main chr3 (+) 58830835 bp; on other sequences 10623 bp; inverted relative to main 83053 bp
+synteny MtrunA17Chr4: main chr4 (+) 46480139 bp; on other sequences 18146231 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr5: main chr5 (+) 44601918 bp; on other sequences 0 bp; inverted relative to main 90315 bp
+synteny MtrunA17Chr6: main chr6 (+) 42368763 bp; on other sequences 54910 bp; inverted relative to main 8504 bp
+synteny MtrunA17Chr7: main chr7 (+) 55990418 bp; on other sequences 149505 bp; inverted relative to main 0 bp
+synteny MtrunA17Chr8: main chr8 (+) 36884607 bp; on other sequences 12707308 bp; inverted relative to main 0 bp
+synteny MtrunA17CP: main chr4 (-) 98249 bp; on other sequences 26025 bp; inverted relative to main 0 bp
+synteny MtrunA17MT: main chr5 (+) 167531 bp; on other sequences 9886 bp; inverted relative to main 137312 bp

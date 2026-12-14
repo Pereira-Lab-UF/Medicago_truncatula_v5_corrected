@@ -1,0 +1,5 @@
+read_set	run	description	files_counted	reads	bases	fold_of_430_Mb	note
+HM101	SRR1028837	US Medicago HapMap, 'Jemalong_A17_Varma_Texas_1998' (HM101); Illumina GAIIx 2x151	HM101_R1,HM101_R2	59326872	8958357672	20.8	
+EMS	SRR8468999	A17 EMS mutant line 'api', INRA Toulouse (PRJNA516327); HiSeq 2500 2x100	EMS_R1,EMS_R2	93824287	9382428700	21.8	EMS_R1: first 6.0 GB of the file (66.0 M of 180.2 M reads); EMS_R2: first 2.4 GB (27.8 M reads)
+IBRC	DRR030129	Mt-A17, Japan (PRJDB3509); HiSeq 2500 2x100	IBRC_R1,IBRC_R2	27865772	2786577200	6.5	
+JCVI	SRR965430	'Medicago-A17-PE-200', JCVI (PRJNA10791); HiSeq 2000 2x101	JCVI_R1	35000000	3535000000	8.2	JCVI_R1: first 35,000,000 reads only (download stopped)

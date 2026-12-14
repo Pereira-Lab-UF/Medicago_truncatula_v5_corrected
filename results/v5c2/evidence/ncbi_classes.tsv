@@ -1,0 +1,9 @@
+# r1.9 protein-coding genes: their class in this release against what NCBI RefSeq annotates at the locus
+class_in_this_release	coding, same reading frame	coding, other frame or partly	pseudogene	lncRNA or other non-coding RNA	no gene on this strand	all
+protein_coding	30073	318	814	772	2982	34959
+lncRNA_candidate	0	20	12	577	2493	3102
+unsupported_orf	0	11	18	61	2398	2488
+pseudogene	155	60	902	74	696	1887
+gene_fragment	10	38	146	168	1193	1555
+transposable_element	100	14	5	10	427	556
+removed (masked contig)	26	0	11	1	9	47

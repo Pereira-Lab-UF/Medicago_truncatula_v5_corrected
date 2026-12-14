@@ -1,0 +1,11 @@
+# first-pass corrections against the re-alignment of v6 to the first-pass genome (primary MAPQ-60 alignments with
+# divergence < 0.02): a remaining difference within 3 bp; no alignment over the site; more than one.
+# Corrections by rules R2, R3, M2, C and H with any of the three are withdrawn in the second pass
+rule	corrections_first_pass	with_remaining_difference	percent	not_covered	covered_more_than_once	withdrawn
+C: class rule	2207	8	0.36	1	29	30
+H: long-read rule	1119	64	5.72	1	144	145
+M2: the Mt4.0 copy placed at the locus carries the v6 haplotype (probes not unique or too long)	1566	13	0.83	0	15	15
+M: Mt4.0 carries the v6 haplotype	2446	2	0.08	0	2	0
+R2: v6 haplotype present in the reads, v5 probe not unique	464	20	4.31	0	22	22
+R3: v5 haplotype absent from the reads, v6 probe not unique	3871	52	1.34	19	202	223
+R: two-probe read verdict	25173	45	0.18	0	54	0

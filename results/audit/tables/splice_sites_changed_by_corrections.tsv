@@ -1,0 +1,5 @@
+transcript	seq	intron_start_v5c	intron_end_v5c	strand	v5_donor_acceptor	v5c_donor_acceptor	intron_len_change(v5-v5c)
+mRNA:MtrunA17Chr1g0177771	MtrunA17Chr1	29410907	29411364	-	('GT', 'AG')	('GG', 'AG')	-1
+mRNA:MtrunA17Chr4g0015381	MtrunA17Chr4	12546736	12546780	+	('GT', 'AG')	('GG', 'AG')	-1
+mRNA:MtrunA17Chr4g0015451	MtrunA17Chr4	12551584	12551763	-	('GT', 'AG')	('GT', 'GG')	-3
+mRNA:MtrunA17Chr6g0457361	MtrunA17Chr6	7090614	7090664	-	('GT', 'AG')	('GT', 'GG')	-1

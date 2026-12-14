@@ -1,0 +1,9 @@
+# Random control windows of the A17 assembly v6 (82 bp), by whether the R108 assembly holds the same sequence.
+# reads_with_the_A17_sequence: reads that hold both anchors and the exact A17 sequence between them, placed or not.
+# reads_by_share_of_A17_tags: of the reads with a consistent tag and 20 or more expected tags, how many hold
+# 90 % or more, and how many under 50 %, of the unique A17 31-mers that a read of the locus must hold.
+reads	fold_coverage	windows_class	windows	mean_reads_with_the_A17_sequence	windows_without_such_a_read	reads_with_90pct_of_A17_tags	reads_with_under_50pct_of_A17_tags
+CRR1954560 (the run used; all reads)	93	identical in R108	590	72.97	0	90.7 %	0.1 %
+CRR1954560 (the run used; all reads)	93	different in R108	2373	70.39	0	90.7 %	0.1 %
+CRR1954568 (the other HiFi run; first 2 GB)	8.5	identical in R108	590	8.15	5	0.1 %	92.0 %
+CRR1954568 (the other HiFi run; first 2 GB)	8.5	different in R108	2373	0.01	2366	0.1 %	92.0 %

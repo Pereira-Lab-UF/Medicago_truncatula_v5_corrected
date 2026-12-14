@@ -1,0 +1,6 @@
+# allele probes of every difference cluster counted in the corrected genome itself
+outcome	clusters
+all differences corrected: v6 haplotype present, v5 haplotype absent	30884
+all differences corrected: v6 haplotype present, v5 haplotype also present elsewhere	1857
+all differences kept: v5 haplotype present	11546
+cluster without a probe pair (haplotype longer than 130 bp)	664

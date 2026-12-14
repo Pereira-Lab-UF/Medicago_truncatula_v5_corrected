@@ -1,0 +1,133 @@
+class	Mt4.0_at_the_site	read_decided_v5_errors	read_decided_v6_specific	share_v5_errors	lower_95pct_bound	summed_LLR_of_undecided_sites	reads_at_undecided_sites	class_rule_active
+SNV in a nuclear organelle-derived copy	v6	7	0	1.000	0.646	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+SNV in a nuclear organelle-derived copy	undecided	73	0	1.000	0.950	0	0	yes
+SNV in a nuclear organelle-derived copy	v5	0	0			0	0	no
+SNV outside organelle-derived copies	v6	104	2	0.981	0.934	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+SNV outside organelle-derived copies	undecided	81	41	0.664	0.576	0	0	no
+SNV outside organelle-derived copies	v5	0	128	0.000	0.000	0	0	no
+deletion in v6: 1 bp, run of 0	v6	1	0	1.000	0.207	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 1 bp, run of 0	undecided	7	0	1.000	0.646	0	0	no
+deletion in v6: 1 bp, run of 0	v5	0	2	0.000	0.000	0	0	no
+deletion in v6: 1 bp, run of 1	v6	6	0	1.000	0.610	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 1 bp, run of 1	undecided	6	3	0.667	0.354	0	0	no
+deletion in v6: 1 bp, run of 1	v5	0	1	0.000	0.000	0	0	no
+deletion in v6: 1 bp, run of 12-19	v6	52	0	1.000	0.931	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 1 bp, run of 12-19	undecided	9	1	0.900	0.596	15	36	no
+deletion in v6: 1 bp, run of 12-19	v5	4	10	0.286	0.117	0	0	no
+deletion in v6: 1 bp, run of 2-3	v6	9	0	1.000	0.701	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 1 bp, run of 2-3	undecided	9	0	1.000	0.701	0	0	no
+deletion in v6: 1 bp, run of 2-3	v5	0	3	0.000	0.000	0	0	no
+deletion in v6: 1 bp, run of 20-21	v6	23	0	1.000	0.857	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 1 bp, run of 20-21	undecided	5	0	1.000	0.566	17	40	no
+deletion in v6: 1 bp, run of 20-21	v5	1	1	0.500	0.095	0	0	no
+deletion in v6: 1 bp, run of 22-29	v6	30	0	1.000	0.886	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 1 bp, run of 22-29	undecided	16	0	1.000	0.806	6	40	no
+deletion in v6: 1 bp, run of 22-29	v5	2	4	0.333	0.097	0	0	no
+deletion in v6: 1 bp, run of 4-7	v6	3	0	1.000	0.438	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 1 bp, run of 4-7	undecided	9	1	0.900	0.596	0	0	no
+deletion in v6: 1 bp, run of 4-7	v5	0	4	0.000	0.000	0	0	no
+deletion in v6: 1 bp, run of 8-11	v6	8	0	1.000	0.676	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 1 bp, run of 8-11	undecided	2	1	0.667	0.208	0	0	no
+deletion in v6: 1 bp, run of 8-11	v5	0	7	0.000	0.000	0	0	no
+deletion in v6: 2-49 bp, 2-bp unit, 1-2 copies	v6	4	0	1.000	0.510	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, 2-bp unit, 1-2 copies	undecided	2	1	0.667	0.208	0	0	no
+deletion in v6: 2-49 bp, 2-bp unit, 1-2 copies	v5	0	0			0	0	no
+deletion in v6: 2-49 bp, 2-bp unit, 20-29 copies	v6	5	1	0.833	0.436	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, 2-bp unit, 20-29 copies	undecided	4	6	0.400	0.168	0	68	no
+deletion in v6: 2-49 bp, 2-bp unit, 20-29 copies	v5	0	13	0.000	0.000	0	0	no
+deletion in v6: 2-49 bp, 2-bp unit, 3-19 copies	v6	14	0	1.000	0.785	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, 2-bp unit, 3-19 copies	undecided	4	9	0.308	0.127	7	7	no
+deletion in v6: 2-49 bp, 2-bp unit, 3-19 copies	v5	0	25	0.000	0.000	0	0	no
+deletion in v6: 2-49 bp, 2-bp unit, 30 copies or more	v6	0	0			0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, 2-bp unit, 30 copies or more	undecided	1	0	1.000	0.207	0	0	no
+deletion in v6: 2-49 bp, 2-bp unit, 30 copies or more	v5	1	0	1.000	0.207	0	0	no
+deletion in v6: 2-49 bp, 2-bp unit, no copy present	v6	2	0	1.000	0.342	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, 2-bp unit, no copy present	undecided	1	1	0.500	0.095	0	0	no
+deletion in v6: 2-49 bp, 2-bp unit, no copy present	v5	0	1	0.000	0.000	0	0	no
+deletion in v6: 2-49 bp, 3-6-bp unit, 1-2 copies	v6	52	0	1.000	0.931	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, 3-6-bp unit, 1-2 copies	undecided	5	0	1.000	0.566	0	0	no
+deletion in v6: 2-49 bp, 3-6-bp unit, 1-2 copies	v5	0	0			0	0	no
+deletion in v6: 2-49 bp, 3-6-bp unit, >= 3 copies	v6	13	0	1.000	0.772	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, 3-6-bp unit, >= 3 copies	undecided	4	1	0.800	0.376	0	0	no
+deletion in v6: 2-49 bp, 3-6-bp unit, >= 3 copies	v5	0	3	0.000	0.000	0	0	no
+deletion in v6: 2-49 bp, 3-6-bp unit, no copy present	v6	1	0	1.000	0.207	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, 3-6-bp unit, no copy present	undecided	3	0	1.000	0.438	0	0	no
+deletion in v6: 2-49 bp, 3-6-bp unit, no copy present	v5	0	1	0.000	0.000	0	0	no
+deletion in v6: 2-49 bp, added to a homopolymer, 1-2 copies	v6	0	0			0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, added to a homopolymer, 1-2 copies	undecided	2	0	1.000	0.342	0	0	no
+deletion in v6: 2-49 bp, added to a homopolymer, 1-2 copies	v5	0	0			0	0	no
+deletion in v6: 2-49 bp, added to a homopolymer, >= 3 copies	v6	10	0	1.000	0.722	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, added to a homopolymer, >= 3 copies	undecided	6	1	0.857	0.487	0	0	no
+deletion in v6: 2-49 bp, added to a homopolymer, >= 3 copies	v5	0	1	0.000	0.000	0	0	no
+deletion in v6: 2-49 bp, unit of 7 bp or more, 1-2 copies	v6	1	0	1.000	0.207	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, unit of 7 bp or more, 1-2 copies	undecided	3	0	1.000	0.438	0	0	no
+deletion in v6: 2-49 bp, unit of 7 bp or more, 1-2 copies	v5	0	1	0.000	0.000	0	0	no
+deletion in v6: 2-49 bp, unit of 7 bp or more, no copy present	v6	1	0	1.000	0.207	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+deletion in v6: 2-49 bp, unit of 7 bp or more, no copy present	undecided	4	2	0.667	0.300	0	0	no
+deletion in v6: 2-49 bp, unit of 7 bp or more, no copy present	v5	0	1	0.000	0.000	0	0	no
+insertion in v6: 1 bp, run of 0	v6	117	0	1.000	0.968	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 1 bp, run of 0	undecided	164	2	0.988	0.957	0	0	yes
+insertion in v6: 1 bp, run of 0	v5	1	6	0.143	0.026	0	0	no
+insertion in v6: 1 bp, run of 1	v6	39	0	1.000	0.910	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 1 bp, run of 1	undecided	202	2	0.990	0.965	0	0	yes
+insertion in v6: 1 bp, run of 1	v5	0	4	0.000	0.000	0	0	no
+insertion in v6: 1 bp, run of 12-19	v6	10143	19	0.998	0.997	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 1 bp, run of 12-19	undecided	1046	19	0.982	0.972	425	806	yes
+insertion in v6: 1 bp, run of 12-19	v5	352	16	0.957	0.931	0	0	yes
+insertion in v6: 1 bp, run of 2-3	v6	152	0	1.000	0.975	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 1 bp, run of 2-3	undecided	489	3	0.994	0.982	0	0	yes
+insertion in v6: 1 bp, run of 2-3	v5	0	4	0.000	0.000	0	0	no
+insertion in v6: 1 bp, run of 20-21	v6	371	0	1.000	0.990	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 1 bp, run of 20-21	undecided	98	1	0.990	0.945	92	205	yes
+insertion in v6: 1 bp, run of 20-21	v5	59	2	0.967	0.888	0	0	yes
+insertion in v6: 1 bp, run of 22-29	v6	180	1	0.994	0.969	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 1 bp, run of 22-29	undecided	55	2	0.965	0.881	66	243	yes
+insertion in v6: 1 bp, run of 22-29	v5	41	2	0.953	0.845	0	0	yes
+insertion in v6: 1 bp, run of 4-7	v6	2517	0	1.000	0.998	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 1 bp, run of 4-7	undecided	1266	5	0.996	0.991	0	0	yes
+insertion in v6: 1 bp, run of 4-7	v5	2	4	0.333	0.097	0	0	no
+insertion in v6: 1 bp, run of 8-11	v6	4637	1	1.000	0.999	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 1 bp, run of 8-11	undecided	584	1	0.998	0.990	20	5	yes
+insertion in v6: 1 bp, run of 8-11	v5	54	10	0.844	0.736	0	0	no
+insertion in v6: 2-49 bp, 2-bp unit, 1-2 copies	v6	8	0	1.000	0.676	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, 2-bp unit, 1-2 copies	undecided	8	0	1.000	0.676	0	0	no
+insertion in v6: 2-49 bp, 2-bp unit, 1-2 copies	v5	0	1	0.000	0.000	0	0	no
+insertion in v6: 2-49 bp, 2-bp unit, 20-29 copies	v6	277	11	0.962	0.933	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, 2-bp unit, 20-29 copies	undecided	98	29	0.772	0.691	695	3946	no
+insertion in v6: 2-49 bp, 2-bp unit, 20-29 copies	v5	19	22	0.463	0.321	0	0	no
+insertion in v6: 2-49 bp, 2-bp unit, 3-19 copies	v6	1033	5	0.995	0.989	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, 2-bp unit, 3-19 copies	undecided	281	51	0.846	0.804	255	571	no
+insertion in v6: 2-49 bp, 2-bp unit, 3-19 copies	v5	31	71	0.304	0.223	0	0	no
+insertion in v6: 2-49 bp, 2-bp unit, 30 copies or more	v6	1	0	1.000	0.207	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, 2-bp unit, 30 copies or more	undecided	2	1	0.667	0.208	2	4	no
+insertion in v6: 2-49 bp, 2-bp unit, 30 copies or more	v5	0	0			0	0	no
+insertion in v6: 2-49 bp, 2-bp unit, no copy present	v6	44	0	1.000	0.920	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, 2-bp unit, no copy present	undecided	26	1	0.963	0.817	0	0	yes
+insertion in v6: 2-49 bp, 2-bp unit, no copy present	v5	0	0			0	0	no
+insertion in v6: 2-49 bp, 3-6-bp unit, 1-2 copies	v6	7	0	1.000	0.646	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, 3-6-bp unit, 1-2 copies	undecided	5	0	1.000	0.566	0	0	no
+insertion in v6: 2-49 bp, 3-6-bp unit, 1-2 copies	v5	0	2	0.000	0.000	0	0	no
+insertion in v6: 2-49 bp, 3-6-bp unit, >= 3 copies	v6	310	0	1.000	0.988	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, 3-6-bp unit, >= 3 copies	undecided	49	3	0.942	0.844	14	4	yes
+insertion in v6: 2-49 bp, 3-6-bp unit, >= 3 copies	v5	0	3	0.000	0.000	0	0	no
+insertion in v6: 2-49 bp, 3-6-bp unit, no copy present	v6	11	0	1.000	0.741	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, 3-6-bp unit, no copy present	undecided	13	1	0.929	0.685	0	0	no
+insertion in v6: 2-49 bp, 3-6-bp unit, no copy present	v5	0	2	0.000	0.000	0	0	no
+insertion in v6: 2-49 bp, added to a homopolymer, 1-2 copies	v6	1	0	1.000	0.207	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, added to a homopolymer, 1-2 copies	undecided	0	0			0	0	no
+insertion in v6: 2-49 bp, added to a homopolymer, 1-2 copies	v5	0	1	0.000	0.000	0	0	no
+insertion in v6: 2-49 bp, added to a homopolymer, >= 3 copies	v6	75	3	0.962	0.893	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, added to a homopolymer, >= 3 copies	undecided	27	21	0.562	0.423	0	0	no
+insertion in v6: 2-49 bp, added to a homopolymer, >= 3 copies	v5	0	6	0.000	0.000	0	0	no
+insertion in v6: 2-49 bp, added to a homopolymer, no copy present	v6	1	0	1.000	0.207	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, added to a homopolymer, no copy present	undecided	2	0	1.000	0.342	0	0	no
+insertion in v6: 2-49 bp, added to a homopolymer, no copy present	v5	0	0			0	0	no
+insertion in v6: 2-49 bp, unit of 7 bp or more, 1-2 copies	v6	0	0			0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, unit of 7 bp or more, 1-2 copies	undecided	0	2	0.000	0.000	0	0	no
+insertion in v6: 2-49 bp, unit of 7 bp or more, 1-2 copies	v5	0	2	0.000	0.000	0	0	no
+insertion in v6: 2-49 bp, unit of 7 bp or more, no copy present	v6	22	0	1.000	0.851	0	0	yes (Mt4.0 carries the v6 allele: corrected on that evidence)
+insertion in v6: 2-49 bp, unit of 7 bp or more, no copy present	undecided	14	3	0.824	0.590	0	0	no
+insertion in v6: 2-49 bp, unit of 7 bp or more, no copy present	v5	0	4	0.000	0.000	0	0	no
+cluster of several differences	v6	468	0	1.000	0.992			
+cluster of several differences	undecided	687	10	0.986	0.974			
+cluster of several differences	v5	1	5	0.167	0.030			

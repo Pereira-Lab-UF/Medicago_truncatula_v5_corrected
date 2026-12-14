@@ -1,0 +1,59 @@
+read sets: HM101, EMS, IBRC, JCVI; per-set verdict needs >= 4 reads (80 % rule) or |LLR| >= 3 (1-bp homopolymer indels)
+decision	class	sites	v6	v5	conflict	mixed	too few reads	probes not unique	decided	% v6 of decided
+corrected	INS 1 bp, v5 run 0-3	1556	431	12	1	0	27	1085	443	97.3
+corrected	INS 1 bp, v5 run 12-15	8342	4717	20	3	174	2893	535	4737	99.6
+corrected	INS 1 bp, v5 run 16-19	4467	424	1	0	96	3721	225	425	99.8
+corrected	INS 1 bp, v5 run 20-23	1088	1	0	0	0	1049	38	1	100.0
+corrected	INS 1 bp, v5 run 4-7	4653	2613	4	0	0	92	1944	2617	99.8
+corrected	INS 1 bp, v5 run 8-11	6281	4588	11	2	14	480	1186	4599	99.8
+corrected	INS 1 bp, v5 run >=24	523	0	0	0	0	512	11	0	-
+corrected	INS 2-49 bp, non-repetitive	248	60	3	0	2	46	137	63	95.2
+corrected	INS 2-49 bp, tandem>=3	6884	233	12	0	20	6179	440	245	95.1
+corrected	SNV organelle-like	174	11	1	1	0	0	161	12	91.7
+corrected	cluster of 10	1	0	0	0	0	0	1	0	-
+corrected	cluster of 2	811	88	0	0	0	409	314	88	100.0
+corrected	cluster of 3	96	7	0	0	0	23	66	7	100.0
+corrected	cluster of 4	34	3	0	0	0	2	29	3	100.0
+corrected	cluster of 5	9	1	0	0	0	3	5	1	100.0
+corrected	cluster of 6	7	0	0	0	0	1	6	0	-
+corrected	cluster of 7	1	0	0	0	0	0	1	0	-
+corrected	cluster of 8	1	0	0	0	0	0	1	0	-
+kept as v5	DEL 1 bp, v5 run 0-3	104	18	7	0	0	0	79	25	72.0
+kept as v5	DEL 1 bp, v5 run 12-15	30	10	4	0	0	10	6	14	71.4
+kept as v5	DEL 1 bp, v5 run 16-19	68	8	0	0	0	49	11	8	100.0
+kept as v5	DEL 1 bp, v5 run 20-23	130	0	0	0	0	120	10	0	-
+kept as v5	DEL 1 bp, v5 run 4-7	69	5	5	0	0	0	59	10	50.0
+kept as v5	DEL 1 bp, v5 run 8-11	27	9	5	0	0	1	12	14	64.3
+kept as v5	DEL 1 bp, v5 run >=24	353	0	0	0	0	343	10	0	-
+kept as v5	DEL 2-49 bp, tandem1-2	124	59	4	0	0	2	59	63	93.7
+kept as v5	DEL 2-49 bp, tandem>=3	641	29	3	0	2	560	47	32	90.6
+kept as v5	DEL >=50 bp	6	2	1	0	0	0	3	3	66.7
+kept as v5	INS 1 bp, v5 run 0-3	3	0	2	0	0	0	1	2	0.0
+kept as v5	INS 1 bp, v5 run 12-15	3	0	0	0	0	3	0	0	-
+kept as v5	INS 1 bp, v5 run 16-19	2	0	0	0	0	2	0	0	-
+kept as v5	INS 1 bp, v5 run 8-11	2	0	0	0	0	1	1	0	-
+kept as v5	INS 2-49 bp, non-repetitive	4	1	0	0	0	1	2	1	100.0
+kept as v5	INS 2-49 bp, tandem1-2	67	10	5	0	0	19	33	15	66.7
+kept as v5	INS 2-49 bp, tandem>=3	2	0	1	0	0	1	0	1	0.0
+kept as v5	INS >=50 bp	19	0	0	0	0	7	12	0	-
+kept as v5	SNV organelle-like	4	1	0	0	0	0	3	1	100.0
+kept as v5	SNV other	3108	128	136	1	3	2	2838	264	48.5
+kept as v5	cluster of 2	414	65	2	0	2	42	303	67	97.0
+kept as v5	cluster of 3	179	26	1	0	1	16	135	27	96.3
+kept as v5	cluster of 4	64	11	0	0	1	16	36	11	100.0
+kept as v5	cluster of 5	35	2	0	0	0	3	30	2	100.0
+kept as v5	cluster of 6	9	1	0	0	0	2	6	1	100.0
+kept as v5	cluster of 7	3	0	0	0	0	0	3	0	-
+kept as v5	cluster of 8	1	0	0	0	0	0	1	0	-
+kept as v5	cluster of 9	1	0	0	0	0	1	0	0	-
+mixed	cluster of 2	266	54	1	0	0	47	164	55	98.2
+mixed	cluster of 3	118	12	0	0	0	10	96	12	100.0
+mixed	cluster of 4	66	4	0	0	0	3	59	4	100.0
+mixed	cluster of 5	37	2	0	0	0	4	31	2	100.0
+mixed	cluster of 6	17	4	0	0	0	4	9	4	100.0
+mixed	cluster of 7	8	0	0	0	0	1	7	0	-
+mixed	cluster of 8	1	0	0	0	0	1	0	0	-
+mixed	cluster of 9	1	0	0	0	0	0	1	0	-
+ALL corrected: sites 35176; decided 13241: v6 13177 (99.52 %), v5 64 (0.48 %); conflict 7; mixed 306; too few reads 15437; probes not unique 6185
+ALL kept as v5: sites 5472; decided 561: v6 385 (68.63 %), v5 176 (31.37 %); conflict 1; mixed 9; too few reads 1201; probes not unique 3700
+ALL mixed: sites 514; decided 77: v6 76 (98.70 %), v5 1 (1.30 %); conflict 0; mixed 0; too few reads 70; probes not unique 367

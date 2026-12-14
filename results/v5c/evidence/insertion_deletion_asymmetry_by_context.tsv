@@ -1,0 +1,8 @@
+context	insertions_in_v6	deletions_in_v6	ratio	insertions_corrected
+1 bp, homopolymer 2-3	1296	175	7.4	yes
+1 bp, homopolymer >= 4	26717	783	34.1	yes
+1 bp, non-repetitive	1344	48	28.0	yes
+2-49 bp, 1-2 tandem copies	193	256	0.8	no
+2-49 bp, non-repetitive	563	0	no deletions	yes
+2-49 bp, tandem repeat >= 3 copies	7295	750	9.7	yes
+indel >= 50 bp	134	43	3.1	no

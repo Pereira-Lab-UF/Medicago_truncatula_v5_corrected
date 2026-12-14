@@ -1,0 +1,22 @@
+read sets pooled: HM101, EMS, IBRC, JCVI; expected reads per 41-bp probe: HM101 6.5, EMS 9.3, IBRC 3.2, JCVI 4.0
+SNVs elsewhere | kept as v5 | v5 haplotype: testable 486: present 173 (35.6 %), low 33, absent 280 (57.6 %); untestable 39; probe not unique 3159
+SNVs elsewhere | kept as v5 | v6 haplotype: testable 939: present 725 (77.2 %), low 69, absent 145 (15.4 %); untestable 55; probe not unique 2690
+SNVs elsewhere | mixed | v5 haplotype: testable 211: present 1 (0.5 %), low 4, absent 206 (97.6 %); untestable 75; probe not unique 175
+SNVs elsewhere | mixed | v6 haplotype: testable 121: present 80 (66.1 %), low 21, absent 20 (16.5 %); untestable 42; probe not unique 298
+SNVs kept by RNA veto | kept as v5 | v5 haplotype: testable 1: present 0 (0.0 %), low 0, absent 1 (100.0 %); untestable 0; probe not unique 3
+SNVs kept by RNA veto | kept as v5 | v6 haplotype: testable 4: present 4 (100.0 %), low 0, absent 0 (0.0 %); untestable 0; probe not unique 0
+SNVs kept by RNA veto | mixed | v5 haplotype: testable 0: present 0 (0.0 %), low 0, absent 0 (0.0 %); untestable 1; probe not unique 0
+SNVs kept by RNA veto | mixed | v6 haplotype: testable 0: present 0 (0.0 %), low 0, absent 0 (0.0 %); untestable 1; probe not unique 0
+both kinds | mixed | v5 haplotype: testable 0: present 0 (0.0 %), low 0, absent 0 (0.0 %); untestable 0; probe not unique 2
+both kinds | mixed | v6 haplotype: testable 0: present 0 (0.0 %), low 0, absent 0 (0.0 %); untestable 2; probe not unique 0
+organelle-derived SNVs | corrected | v5 haplotype: testable 32: present 1 (3.1 %), low 6, absent 25 (78.1 %); untestable 6; probe not unique 247
+organelle-derived SNVs | corrected | v6 haplotype: testable 235: present 234 (99.6 %), low 1, absent 0 (0.0 %); untestable 33; probe not unique 17
+organelle-derived SNVs | mixed | v5 haplotype: testable 2: present 0 (0.0 %), low 0, absent 2 (100.0 %); untestable 3; probe not unique 15
+organelle-derived SNVs | mixed | v6 haplotype: testable 10: present 10 (100.0 %), low 0, absent 0 (0.0 %); untestable 7; probe not unique 3
+
+joint calls (clusters where both probes are unique and testable):
+SNVs elsewhere | kept as v5: v6 present / v5 absent: 177; v6 absent / v5 present: 106; v6 low / v5 present: 31; v6 present / v5 low: 23; v6 absent / v5 absent: 19; v6 low / v5 absent: 18; v6 present / v5 present: 10; v6 absent / v5 low: 1
+SNVs elsewhere | mixed: v6 present / v5 absent: 66; v6 low / v5 absent: 20; v6 absent / v5 absent: 17; v6 absent / v5 present: 1
+SNVs kept by RNA veto | kept as v5: v6 present / v5 absent: 1
+organelle-derived SNVs | corrected: v6 present / v5 absent: 18; v6 present / v5 low: 5; v6 present / v5 present: 1; v6 low / v5 absent: 1
+organelle-derived SNVs | mixed: v6 present / v5 absent: 2

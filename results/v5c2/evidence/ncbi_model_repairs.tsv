@@ -1,0 +1,488 @@
+# every base that NCBI's RefSeq models insert, delete or read through relative to the published genome sequence,
+# and the v5/v6 difference of this release at the same site (same kind of change, within 6 bp), if any
+sequence	v5_position	ncbi_change	transcript	gene	product	difference_of_this_release	distance_bp	decision	evidence	nearest_difference_of_that_kind_bp
+MtrunA17Chr0c03	70843	stop codon read through in the model	XM_039829738.1	LOC25479986	LOW QUALITY PROTEIN: cellulose synthase A catalytic subunit 3 [UDP-forming]			not a v5/v6 difference		47861
+MtrunA17Chr0c03	70897	inserted 2 bp in the model	XM_039829738.1	LOC25479986	LOW QUALITY PROTEIN: cellulose synthase A catalytic subunit 3 [UDP-forming]			not a v5/v6 difference		35130
+MtrunA17Chr0c30	7510	inserted 1 bp in the model	XM_039829787.1	LOC11443130	LOW QUALITY PROTEIN: DEAD-box ATP-dependent RNA helicase 58, chloroplastic			not a v5/v6 difference		
+MtrunA17Chr1	319267	stop codon read through in the model	XM_039831641.1	LOC11434175	LOW QUALITY PROTEIN: tyrosine--tRNA ligase 2, cytoplasmic			not a v5/v6 difference		308136
+MtrunA17Chr1	319927	deleted 2 bp in the model	XM_039831641.1	LOC11434175	LOW QUALITY PROTEIN: tyrosine--tRNA ligase 2, cytoplasmic			not a v5/v6 difference		308917
+MtrunA17Chr1	2039587	deleted 1 bp in the model	XM_003588627.4	LOC11433346	LOW QUALITY PROTEIN: E3 ubiquitin-protein ligase At1g63170			not a v5/v6 difference		5966
+MtrunA17Chr1	2839376	deleted 1 bp in the model	XM_039829842.1	LOC25481945	LOW QUALITY PROTEIN: aberrant root formation protein 4			not a v5/v6 difference		127665
+MtrunA17Chr1	2840899	inserted 1 bp in the model	XM_039829842.1	LOC25481945	LOW QUALITY PROTEIN: aberrant root formation protein 4			not a v5/v6 difference		1473
+MtrunA17Chr1	4194516	inserted 1 bp in the model	XM_039832404.1	LOC11422725	LOW QUALITY PROTEIN: beta-fructofuranosidase, insoluble isoenzyme CWINV1			not a v5/v6 difference		5022
+MtrunA17Chr1	5449041	deleted 1 bp in the model	XM_039832681.1	LOC11419174	LOW QUALITY PROTEIN: 3-oxo-Delta(4,5)-steroid 5-beta-reductase			not a v5/v6 difference		101481
+MtrunA17Chr1	6930490	deleted 1 bp in the model	XM_039833015.1	LOC25482124	LOW QUALITY PROTEIN: DNA-directed RNA polymerase III subunit 2-like			not a v5/v6 difference		398091
+MtrunA17Chr1	6930491	stop codon read through in the model	XM_039833015.1	LOC25482124	LOW QUALITY PROTEIN: DNA-directed RNA polymerase III subunit 2-like			not a v5/v6 difference		37461
+MtrunA17Chr1	8442447	inserted 1 bp in the model	XM_003589506.4	LOC11417231	LOW QUALITY PROTEIN: expansin-A11	MtrunA17Chr1:8442447 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr1	11231169	deleted 1 bp in the model	XM_039833917.1	LOC11434356	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		57110
+MtrunA17Chr1	11575062	inserted 1 bp in the model	XM_039833122.1	LOC120580105	LOW QUALITY PROTEIN: cilia- and flagella-associated protein 251-like	MtrunA17Chr1:11575064 INS 1 bp	2	kept as v5	unresolved	2
+MtrunA17Chr1	11866101	deleted 2 bp in the model	XM_039830068.1	LOC25482590	LOW QUALITY PROTEIN: titin			not a v5/v6 difference		230473
+MtrunA17Chr1	13065353	stop codon read through in the model	XM_039832570.1	LOC25482731	LOW QUALITY PROTEIN: alkane hydroxylase MAH1			not a v5/v6 difference		225123
+MtrunA17Chr1	13096409	inserted 1 bp in the model	XM_039832683.1	LOC25482738	LOW QUALITY PROTEIN: alkane hydroxylase MAH1			not a v5/v6 difference		1262
+MtrunA17Chr1	14325937	inserted 1 bp in the model	XM_039834276.1	LOC25480435	LOW QUALITY PROTEIN: E3 ubiquitin-protein ligase KEG			not a v5/v6 difference		10644
+MtrunA17Chr1	14326807	stop codon read through in the model	XM_039834276.1	LOC25480435	LOW QUALITY PROTEIN: E3 ubiquitin-protein ligase KEG			not a v5/v6 difference		266530
+MtrunA17Chr1	14337504	stop codon read through in the model	XM_039834276.1	LOC25480435	LOW QUALITY PROTEIN: E3 ubiquitin-protein ligase KEG			not a v5/v6 difference		277227
+MtrunA17Chr1	14934186	inserted 1 bp in the model	XM_013586560.3	LOC25480955	LOW QUALITY PROTEIN: uncharacterized protein	MtrunA17Chr1:14934184 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr1	15039978	deleted 1 bp in the model	XM_013611462.3	LOC11419833	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		466676
+MtrunA17Chr1	15418810	inserted 1 bp in the model	XM_039834451.1	LOC120580572	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At5g16860-like			not a v5/v6 difference		17724
+MtrunA17Chr1	15470040	stop codon read through in the model	XM_039834462.1	LOC25482910	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At2g25580			not a v5/v6 difference		239906
+MtrunA17Chr1	15477469	stop codon read through in the model	XM_039830181.1	LOC25482911	LOW QUALITY PROTEIN: acylamino-acid-releasing enzyme-like			not a v5/v6 difference		247335
+MtrunA17Chr1	17827724	inserted 2 bp in the model	XM_013611685.3	LOC25483041	LOW QUALITY PROTEIN: alpha-1,6-mannosyl-glycoprotein 2-beta-N-acetylglucosaminyltransferase			not a v5/v6 difference		4816
+MtrunA17Chr1	22187454	deleted 2 bp in the model	XM_039830413.1	LOC25491282	LOW QUALITY PROTEIN: DExH-box ATP-dependent RNA helicase DExH12			not a v5/v6 difference		99585
+MtrunA17Chr1	22262057	inserted 1 bp in the model	XM_039835198.1	LOC120580918	LOW QUALITY PROTEIN: protein SYS1 homolog			not a v5/v6 difference		1004
+MtrunA17Chr1	23728365	deleted 1 bp in the model	XM_039826573.1	LOC25483420	LOW QUALITY PROTEIN: probable helicase MAGATAMA 3			not a v5/v6 difference		6051
+MtrunA17Chr1	26856366	inserted 2 bp in the model	XM_013587948.3	LOC25479623	LOW QUALITY PROTEIN: probable L-type lectin-domain containing receptor kinase S.5			not a v5/v6 difference		10124
+MtrunA17Chr1	29407799	inserted 1 bp in the model	XM_013612447.3	LOC25483743	LOW QUALITY PROTEIN: probable fructokinase-7	MtrunA17Chr1:29407793 INS 1 bp	1	corrected	reads	1
+MtrunA17Chr1	30035296	stop codon read through in the model	XM_039830752.1	LOC25483816	LOW QUALITY PROTEIN: alpha carbonic anhydrase 1, chloroplastic			not a v5/v6 difference		353755
+MtrunA17Chr1	31077990	deleted 1 bp in the model	XM_003590394.4	LOC11429551	LOW QUALITY PROTEIN: carotene epsilon-monooxygenase, chloroplastic			not a v5/v6 difference		118668
+MtrunA17Chr1	33498180	deleted 2 bp in the model	XM_013612898.3	LOC25484132	LOW QUALITY PROTEIN: nuclear pore complex protein NUP214			not a v5/v6 difference		69067
+MtrunA17Chr1	34022601	inserted 1 bp in the model	XM_013612970.3	LOC25484201	LOW QUALITY PROTEIN: MDIS1-interacting receptor like kinase 1			not a v5/v6 difference		17958
+MtrunA17Chr1	35440823	stop codon read through in the model	XM_039827562.1	LOC11421332	LOW QUALITY PROTEIN: equilibrative nucleotide transporter 3			not a v5/v6 difference		499192
+MtrunA17Chr1	36576975	deleted 2 bp in the model	XM_039831012.1	LOC25484378	LOW QUALITY PROTEIN: serine hydroxymethyltransferase 3, chloroplastic			not a v5/v6 difference		81428
+MtrunA17Chr1	36997293	inserted 1 bp in the model	XM_013613246.3	LOC25484438	LOW QUALITY PROTEIN: early nodulin-75-like			not a v5/v6 difference		4164
+MtrunA17Chr1	39005341	inserted 1 bp in the model	XM_039831139.1	LOC25484608	LOW QUALITY PROTEIN: alpha-galactosidase			not a v5/v6 difference		10102
+MtrunA17Chr1	40178315	stop codon read through in the model	XM_039831152.1	LOC25484656	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		55753
+MtrunA17Chr1	40178522	inserted 1 bp in the model	XM_039831152.1	LOC25484656	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		4731
+MtrunA17Chr1	40178916	stop codon read through in the model	XM_039831152.1	LOC25484656	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		55152
+MtrunA17Chr1	41488606	inserted 1 bp in the model	XM_039829646.1	LOC25484707	LOW QUALITY PROTEIN: protein AGENET DOMAIN (AGD)-CONTAINING P1			not a v5/v6 difference		13303
+MtrunA17Chr1	42773346	deleted 1 bp in the model	XM_024783481.2	LOC11414438	LOW QUALITY PROTEIN: mediator of RNA polymerase II transcription subunit 14-like			not a v5/v6 difference		131505
+MtrunA17Chr1	44463743	stop codon read through in the model	XM_024784431.2	LOC25484813	LOW QUALITY PROTEIN: putative disease resistance RPP13-like protein 2			not a v5/v6 difference		754959
+MtrunA17Chr1	44481131	deleted 2 bp in the model	XM_013613814.3	LOC25484815	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		39525
+MtrunA17Chr1	44902680	deleted 1 bp in the model	XM_024784192.2	LOC25484872	LOW QUALITY PROTEIN: non-seed lectin-like			not a v5/v6 difference		114708
+MtrunA17Chr1	47909480	inserted 2 bp in the model	XM_024777549.2	LOC11418431	LOW QUALITY PROTEIN: peroxidase 12-like			not a v5/v6 difference		3939
+MtrunA17Chr1	47909541	deleted 1 bp in the model	XM_024777549.2	LOC11418431	LOW QUALITY PROTEIN: peroxidase 12-like			not a v5/v6 difference		19827
+MtrunA17Chr1	48444267	inserted 1 bp in the model	XM_024775114.2	LOC11434291	LOW QUALITY PROTEIN: L-type lectin-domain containing receptor kinase S.6	MtrunA17Chr1:48444260 INS 1 bp	1	corrected	reads	1
+MtrunA17Chr1	52031943	deleted 1 bp in the model	XM_013614543.3	LOC25485358	LOW QUALITY PROTEIN: probable E3 ubiquitin-protein ligase RHY1A			not a v5/v6 difference		23301
+MtrunA17Chr1	52861743	stop codon read through in the model	XM_024771501.2	LOC11421874	LOW QUALITY PROTEIN: putative FBD-associated F-box protein At5g56820			not a v5/v6 difference		66030
+MtrunA17Chr1	52861764	stop codon read through in the model	XM_024771501.2	LOC11421874	LOW QUALITY PROTEIN: putative FBD-associated F-box protein At5g56820			not a v5/v6 difference		66009
+MtrunA17Chr1	54279311	deleted 1 bp in the model	XM_024775164.2	LOC25485564	LOW QUALITY PROTEIN: omega-6 fatty acid desaturase, endoplasmic reticulum isozyme 1-like			not a v5/v6 difference		103619
+MtrunA17Chr1	56634569	stop codon read through in the model	XM_024773393.2	LOC25485758	LOW QUALITY PROTEIN: phosphoglucan, water dikinase, chloroplastic-like			not a v5/v6 difference		35173
+MtrunA17Chr2	179760	inserted 1 bp in the model	XM_039830252.1	LOC25485879	LOW QUALITY PROTEIN: probable serine/threonine-protein kinase At1g09600			not a v5/v6 difference		6227
+MtrunA17Chr2	2354317	stop codon read through in the model	XM_039830223.1	LOC11429248	LOW QUALITY PROTEIN: probable sphingolipid transporter spinster homolog 2			not a v5/v6 difference		954221
+MtrunA17Chr2	4265277	inserted 1 bp in the model	XM_039830263.1	LOC11435299	LOW QUALITY PROTEIN: putative disease resistance protein RGA3			not a v5/v6 difference		9753
+MtrunA17Chr2	4265352	stop codon read through in the model	XM_039830263.1	LOC11435299	LOW QUALITY PROTEIN: putative disease resistance protein RGA3			not a v5/v6 difference		36845
+MtrunA17Chr2	4554810	inserted 1 bp in the model	XM_003593665.4	LOC11441286	LOW QUALITY PROTEIN: 60S ribosomal protein L2, mitochondrial	MtrunA17Chr2:4554806 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr2	4686464	stop codon read through in the model	XM_039830278.1	LOC11446843	LOW QUALITY PROTEIN: GDSL esterase/lipase At5g45910			not a v5/v6 difference		5614
+MtrunA17Chr2	5365828	inserted 1 bp in the model	XM_013607159.3	LOC25486015	LOW QUALITY PROTEIN: uncharacterized protein	MtrunA17Chr2:5365829 INS 1 bp	1	corrected	reads	1
+MtrunA17Chr2	5609855	deleted 1 bp in the model	XM_039830416.1	LOC25486024	LOW QUALITY PROTEIN: GDSL esterase/lipase At1g29670			not a v5/v6 difference		166506
+MtrunA17Chr2	5612640	inserted 1 bp in the model	XM_039830416.1	LOC25486024	LOW QUALITY PROTEIN: GDSL esterase/lipase At1g29670			not a v5/v6 difference		2590
+MtrunA17Chr2	5615332	deleted 1 bp in the model	XM_039830417.1	LOC25486026	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		161029
+MtrunA17Chr2	6131181	inserted 1 bp in the model	XM_003593836.4	LOC11443345	LOW QUALITY PROTEIN: cytochrome b561, DM13 and DOMON domain-containing protein At5g54830	MtrunA17Chr2:6131179 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr2	7522291	inserted 1 bp in the model	XM_024776879.1	LOC11439350	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At2g25580-like			not a v5/v6 difference		5244
+MtrunA17Chr2	8447650	stop codon read through in the model	XM_039830946.1	LOC112419280	LOW QUALITY PROTEIN: probable F-box protein At4g22030			not a v5/v6 difference		490386
+MtrunA17Chr2	8448169	stop codon read through in the model	XM_039830946.1	LOC112419280	LOW QUALITY PROTEIN: probable F-box protein At4g22030			not a v5/v6 difference		489867
+MtrunA17Chr2	10101226	deleted 2 bp in the model	XM_003594289.2	LOC11407179	LOW QUALITY PROTEIN: calcineurin B-like protein 3			not a v5/v6 difference		256549
+MtrunA17Chr2	10123135	deleted 2 bp in the model	XM_003594290.2	LOC11408727	LOW QUALITY PROTEIN: calcineurin B-like protein 3			not a v5/v6 difference		234640
+MtrunA17Chr2	10361834	inserted 1 bp in the model	XM_039830950.1	LOC112419329	LOW QUALITY PROTEIN: pre-mRNA-splicing factor RSE1-like			not a v5/v6 difference		6518
+MtrunA17Chr2	10362873	inserted 1 bp in the model	XM_039830950.1	LOC112419329	LOW QUALITY PROTEIN: pre-mRNA-splicing factor RSE1-like			not a v5/v6 difference		5479
+MtrunA17Chr2	10364360	stop codon read through in the model	XM_039830950.1	LOC112419329	LOW QUALITY PROTEIN: pre-mRNA-splicing factor RSE1-like			not a v5/v6 difference		234299
+MtrunA17Chr2	14248429	stop codon read through in the model	XM_039830964.1	LOC25488119	LOW QUALITY PROTEIN: probable pectinesterase 67			not a v5/v6 difference		334204
+MtrunA17Chr2	14248447	stop codon read through in the model	XM_039830964.1	LOC25488119	LOW QUALITY PROTEIN: probable pectinesterase 67			not a v5/v6 difference		334222
+MtrunA17Chr2	14559476	inserted 1 bp in the model	XM_013607832.3	LOC25488166	LOW QUALITY PROTEIN: transcription termination factor MTERF15, mitochondrial			not a v5/v6 difference		3500
+MtrunA17Chr2	15601678	stop codon read through in the model	XM_039830970.1	LOC25488245	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		315070
+MtrunA17Chr2	16019099	inserted 1 bp in the model	XM_003594909.4	LOC11437666	LOW QUALITY PROTEIN: nifU-like protein 3, chloroplastic			not a v5/v6 difference		6291
+MtrunA17Chr2	18706976	stop codon read through in the model	XM_024776985.2	LOC11442885	LOW QUALITY PROTEIN: subtilisin-like protease SBT4.3			not a v5/v6 difference		17948
+MtrunA17Chr2	25287526	stop codon read through in the model	XM_013587811.3	LOC25479762	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		71786
+MtrunA17Chr2	25294124	stop codon read through in the model	XM_013587811.3	LOC25479762	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		65188
+MtrunA17Chr2	25294133	stop codon read through in the model	XM_013587811.3	LOC25479762	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		65179
+MtrunA17Chr2	34647022	stop codon read through in the model	XM_024776145.2	LOC11407206	LOW QUALITY PROTEIN: scopoletin 8-hydroxylase			not a v5/v6 difference		187551
+MtrunA17Chr2	35464498	deleted 2 bp in the model	XM_013608883.3	LOC25487033	LOW QUALITY PROTEIN: kinesin-like protein KIN-14Q			not a v5/v6 difference		130565
+MtrunA17Chr2	36337985	inserted 2 bp in the model	XM_013608974.3	LOC25487120	LOW QUALITY PROTEIN: persulfide dioxygenase ETHE1 homolog, mitochondrial			not a v5/v6 difference		6185
+MtrunA17Chr2	38991278	stop codon read through in the model	XM_039831097.1	LOC120578405	LOW QUALITY PROTEIN: putative pentatricopeptide repeat-containing protein At3g15200			not a v5/v6 difference		641274
+MtrunA17Chr2	42748955	stop codon read through in the model	XM_024777448.2	LOC112419508	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At1g05750, chloroplastic-like			not a v5/v6 difference		112911
+MtrunA17Chr2	46041618	deleted 2 bp in the model	XM_039831123.1	LOC11413251	LOW QUALITY PROTEIN: protein NRT1/ PTR FAMILY 2.6-like			not a v5/v6 difference		25008
+MtrunA17Chr2	47678535	inserted 1 bp in the model	XM_003597319.4	LOC11416099	LOW QUALITY PROTEIN: scarecrow-like protein 33	MtrunA17Chr2:47678528 INS 1 bp	3	corrected	reads	3
+MtrunA17Chr2	50184489	stop codon read through in the model	XM_024775720.2	LOC25487936	LOW QUALITY PROTEIN: F-box/kelch-repeat protein At1g80440			not a v5/v6 difference		156338
+MtrunA17Chr2	50188333	inserted 1 bp in the model	XM_024775720.2	LOC25487936	LOW QUALITY PROTEIN: F-box/kelch-repeat protein At1g80440			not a v5/v6 difference		8233
+MtrunA17Chr2	50188715	stop codon read through in the model	XM_024775720.2	LOC25487936	LOW QUALITY PROTEIN: F-box/kelch-repeat protein At1g80440			not a v5/v6 difference		152112
+MtrunA17Chr2	50188758	inserted 1 bp in the model	XM_024775720.2	LOC25487936	LOW QUALITY PROTEIN: F-box/kelch-repeat protein At1g80440			not a v5/v6 difference		8658
+MtrunA17Chr2	50189155	stop codon read through in the model	XM_024775720.2	LOC25487936	LOW QUALITY PROTEIN: F-box/kelch-repeat protein At1g80440			not a v5/v6 difference		151672
+MtrunA17Chr2	50576814	deleted 1 bp in the model	XM_039830926.1	LOC120578279	LOW QUALITY PROTEIN: boron transporter 4-like			not a v5/v6 difference		11729
+MtrunA17Chr2	51765933	inserted 1 bp in the model	XM_013610186.3	LOC25488009	LOW QUALITY PROTEIN: 4-coumarate--CoA ligase 1	MtrunA17Chr2:51765927 INS 1 bp	3	corrected	reads	3
+MtrunA17Chr3	91999	inserted 1 bp in the model	XM_003597951.4	LOC11416264	LOW QUALITY PROTEIN: UPF0301 protein MAB_4928c			not a v5/v6 difference		8305
+MtrunA17Chr3	2083076	stop codon read through in the model	XM_039832302.1	LOC25488512	LOW QUALITY PROTEIN: UDP-glycosyltransferase 88F5			not a v5/v6 difference		75734
+MtrunA17Chr3	3693251	stop codon read through in the model	XM_024778014.2	LOC11417419	LOW QUALITY PROTEIN: F-box/kelch-repeat protein At3g23880			not a v5/v6 difference		56793
+MtrunA17Chr3	3693566	deleted 2 bp in the model	XM_024778014.2	LOC11417419	LOW QUALITY PROTEIN: F-box/kelch-repeat protein At3g23880			not a v5/v6 difference		39693
+MtrunA17Chr3	8969695	stop codon read through in the model	XM_039831876.1	LOC11424688	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		209052
+MtrunA17Chr3	8971157	stop codon read through in the model	XM_039831876.1	LOC11424688	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		210514
+MtrunA17Chr3	8971400	stop codon read through in the model	XM_039831876.1	LOC11424688	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		210757
+MtrunA17Chr3	8971904	deleted 2 bp in the model	XM_039831876.1	LOC11424688	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		159501
+MtrunA17Chr3	11692310	deleted 1 bp in the model	XM_003599463.4	LOC11407266	LOW QUALITY PROTEIN: biogenesis of lysosome-related organelles complex 1 subunit 2			not a v5/v6 difference		72385
+MtrunA17Chr3	11888646	deleted 1 bp in the model	XM_039832396.1	LOC120579709	LOW QUALITY PROTEIN: basic leucine zipper 24-like			not a v5/v6 difference		69564
+MtrunA17Chr3	12208326	inserted 1 bp in the model	XM_039832270.1	LOC120579656	LOW QUALITY PROTEIN: NAD(P)H-quinone oxidoreductase subunit 2 A, chloroplastic-like	MtrunA17Chr3:12208329 INS 1 bp	3	corrected	Mt4.0	3
+MtrunA17Chr3	18192543	inserted 1 bp in the model	XM_024774303.1	LOC25480974	LOW QUALITY PROTEIN: ATP-dependent zinc metalloprotease FTSH 8, mitochondrial-like			not a v5/v6 difference		458
+MtrunA17Chr3	18194248	deleted 1 bp in the model	XM_024774303.1	LOC25480974	LOW QUALITY PROTEIN: ATP-dependent zinc metalloprotease FTSH 8, mitochondrial-like			not a v5/v6 difference		31318
+MtrunA17Chr3	21315571	stop codon read through in the model	XM_039831970.1	LOC120579547	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		177038
+MtrunA17Chr3	22564065	deleted 1 bp in the model	XM_003599880.4	LOC11443511	LOW QUALITY PROTEIN: spermidine hydroxycinnamoyl transferase	MtrunA17Chr3:22564068 DEL 1 bp	3	corrected	reads	3
+MtrunA17Chr3	22564129	deleted 1 bp in the model	XM_003599880.4	LOC11443511	LOW QUALITY PROTEIN: spermidine hydroxycinnamoyl transferase	MtrunA17Chr3:22564128 DEL 1 bp	0	corrected	reads	0
+MtrunA17Chr3	22564337	deleted 1 bp in the model	XM_003599880.4	LOC11443511	LOW QUALITY PROTEIN: spermidine hydroxycinnamoyl transferase	MtrunA17Chr3:22564337 DEL 1 bp	0	corrected	reads	0
+MtrunA17Chr3	22564654	inserted 1 bp in the model	XM_003599880.4	LOC11443511	LOW QUALITY PROTEIN: spermidine hydroxycinnamoyl transferase	MtrunA17Chr3:22564654 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr3	25866683	inserted 1 bp in the model	XM_024778848.2	LOC25489074	LOW QUALITY PROTEIN: disease resistance protein RPM1-like			not a v5/v6 difference		7600
+MtrunA17Chr3	25866739	inserted 1 bp in the model	XM_024778848.2	LOC25489074	LOW QUALITY PROTEIN: disease resistance protein RPM1-like			not a v5/v6 difference		7656
+MtrunA17Chr3	25867313	deleted 1 bp in the model	XM_024778848.2	LOC25489074	LOW QUALITY PROTEIN: disease resistance protein RPM1-like			not a v5/v6 difference		77529
+MtrunA17Chr3	28570151	deleted 2 bp in the model	XM_024778510.2	LOC25490841	LOW QUALITY PROTEIN: truncated lectin 2-like			not a v5/v6 difference		95768
+MtrunA17Chr3	29915697	inserted 1 bp in the model	XM_024778442.2	LOC11408368	LOW QUALITY PROTEIN: glucan endo-1,3-beta-glucosidase 9	MtrunA17Chr3:29915692 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr3	36483588	deleted 2 bp in the model	XM_003601066.4	LOC11415881	LOW QUALITY PROTEIN: inducible nitrate reductase [NADH] 2			not a v5/v6 difference		713436
+MtrunA17Chr3	36812470	inserted 2 bp in the model	XM_013605390.3	LOC25489411	LOW QUALITY PROTEIN: acetyl-CoA carboxylase 1-like			not a v5/v6 difference		8487
+MtrunA17Chr3	37361075	stop codon read through in the model	XM_039832072.1	LOC25489490	LOW QUALITY PROTEIN: probable inactive purple acid phosphatase 27			not a v5/v6 difference		226022
+MtrunA17Chr3	39117361	stop codon read through in the model	XM_039832075.1	LOC11438492	LOW QUALITY PROTEIN: neutral ceramidase 2			not a v5/v6 difference		302520
+MtrunA17Chr3	39117388	stop codon read through in the model	XM_039832075.1	LOC11438492	LOW QUALITY PROTEIN: neutral ceramidase 2			not a v5/v6 difference		302493
+MtrunA17Chr3	39117476	inserted 1 bp in the model	XM_039832075.1	LOC11438492	LOW QUALITY PROTEIN: neutral ceramidase 2			not a v5/v6 difference		14021
+MtrunA17Chr3	39312720	inserted 1 bp in the model	XM_013605634.3	LOC25491123	LOW QUALITY PROTEIN: linamarin synthase 1	MtrunA17Chr3:39312717 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr3	39570326	inserted 1 bp in the model	XM_039832078.1	LOC25489600	LOW QUALITY PROTEIN: ATP-dependent DNA helicase homolog RECG, chloroplastic			not a v5/v6 difference		1764
+MtrunA17Chr3	39580458	inserted 1 bp in the model	XM_039832078.1	LOC25489600	LOW QUALITY PROTEIN: ATP-dependent DNA helicase homolog RECG, chloroplastic			not a v5/v6 difference		8356
+MtrunA17Chr3	40093057	inserted 1 bp in the model	XM_003601413.4	LOC11429051	LOW QUALITY PROTEIN: serine/threonine-protein kinase WNK8-like			not a v5/v6 difference		4517
+MtrunA17Chr3	42126943	inserted 1 bp in the model	XM_024778989.2	LOC11446406	LOW QUALITY PROTEIN: small ribosomal subunit biogenesis GTPase RsgA 1, mitochondrial-like			not a v5/v6 difference		4108
+MtrunA17Chr3	42126958	stop codon read through in the model	XM_024778989.2	LOC11446406	LOW QUALITY PROTEIN: small ribosomal subunit biogenesis GTPase RsgA 1, mitochondrial-like			not a v5/v6 difference		474380
+MtrunA17Chr3	42135734	inserted 1 bp in the model	XM_003601758.4	LOC11446407	LOW QUALITY PROTEIN: nuclear pore complex protein NUP54			not a v5/v6 difference		2750
+MtrunA17Chr3	43329523	inserted 1 bp in the model	XM_003601977.4	LOC11414801	LOW QUALITY PROTEIN: long chain acyl-CoA synthetase 9, chloroplastic	MtrunA17Chr3:43329526 INS 1 bp	3	corrected	reads	3
+MtrunA17Chr3	43388572	deleted 1 bp in the model	XM_039832086.1	LOC11427808	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		4779
+MtrunA17Chr3	44125270	stop codon read through in the model	XM_039831655.1	LOC25489743	LOW QUALITY PROTEIN: probable cyclic nucleotide-gated ion channel 16			not a v5/v6 difference		139215
+MtrunA17Chr3	44896553	inserted 1 bp in the model	XM_039832092.1	LOC112420249	LOW QUALITY PROTEIN: uncharacterized protein	MtrunA17Chr3:44896554 INS 1 bp	1	corrected	reads	1
+MtrunA17Chr3	46406614	inserted 1 bp in the model	XM_013606058.3	LOC25489830	LOW QUALITY PROTEIN: RING-H2 finger protein ATL74-like			not a v5/v6 difference		5314
+MtrunA17Chr3	46708152	deleted 1 bp in the model	XM_003602425.4	LOC11428224	LOW QUALITY PROTEIN: protein CPR-5			not a v5/v6 difference		30300
+MtrunA17Chr3	47380476	inserted 2 bp in the model	XM_039832100.1	LOC11430439	LOW QUALITY PROTEIN: phosphatidylinositol 4-kinase beta 1-like			not a v5/v6 difference		6468
+MtrunA17Chr3	47474297	deleted 1 bp in the model	XM_003602571.4	LOC11424991	LOW QUALITY PROTEIN: ABC transporter I family member 10			not a v5/v6 difference		110523
+MtrunA17Chr3	47768730	inserted 1 bp in the model	XM_003602622.4	LOC11434537	LOW QUALITY PROTEIN: amino acid permease 4	MtrunA17Chr3:47768728 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr3	47791747	inserted 2 bp in the model	XM_024778004.2	LOC11424009	LOW QUALITY PROTEIN: beta-galactosidase 10			not a v5/v6 difference		5820
+MtrunA17Chr3	48863267	inserted 1 bp in the model	XM_003602747.3	LOC11431176	LOW QUALITY PROTEIN: squamosa promoter-binding-like protein 13A	MtrunA17Chr3:48863267 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr3	50007621	inserted 2 bp in the model	XM_024777732.2	LOC11425723	LOW QUALITY PROTEIN: serpin-ZX			not a v5/v6 difference		1719
+MtrunA17Chr3	51843072	deleted 1 bp in the model	XM_024779263.2	LOC11435403	LOW QUALITY PROTEIN: thermospermine synthase ACAULIS5-like			not a v5/v6 difference		328674
+MtrunA17Chr3	52802382	deleted 2 bp in the model	XM_003603317.4	LOC11436050	LOW QUALITY PROTEIN: PX domain-containing protein EREL1-like			not a v5/v6 difference		245405
+MtrunA17Chr3	52987011	deleted 1 bp in the model	XM_003603360.3	LOC11428823	LOW QUALITY PROTEIN: ethylene-responsive transcription factor SHINE 2-like			not a v5/v6 difference		60777
+MtrunA17Chr3	54589851	deleted 1 bp in the model	XM_024779455.2	LOC112420391	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		90544
+MtrunA17Chr3	58585987	inserted 1 bp in the model	XM_013606897.3	LOC25490340	LOW QUALITY PROTEIN: myb-related protein Zm38-like			not a v5/v6 difference		6562
+MtrunA17Chr3	58613769	stop codon read through in the model	XM_024779110.2	LOC11421536	LOW QUALITY PROTEIN: serine/threonine-protein kinase BRI1-like 2			not a v5/v6 difference		311220
+MtrunA17Chr3	58613775	stop codon read through in the model	XM_024779110.2	LOC11421536	LOW QUALITY PROTEIN: serine/threonine-protein kinase BRI1-like 2			not a v5/v6 difference		311214
+MtrunA17Chr4	207197	inserted 1 bp in the model	XM_039833554.1	LOC25491159	LOW QUALITY PROTEIN: eukaryotic translation initiation factor 5B			not a v5/v6 difference		11295
+MtrunA17Chr4	530685	inserted 1 bp in the model	XM_024781180.2	LOC112421072	LOW QUALITY PROTEIN: NAD(P)H-quinone oxidoreductase subunit 1, chloroplastic			not a v5/v6 difference		7
+MtrunA17Chr4	530798	inserted 1 bp in the model	XM_024781180.2	LOC112421072	LOW QUALITY PROTEIN: NAD(P)H-quinone oxidoreductase subunit 1, chloroplastic	MtrunA17Chr4:530791 INS 1 bp	1	corrected	Mt4.0	1
+MtrunA17Chr4	2365195	stop codon read through in the model	XM_039833717.1	LOC11424777	LOW QUALITY PROTEIN: PTI1-like tyrosine-protein kinase At3g15890			not a v5/v6 difference		451327
+MtrunA17Chr4	2365327	stop codon read through in the model	XM_039833717.1	LOC11424777	LOW QUALITY PROTEIN: PTI1-like tyrosine-protein kinase At3g15890			not a v5/v6 difference		451195
+MtrunA17Chr4	3619193	inserted 1 bp in the model	XM_024774501.2	LOC25480458	LOW QUALITY PROTEIN: putative Peroxidase 48			not a v5/v6 difference		3990
+MtrunA17Chr4	7043332	deleted 1 bp in the model	XM_024781222.2	LOC11412606	LOW QUALITY PROTEIN: disease resistance protein CHL1-like			not a v5/v6 difference		86598
+MtrunA17Chr4	7165460	deleted 1 bp in the model	XM_024780385.2	LOC11417913	LOW QUALITY PROTEIN: TMV resistance protein N			not a v5/v6 difference		208726
+MtrunA17Chr4	8199996	inserted 1 bp in the model	XM_003604965.4	LOC11414313	LOW QUALITY PROTEIN: protein EMSY-LIKE 3	MtrunA17Chr4:8200000 INS 1 bp	4	corrected	reads	4
+MtrunA17Chr4	9890175	inserted 1 bp in the model	XM_039832601.1	LOC25491671	LOW QUALITY PROTEIN: heat shock cognate 70 kDa protein			not a v5/v6 difference		4469
+MtrunA17Chr4	12568566	deleted 1 bp in the model	NM_001378589.1	LOC116656607	uS2 ribosome protein			not a v5/v6 difference		12955
+MtrunA17Chr4	12569287	inserted 1 bp in the model	NM_001378589.1	LOC116656607	uS2 ribosome protein			not a v5/v6 difference		13049
+MtrunA17Chr4	12597510	inserted 1 bp in the model	XM_039833565.1	LOC120580178	LOW QUALITY PROTEIN: cytochrome b6-like			not a v5/v6 difference		41272
+MtrunA17Chr4	12635442	inserted 1 bp in the model	XM_039833043.1	LOC120580074	LOW QUALITY PROTEIN: NAD(P)H-quinone oxidoreductase subunit H, chloroplastic-like			not a v5/v6 difference		79204
+MtrunA17Chr4	12654882	inserted 1 bp in the model	XM_039833041.1	LOC120580072	LOW QUALITY PROTEIN: ATP synthase subunit beta, chloroplastic-like			not a v5/v6 difference		82443
+MtrunA17Chr4	12674563	deleted 1 bp in the model	XM_039833040.1	LOC120580070	LOW QUALITY PROTEIN: photosystem II CP43 reaction center protein-like			not a v5/v6 difference		118952
+MtrunA17Chr4	12702591	inserted 2 bp in the model	XM_039833038.1	LOC120580068	LOW QUALITY PROTEIN: acetyl-coenzyme A carboxylase carboxyl transferase subunit beta, chloroplastic-like			not a v5/v6 difference		34734
+MtrunA17Chr4	12728735	inserted 1 bp in the model	XM_039832635.1	LOC11441954	LOW QUALITY PROTEIN: ATP-dependent Clp protease proteolytic subunit			not a v5/v6 difference		8590
+MtrunA17Chr4	12728770	inserted 1 bp in the model	XM_039832635.1	LOC11441954	LOW QUALITY PROTEIN: ATP-dependent Clp protease proteolytic subunit			not a v5/v6 difference		8555
+MtrunA17Chr4	12728813	inserted 2 bp in the model	XM_039832635.1	LOC11441954	LOW QUALITY PROTEIN: ATP-dependent Clp protease proteolytic subunit			not a v5/v6 difference		8512
+MtrunA17Chr4	12728886	stop codon read through in the model	XM_039832635.1	LOC11441954	LOW QUALITY PROTEIN: ATP-dependent Clp protease proteolytic subunit			not a v5/v6 difference		9402
+MtrunA17Chr4	12728928	stop codon read through in the model	XM_039832635.1	LOC11441954	LOW QUALITY PROTEIN: ATP-dependent Clp protease proteolytic subunit			not a v5/v6 difference		9360
+MtrunA17Chr4	12729577	stop codon read through in the model	XM_039832635.1	LOC11441954	LOW QUALITY PROTEIN: ATP-dependent Clp protease proteolytic subunit			not a v5/v6 difference		8711
+MtrunA17Chr4	14527924	inserted 1 bp in the model	XM_039832858.1	LOC120580007	LOW QUALITY PROTEIN: 3-methyl-2-oxobutanoate hydroxymethyltransferase 1, mitochondrial-like			not a v5/v6 difference		11409
+MtrunA17Chr4	15343141	inserted 1 bp in the model	XM_013600026.3	LOC25491977	LOW QUALITY PROTEIN: receptor-like protein EIX2	MtrunA17Chr4:15343138 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr4	17397554	stop codon read through in the model	XM_039833885.1	LOC25487303	LOW QUALITY PROTEIN: putative pentatricopeptide repeat-containing protein At3g15200			not a v5/v6 difference		56295
+MtrunA17Chr4	25979504	stop codon read through in the model	XM_039833766.1	LOC25492156	LOW QUALITY PROTEIN: DEAD-box ATP-dependent RNA helicase 38			not a v5/v6 difference		201600
+MtrunA17Chr4	29240717	inserted 1 bp in the model	XM_013600483.3	LOC25492383	LOW QUALITY PROTEIN: serine carboxypeptidase-like 48			not a v5/v6 difference		2182
+MtrunA17Chr4	29848021	deleted 1 bp in the model	XM_024781535.2	LOC11412066	LOW QUALITY PROTEIN: protein CNGC15b-like			not a v5/v6 difference		146725
+MtrunA17Chr4	30685630	inserted 1 bp in the model	XM_013600585.3	LOC25494427	LOW QUALITY PROTEIN: adenosine kinase 2	MtrunA17Chr4:30685628 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr4	35240402	stop codon read through in the model	XM_039833974.1	LOC11440200	LOW QUALITY PROTEIN: fructose-bisphosphate aldolase 1, chloroplastic			not a v5/v6 difference		403262
+MtrunA17Chr4	35240659	inserted 2 bp in the model	XM_039833974.1	LOC11440200	LOW QUALITY PROTEIN: fructose-bisphosphate aldolase 1, chloroplastic			not a v5/v6 difference		5875
+MtrunA17Chr4	35820952	inserted 2 bp in the model	XM_039832761.1	LOC25492772	LOW QUALITY PROTEIN: synaptotagmin-2			not a v5/v6 difference		6796
+MtrunA17Chr4	35823590	inserted 1 bp in the model	XM_039832761.1	LOC25492772	LOW QUALITY PROTEIN: synaptotagmin-2			not a v5/v6 difference		6668
+MtrunA17Chr4	38274955	inserted 1 bp in the model	XM_013601211.3	LOC25492904	LOW QUALITY PROTEIN: switch 2	MtrunA17Chr4:38274950 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr4	38543735	deleted 1 bp in the model	XM_003607479.4	LOC11439259	LOW QUALITY PROTEIN: optic atrophy 3 protein homolog			not a v5/v6 difference		125282
+MtrunA17Chr4	39642860	stop codon read through in the model	XM_024781966.2	LOC25492951	LOW QUALITY PROTEIN: protein NAP1			not a v5/v6 difference		336977
+MtrunA17Chr4	39643506	deleted 1 bp in the model	XM_024781966.2	LOC25492951	LOW QUALITY PROTEIN: protein NAP1			not a v5/v6 difference		161022
+MtrunA17Chr4	39643625	inserted 1 bp in the model	XM_024781966.2	LOC25492951	LOW QUALITY PROTEIN: protein NAP1			not a v5/v6 difference		4148
+MtrunA17Chr4	39643680	inserted 2 bp in the model	XM_024781966.2	LOC25492951	LOW QUALITY PROTEIN: protein NAP1			not a v5/v6 difference		4093
+MtrunA17Chr4	41341455	deleted 1 bp in the model	XM_024781838.2	LOC25494451	LOW QUALITY PROTEIN: scopoletin glucosyltransferase-like			not a v5/v6 difference		385034
+MtrunA17Chr4	41342242	deleted 1 bp in the model	XM_024781838.2	LOC25494451	LOW QUALITY PROTEIN: scopoletin glucosyltransferase-like			not a v5/v6 difference		384247
+MtrunA17Chr4	43052843	inserted 1 bp in the model	XM_039833000.1	LOC25493109	LOW QUALITY PROTEIN: polyubiquitin-A-like	MtrunA17Chr4:43052840 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr4	43053864	stop codon read through in the model	XM_039833000.1	LOC25493109	LOW QUALITY PROTEIN: polyubiquitin-A-like			not a v5/v6 difference		194591
+MtrunA17Chr4	44882656	deleted 1 bp in the model	XM_024780721.2	LOC112420914	LOW QUALITY PROTEIN: class I heat shock protein-like			not a v5/v6 difference		731764
+MtrunA17Chr4	45612775	inserted 1 bp in the model	XM_013601770.3	LOC25493300	LOW QUALITY PROTEIN: tRNA (guanine(10)-N2)-methyltransferase homolog	MtrunA17Chr4:45612772 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr4	45713508	deleted 2 bp in the model	XM_024783030.2	LOC112421393	LOW QUALITY PROTEIN: protein RDM16			not a v5/v6 difference		397780
+MtrunA17Chr4	46013618	stop codon read through in the model	XM_039832782.1	LOC25493362	LOW QUALITY PROTEIN: 7-dehydrocholesterol reductase			not a v5/v6 difference		461064
+MtrunA17Chr4	46013941	inserted 1 bp in the model	XM_039832782.1	LOC25493362	LOW QUALITY PROTEIN: 7-dehydrocholesterol reductase			not a v5/v6 difference		2775
+MtrunA17Chr4	46015309	stop codon read through in the model	XM_039832782.1	LOC25493362	LOW QUALITY PROTEIN: 7-dehydrocholesterol reductase			not a v5/v6 difference		462755
+MtrunA17Chr4	46374897	inserted 1 bp in the model	XM_003608444.4	LOC11411851	LOW QUALITY PROTEIN: 3-oxoacyl-[acyl-carrier-protein] synthase I, chloroplastic	MtrunA17Chr4:46374900 INS 1 bp	3	corrected	reads	3
+MtrunA17Chr4	47467079	deleted 2 bp in the model	XM_039832790.1	LOC25493511	LOW QUALITY PROTEIN: probable receptor-like protein kinase At2g23200			not a v5/v6 difference		123343
+MtrunA17Chr4	47900360	deleted 1 bp in the model	XM_003608477.4	LOC11407259	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		39321
+MtrunA17Chr4	48325138	inserted 2 bp in the model	XM_024780739.1	LOC11408428	LOW QUALITY PROTEIN: probable hexokinase-like 2 protein			not a v5/v6 difference		299
+MtrunA17Chr4	50262010	stop codon read through in the model	XM_039832796.1	LOC11415626	LOW QUALITY PROTEIN: arginine--tRNA ligase, cytoplasmic			not a v5/v6 difference		185145
+MtrunA17Chr4	50478549	deleted 2 bp in the model	XM_039832798.1	LOC25493643	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		397943
+MtrunA17Chr4	50478551	stop codon read through in the model	XM_039832798.1	LOC25493643	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		31394
+MtrunA17Chr4	52401607	inserted 2 bp in the model	XM_013602405.3	LOC25493795	LOW QUALITY PROTEIN: HIPL1 protein			not a v5/v6 difference		17
+MtrunA17Chr4	53900268	inserted 1 bp in the model	XM_039832810.1	LOC11441158	LOW QUALITY PROTEIN: protein STRICTOSIDINE SYNTHASE-LIKE 12			not a v5/v6 difference		2064
+MtrunA17Chr4	53900726	inserted 2 bp in the model	XM_039832810.1	LOC11441158	LOW QUALITY PROTEIN: protein STRICTOSIDINE SYNTHASE-LIKE 12			not a v5/v6 difference		1606
+MtrunA17Chr4	53900782	inserted 1 bp in the model	XM_039832810.1	LOC11441158	LOW QUALITY PROTEIN: protein STRICTOSIDINE SYNTHASE-LIKE 12			not a v5/v6 difference		1550
+MtrunA17Chr4	54365217	stop codon read through in the model	XM_039833512.1	LOC25481544	LOW QUALITY PROTEIN: transcription initiation factor TFIID subunit 2			not a v5/v6 difference		299315
+MtrunA17Chr4	54368685	stop codon read through in the model	XM_039833512.1	LOC25481544	LOW QUALITY PROTEIN: transcription initiation factor TFIID subunit 2			not a v5/v6 difference		302783
+MtrunA17Chr4	55760273	deleted 2 bp in the model	XM_024781106.2	LOC11444960	LOW QUALITY PROTEIN: CCR4-NOT transcription complex subunit 10	MtrunA17Chr4:55760272 DEL 5 bp	0	corrected	reads	0
+MtrunA17Chr4	55766892	deleted 1 bp in the model	XM_003609358.4	LOC11440673	LOW QUALITY PROTEIN: 36.4 kDa proline-rich protein			not a v5/v6 difference		6610
+MtrunA17Chr4	56100910	deleted 1 bp in the model	XM_039832818.1	LOC11438182	LOW QUALITY PROTEIN: heparanase-like protein 3			not a v5/v6 difference		34412
+MtrunA17Chr4	56555284	stop codon read through in the model	XM_024780997.2	LOC25493978	LOW QUALITY PROTEIN: WD repeat-containing protein 76			not a v5/v6 difference		74754
+MtrunA17Chr4	56992806	stop codon read through in the model	XM_039832822.1	LOC25494038	LOW QUALITY PROTEIN: F-box/kelch-repeat protein At3g06240			not a v5/v6 difference		444898
+MtrunA17Chr4	57479492	deleted 2 bp in the model	XM_039833973.1	LOC11418284	LOW QUALITY PROTEIN: putative disease resistance protein RGA3			not a v5/v6 difference		46536
+MtrunA17Chr4	57479518	stop codon read through in the model	XM_039833973.1	LOC11418284	LOW QUALITY PROTEIN: putative disease resistance protein RGA3			not a v5/v6 difference		41812
+MtrunA17Chr4	57480663	inserted 2 bp in the model	XM_039833973.1	LOC11418284	LOW QUALITY PROTEIN: putative disease resistance protein RGA3			not a v5/v6 difference		2919
+MtrunA17Chr4	57481184	stop codon read through in the model	XM_039833973.1	LOC11418284	LOW QUALITY PROTEIN: putative disease resistance protein RGA3			not a v5/v6 difference		43478
+MtrunA17Chr4	57481282	inserted 1 bp in the model	XM_039833973.1	LOC11418284	LOW QUALITY PROTEIN: putative disease resistance protein RGA3			not a v5/v6 difference		3538
+MtrunA17Chr4	58897114	stop codon read through in the model	XM_013602880.3	LOC25494134	LOW QUALITY PROTEIN: transcription factor MYB108			not a v5/v6 difference		145219
+MtrunA17Chr4	58897129	stop codon read through in the model	XM_013602880.3	LOC25494134	LOW QUALITY PROTEIN: transcription factor MYB108			not a v5/v6 difference		145204
+MtrunA17Chr4	59168151	inserted 1 bp in the model	XM_039833440.1	LOC120580155	LOW QUALITY PROTEIN: pleiotropic drug resistance protein 3-like			not a v5/v6 difference		8
+MtrunA17Chr4	60370310	deleted 2 bp in the model	XM_013602997.3	LOC25494206	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		2310
+MtrunA17Chr4	61269816	deleted 1 bp in the model	XM_003610038.4	LOC11423898	LOW QUALITY PROTEIN: lysine--tRNA ligase	MtrunA17Chr4:61269812 DEL 4 bp	0	corrected	reads	0
+MtrunA17Chr4	61664975	inserted 1 bp in the model	XM_003610104.4	LOC11424731	LOW QUALITY PROTEIN: probable xyloglucan endotransglucosylase/hydrolase protein 23	MtrunA17Chr4:61664979 INS 18 bp	4	corrected	reads	4
+MtrunA17Chr4	62480473	deleted 1 bp in the model	XM_024780843.2	LOC11431083	LOW QUALITY PROTEIN: serine protease SPPA, chloroplastic-like			not a v5/v6 difference		35041
+MtrunA17Chr4	62480477	stop codon read through in the model	XM_024780843.2	LOC11431083	LOW QUALITY PROTEIN: serine protease SPPA, chloroplastic-like			not a v5/v6 difference		116270
+MtrunA17Chr4	63330037	stop codon read through in the model	XM_039833759.1	LOC11437886	LOW QUALITY PROTEIN: calcium-dependent protein kinase 2			not a v5/v6 difference		12946
+MtrunA17Chr4	63330076	deleted 2 bp in the model	XM_039833759.1	LOC11437886	LOW QUALITY PROTEIN: calcium-dependent protein kinase 2			not a v5/v6 difference		196091
+MtrunA17Chr4	63600808	inserted 2 bp in the model	XM_003610424.4	LOC11446419	LOW QUALITY PROTEIN: calcium permeable stress-gated cation channel 1	MtrunA17Chr4:63600814 INS 17 bp	6	corrected	reads	6
+MtrunA17Chr4	64306505	deleted 2 bp in the model	XM_013603208.3	LOC25494326	LOW QUALITY PROTEIN: acetyl-CoA acetyltransferase, cytosolic 1	MtrunA17Chr4:64306504 DEL 5 bp	0	corrected	reads	0
+MtrunA17Chr4	64389786	deleted 2 bp in the model	XM_013603227.3	LOC25494344	LOW QUALITY PROTEIN: ATP-dependent 6-phosphofructokinase 2			not a v5/v6 difference		83272
+MtrunA17Chr4	64668382	inserted 1 bp in the model	XM_039833669.1	LOC25494381	LOW QUALITY PROTEIN: DExH-box ATP-dependent RNA helicase DExH7, chloroplastic	MtrunA17Chr4:64668378 INS 1 bp	1	corrected	reads	1
+MtrunA17Chr4	64671980	inserted 1 bp in the model	XM_039833669.1	LOC25494381	LOW QUALITY PROTEIN: DExH-box ATP-dependent RNA helicase DExH7, chloroplastic	MtrunA17Chr4:64671976 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr4	64673914	inserted 1 bp in the model	XM_039833669.1	LOC25494381	LOW QUALITY PROTEIN: DExH-box ATP-dependent RNA helicase DExH7, chloroplastic	MtrunA17Chr4:64673912 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr4	64678430	inserted 1 bp in the model	XM_039833669.1	LOC25494381	LOW QUALITY PROTEIN: DExH-box ATP-dependent RNA helicase DExH7, chloroplastic	MtrunA17Chr4:64678430 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr4	64678503	stop codon read through in the model	XM_039833669.1	LOC25494381	LOW QUALITY PROTEIN: DExH-box ATP-dependent RNA helicase DExH7, chloroplastic			not a v5/v6 difference		17979
+MtrunA17Chr4	64678527	stop codon read through in the model	XM_039833669.1	LOC25494381	LOW QUALITY PROTEIN: DExH-box ATP-dependent RNA helicase DExH7, chloroplastic			not a v5/v6 difference		18003
+MtrunA17Chr4	64708656	stop codon read through in the model	XM_039833881.1	LOC25494382	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		38058
+MtrunA17Chr4	64708665	deleted 2 bp in the model	XM_039833881.1	LOC25494382	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		43139
+MtrunA17Chr5	3133112	deleted 2 bp in the model	XM_003611122.3	LOC11427071	LOW QUALITY PROTEIN: phospholipase D gamma 1			not a v5/v6 difference		112975
+MtrunA17Chr5	3579695	deleted 2 bp in the model	XM_024783570.2	LOC11436826	LOW QUALITY PROTEIN: stress-induced-phosphoprotein 1-like			not a v5/v6 difference		114326
+MtrunA17Chr5	6108865	inserted 1 bp in the model	XM_024783329.2	LOC11415502	LOW QUALITY PROTEIN: histone-lysine N-methyltransferase CLF-like			not a v5/v6 difference		4756
+MtrunA17Chr5	7790261	stop codon read through in the model	XM_003611964.3	LOC11426441	LOW QUALITY PROTEIN: epoxide hydrolase 4			not a v5/v6 difference		714981
+MtrunA17Chr5	8215492	deleted 1 bp in the model	XM_003612052.4	LOC11412171	LOW QUALITY PROTEIN: probable ubiquitin-conjugating enzyme E2 16			not a v5/v6 difference		45450
+MtrunA17Chr5	8431637	inserted 1 bp in the model	XM_003612087.4	LOC11420537	LOW QUALITY PROTEIN: probable LRR receptor-like serine/threonine-protein kinase At4g36180			not a v5/v6 difference		9343
+MtrunA17Chr5	8431688	stop codon read through in the model	XM_003612087.4	LOC11420537	LOW QUALITY PROTEIN: probable LRR receptor-like serine/threonine-protein kinase At4g36180			not a v5/v6 difference		73554
+MtrunA17Chr5	8431706	stop codon read through in the model	XM_003612087.4	LOC11420537	LOW QUALITY PROTEIN: probable LRR receptor-like serine/threonine-protein kinase At4g36180			not a v5/v6 difference		73536
+MtrunA17Chr5	8431739	stop codon read through in the model	XM_003612087.4	LOC11420537	LOW QUALITY PROTEIN: probable LRR receptor-like serine/threonine-protein kinase At4g36180			not a v5/v6 difference		73503
+MtrunA17Chr5	8431748	deleted 1 bp in the model	XM_003612087.4	LOC11420537	LOW QUALITY PROTEIN: probable LRR receptor-like serine/threonine-protein kinase At4g36180			not a v5/v6 difference		73533
+MtrunA17Chr5	8501046	stop codon read through in the model	XM_024784701.1	LOC112422005	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		4196
+MtrunA17Chr5	8501049	stop codon read through in the model	XM_024784701.1	LOC112422005	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		4193
+MtrunA17Chr5	10291045	inserted 1 bp in the model	XM_024784441.2	LOC11407383	LOW QUALITY PROTEIN: phosphoribosylamine--glycine ligase			not a v5/v6 difference		8229
+MtrunA17Chr5	11992474	inserted 2 bp in the model	XM_039834643.1	LOC112422027	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		11178
+MtrunA17Chr5	12520190	deleted 2 bp in the model	XM_024783241.2	LOC11424831	LOW QUALITY PROTEIN: mitogen-activated protein kinase kinase 10			not a v5/v6 difference		72329
+MtrunA17Chr5	12520429	stop codon read through in the model	XM_024783241.2	LOC11424831	LOW QUALITY PROTEIN: mitogen-activated protein kinase kinase 10			not a v5/v6 difference		297049
+MtrunA17Chr5	12520543	deleted 2 bp in the model	XM_024783241.2	LOC11424831	LOW QUALITY PROTEIN: mitogen-activated protein kinase kinase 10			not a v5/v6 difference		72682
+MtrunA17Chr5	14438655	deleted 1 bp in the model	XM_024783423.2	LOC11408630	LOW QUALITY PROTEIN: cysteine-rich receptor-like protein kinase 2			not a v5/v6 difference		30041
+MtrunA17Chr5	16147556	inserted 1 bp in the model	XM_003613437.4	LOC11407613	LOW QUALITY PROTEIN: phospholipid-transporting ATPase 3	MtrunA17Chr5:16147551 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr5	17532098	stop codon read through in the model	XM_039834654.1	LOC11417557	LOW QUALITY PROTEIN: cullin-3B			not a v5/v6 difference		8836
+MtrunA17Chr5	19820316	inserted 1 bp in the model	XM_039834551.1	LOC11423429	LOW QUALITY PROTEIN: probable fatty acyl-CoA reductase 4			not a v5/v6 difference		134
+MtrunA17Chr5	22692586	inserted 1 bp in the model	XM_024784619.2	LOC25494728	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At5g65570-like			not a v5/v6 difference		566
+MtrunA17Chr5	23903320	deleted 1 bp in the model	XM_024774622.2	LOC25480042	LOW QUALITY PROTEIN: protein Ycf2			not a v5/v6 difference		21788
+MtrunA17Chr5	24532615	deleted 1 bp in the model	XM_024784843.1	LOC112422097	LOW QUALITY PROTEIN: E3 ubiquitin-protein ligase complex slx8-rfp subunit slx8-like			not a v5/v6 difference		95722
+MtrunA17Chr5	25813263	deleted 2 bp in the model	XM_024784869.1	LOC112422117	LOW QUALITY PROTEIN: peroxidase 2-like			not a v5/v6 difference		255348
+MtrunA17Chr5	25813757	deleted 1 bp in the model	XM_024784869.1	LOC112422117	LOW QUALITY PROTEIN: peroxidase 2-like			not a v5/v6 difference		254855
+MtrunA17Chr5	27096258	inserted 1 bp in the model	XM_024783716.2	LOC11427330	LOW QUALITY PROTEIN: leucine-rich repeat receptor-like serine/threonine-protein kinase BAM3			not a v5/v6 difference		7669
+MtrunA17Chr5	27096340	inserted 2 bp in the model	XM_024783716.2	LOC11427330	LOW QUALITY PROTEIN: leucine-rich repeat receptor-like serine/threonine-protein kinase BAM3			not a v5/v6 difference		7751
+MtrunA17Chr5	29064398	deleted 2 bp in the model	XM_003615210.4	LOC11435498	LOW QUALITY PROTEIN: chaperone protein DnaJ			not a v5/v6 difference		152533
+MtrunA17Chr5	30326026	deleted 1 bp in the model	XM_024784919.2	LOC11416498	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At3g57430, chloroplastic-like			not a v5/v6 difference		18192
+MtrunA17Chr5	30326027	stop codon read through in the model	XM_024784919.2	LOC11416498	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At3g57430, chloroplastic-like			not a v5/v6 difference		41934
+MtrunA17Chr5	32688665	stop codon read through in the model	XM_024783498.2	LOC11409595	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		36608
+MtrunA17Chr5	33088112	inserted 1 bp in the model	XM_039834732.1	LOC112416073	LOW QUALITY PROTEIN: ATP-dependent zinc metalloprotease FtsH-like			not a v5/v6 difference		6815
+MtrunA17Chr5	33938268	inserted 2 bp in the model	XM_039834734.1	LOC11430064	LOW QUALITY PROTEIN: uncharacterized ATP-dependent helicase C29A10.10c-like			not a v5/v6 difference		5220
+MtrunA17Chr5	34398252	inserted 2 bp in the model	XM_024784446.2	LOC11426681	LOW QUALITY PROTEIN: probable dolichyl pyrophosphate Glc1Man9GlcNAc2 alpha-1,3-glucosyltransferase			not a v5/v6 difference		15465
+MtrunA17Chr5	35023957	deleted 1 bp in the model	XM_024784970.2	LOC11430111	LOW QUALITY PROTEIN: transcription factor MYB114			not a v5/v6 difference		70513
+MtrunA17Chr5	35056167	deleted 1 bp in the model	XM_039834743.1	LOC11425986	LOW QUALITY PROTEIN: transcription factor MYB75			not a v5/v6 difference		38303
+MtrunA17Chr5	37320342	inserted 1 bp in the model	XM_039834294.1	LOC11419949	LOW QUALITY PROTEIN: uncharacterized protein	MtrunA17Chr5:37320340 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr5	37470737	inserted 1 bp in the model	XM_003616717.4	LOC11424022	LOW QUALITY PROTEIN: acanthoscurrin-2	MtrunA17Chr5:37470734 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr5	39946718	deleted 1 bp in the model	XM_003617173.4	LOC11432339	LOW QUALITY PROTEIN: pre-rRNA-processing protein las1			not a v5/v6 difference		163164
+MtrunA17Chr5	43164115	deleted 1 bp in the model	XM_039834773.1	LOC11427401	LOW QUALITY PROTEIN: sugar transport protein 12			not a v5/v6 difference		81444
+MtrunA17Chr5	43165013	inserted 1 bp in the model	XM_039834773.1	LOC11427401	LOW QUALITY PROTEIN: sugar transport protein 12			not a v5/v6 difference		9908
+MtrunA17Chr5	43165068	stop codon read through in the model	XM_039834773.1	LOC11427401	LOW QUALITY PROTEIN: sugar transport protein 12			not a v5/v6 difference		80494
+MtrunA17Chr5	44196121	deleted 2 bp in the model	XM_039834063.1	LOC11430229	LOW QUALITY PROTEIN: F-box protein FBW2-like			not a v5/v6 difference		155518
+MtrunA17Chr6	393742	inserted 2 bp in the model	XM_013595297.2	LOC25495129	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At1g79490, mitochondrial-like			not a v5/v6 difference		8564
+MtrunA17Chr6	413651	deleted 2 bp in the model	XM_039835288.1	LOC25495133	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		81446
+MtrunA17Chr6	1639413	deleted 1 bp in the model	XM_013595370.3	LOC25495188	LOW QUALITY PROTEIN: homeobox-leucine zipper protein HAT5			not a v5/v6 difference		17869
+MtrunA17Chr6	2523219	inserted 1 bp in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		18378
+MtrunA17Chr6	2523226	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693307
+MtrunA17Chr6	2523412	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693493
+MtrunA17Chr6	2523463	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693544
+MtrunA17Chr6	2523538	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693619
+MtrunA17Chr6	2523544	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693625
+MtrunA17Chr6	2523604	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693685
+MtrunA17Chr6	2523616	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693697
+MtrunA17Chr6	2523628	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693709
+MtrunA17Chr6	2523634	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693715
+MtrunA17Chr6	2523655	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693736
+MtrunA17Chr6	2523658	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693739
+MtrunA17Chr6	2523775	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693856
+MtrunA17Chr6	2523784	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693865
+MtrunA17Chr6	2523850	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693931
+MtrunA17Chr6	2523871	stop codon read through in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		693952
+MtrunA17Chr6	2523956	inserted 1 bp in the model	XM_039826662.1	LOC11424104	LOW QUALITY PROTEIN: ABC transporter B family member 15			not a v5/v6 difference		17641
+MtrunA17Chr6	3896062	deleted 1 bp in the model	XM_003618489.4	LOC11412298	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		30221
+MtrunA17Chr6	3896084	deleted 1 bp in the model	XM_003618489.4	LOC11412298	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		30243
+MtrunA17Chr6	6510475	inserted 2 bp in the model	XM_024786340.1	LOC25495554	LOW QUALITY PROTEIN: probable endo-1,3(4)-beta-glucanase ARB_01444			not a v5/v6 difference		26615
+MtrunA17Chr6	6511103	inserted 2 bp in the model	XM_024786340.1	LOC25495554	LOW QUALITY PROTEIN: probable endo-1,3(4)-beta-glucanase ARB_01444			not a v5/v6 difference		25987
+MtrunA17Chr6	10141008	stop codon read through in the model	XM_039826905.1	LOC25495827	LOW QUALITY PROTEIN: cationic amino acid transporter 2, vacuolar			not a v5/v6 difference		139795
+MtrunA17Chr6	10141029	stop codon read through in the model	XM_039826905.1	LOC25495827	LOW QUALITY PROTEIN: cationic amino acid transporter 2, vacuolar			not a v5/v6 difference		139774
+MtrunA17Chr6	10141044	stop codon read through in the model	XM_039826905.1	LOC25495827	LOW QUALITY PROTEIN: cationic amino acid transporter 2, vacuolar			not a v5/v6 difference		139759
+MtrunA17Chr6	10141050	stop codon read through in the model	XM_039826905.1	LOC25495827	LOW QUALITY PROTEIN: cationic amino acid transporter 2, vacuolar			not a v5/v6 difference		139753
+MtrunA17Chr6	10141077	stop codon read through in the model	XM_039826905.1	LOC25495827	LOW QUALITY PROTEIN: cationic amino acid transporter 2, vacuolar			not a v5/v6 difference		139726
+MtrunA17Chr6	10141086	stop codon read through in the model	XM_039826905.1	LOC25495827	LOW QUALITY PROTEIN: cationic amino acid transporter 2, vacuolar			not a v5/v6 difference		139717
+MtrunA17Chr6	10927676	deleted 1 bp in the model	XM_024786379.2	LOC25495886	LOW QUALITY PROTEIN: protein BREAST CANCER SUSCEPTIBILITY 2 homolog A-like			not a v5/v6 difference		362641
+MtrunA17Chr6	11046696	deleted 1 bp in the model	XM_024785443.2	LOC25495898	LOW QUALITY PROTEIN: 17.3 kDa class II heat shock protein			not a v5/v6 difference		432452
+MtrunA17Chr6	11741820	stop codon read through in the model	XM_024786383.2	LOC25495984	LOW QUALITY PROTEIN: heat shock cognate 70 kDa protein			not a v5/v6 difference		61626
+MtrunA17Chr6	11742138	stop codon read through in the model	XM_024786383.2	LOC25495984	LOW QUALITY PROTEIN: heat shock cognate 70 kDa protein			not a v5/v6 difference		61308
+MtrunA17Chr6	11742153	deleted 1 bp in the model	XM_024786383.2	LOC25495984	LOW QUALITY PROTEIN: heat shock cognate 70 kDa protein			not a v5/v6 difference		236560
+MtrunA17Chr6	11847160	stop codon read through in the model	XM_039826912.1	LOC25481612	LOW QUALITY PROTEIN: putative heat shock 70 kDa protein 7			not a v5/v6 difference		5052
+MtrunA17Chr6	15235081	inserted 1 bp in the model	XM_039835256.1	LOC120580928	LOW QUALITY PROTEIN: NAD(P)H-quinone oxidoreductase subunit 5, chloroplastic-like			not a v5/v6 difference		601
+MtrunA17Chr6	15235686	inserted 1 bp in the model	XM_039835256.1	LOC120580928	LOW QUALITY PROTEIN: NAD(P)H-quinone oxidoreductase subunit 5, chloroplastic-like	MtrunA17Chr6:15235682 INS 1 bp	0	corrected	class rule	0
+MtrunA17Chr6	15422267	inserted 1 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		4702
+MtrunA17Chr6	15422323	inserted 1 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		4758
+MtrunA17Chr6	15422367	inserted 2 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		4802
+MtrunA17Chr6	15423666	inserted 2 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6101
+MtrunA17Chr6	15423796	inserted 1 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6231
+MtrunA17Chr6	15423954	inserted 1 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6389
+MtrunA17Chr6	15424058	inserted 1 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6493
+MtrunA17Chr6	15424111	inserted 2 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6546
+MtrunA17Chr6	15424220	inserted 1 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6655
+MtrunA17Chr6	15424319	stop codon read through in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6373
+MtrunA17Chr6	15424322	stop codon read through in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6376
+MtrunA17Chr6	15424331	stop codon read through in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6385
+MtrunA17Chr6	15424334	stop codon read through in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6388
+MtrunA17Chr6	15424539	inserted 1 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		6974
+MtrunA17Chr6	15425254	inserted 1 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		7689
+MtrunA17Chr6	15425440	deleted 1 bp in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		9370
+MtrunA17Chr6	15425447	stop codon read through in the model	XM_039826942.1	LOC25496270	LOW QUALITY PROTEIN: polyadenylate-binding protein 2			not a v5/v6 difference		7501
+MtrunA17Chr6	19487731	deleted 1 bp in the model	XM_003619324.4	LOC11439700	LOW QUALITY PROTEIN: heavy metal-associated isoprenylated plant protein 39			not a v5/v6 difference		86066
+MtrunA17Chr6	19647752	inserted 1 bp in the model	XM_024785707.2	LOC11437718	LOW QUALITY PROTEIN: methyl-CpG-binding domain-containing protein 11-like			not a v5/v6 difference		3009
+MtrunA17Chr6	19647780	deleted 2 bp in the model	XM_024785707.2	LOC11437718	LOW QUALITY PROTEIN: methyl-CpG-binding domain-containing protein 11-like			not a v5/v6 difference		2148
+MtrunA17Chr6	20459903	stop codon read through in the model	XM_039835001.1	LOC25496379	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		15783
+MtrunA17Chr6	21649548	inserted 1 bp in the model	XM_039826991.1	LOC25496349	LOW QUALITY PROTEIN: adenylate isopentenyltransferase 5, chloroplastic			not a v5/v6 difference		1022
+MtrunA17Chr6	21690422	inserted 1 bp in the model	XM_013596656.2	LOC25496348	LOW QUALITY PROTEIN: adenylate isopentenyltransferase 5, chloroplastic			not a v5/v6 difference		893
+MtrunA17Chr6	25926943	deleted 2 bp in the model	XM_039835248.1	LOC25481803	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At1g12620			not a v5/v6 difference		10293
+MtrunA17Chr6	26561099	deleted 2 bp in the model	XM_039827040.1	LOC25480001	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At1g62914, mitochondrial			not a v5/v6 difference		95109
+MtrunA17Chr6	29155917	stop codon read through in the model	XM_024785722.2	LOC25497177	LOW QUALITY PROTEIN: cysteine-rich receptor-like protein kinase 10			not a v5/v6 difference		45180
+MtrunA17Chr6	29387860	stop codon read through in the model	XM_013597029.3	LOC25497164	LOW QUALITY PROTEIN: F-box/kelch-repeat protein At3g06240			not a v5/v6 difference		93758
+MtrunA17Chr6	30640973	inserted 1 bp in the model	XM_024786241.2	LOC11422346	LOW QUALITY PROTEIN: polyubiquitin-like			not a v5/v6 difference		604
+MtrunA17Chr6	31922553	stop codon read through in the model	XM_003619664.4	LOC11410484	LOW QUALITY PROTEIN: (3S,6E)-nerolidol synthase 1			not a v5/v6 difference		95650
+MtrunA17Chr6	33879704	stop codon read through in the model	XM_039835258.1	LOC11427844	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At1g05600-like			not a v5/v6 difference		156812
+MtrunA17Chr6	36455147	inserted 2 bp in the model	XM_039826683.1	LOC11420208	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At1g62670, mitochondrial			not a v5/v6 difference		7336
+MtrunA17Chr6	39090026	stop codon read through in the model	XM_024786242.2	LOC25496847	LOW QUALITY PROTEIN: putative disease resistance RPP13-like protein 1			not a v5/v6 difference		230581
+MtrunA17Chr6	40783276	inserted 1 bp in the model	XM_024786136.2	LOC11427580	LOW QUALITY PROTEIN: cycloartenol synthase-like			not a v5/v6 difference		7487
+MtrunA17Chr6	42327532	stop codon read through in the model	XM_024785882.2	LOC11428979	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		88748
+MtrunA17Chr6	42327535	stop codon read through in the model	XM_024785882.2	LOC11428979	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		88745
+MtrunA17Chr6	42596774	deleted 1 bp in the model	XM_024786617.2	LOC25497019	LOW QUALITY PROTEIN: sodium transporter HKT1-like			not a v5/v6 difference		32577
+MtrunA17Chr6	42603974	inserted 1 bp in the model	XM_024786617.2	LOC25497019	LOW QUALITY PROTEIN: sodium transporter HKT1-like			not a v5/v6 difference		16936
+MtrunA17Chr6	42645546	inserted 1 bp in the model	XM_024785691.2	LOC25497022	LOW QUALITY PROTEIN: sodium transporter HKT1			not a v5/v6 difference		3604
+MtrunA17Chr7	180154	inserted 1 bp in the model	XM_039827491.1	LOC11431713	LOW QUALITY PROTEIN: uncharacterized protein At2g33490-like			not a v5/v6 difference		14331
+MtrunA17Chr7	1376981	inserted 1 bp in the model	XM_039827397.1	LOC25497411	LOW QUALITY PROTEIN: heat shock cognate 70 kDa protein			not a v5/v6 difference		9084
+MtrunA17Chr7	1377546	deleted 1 bp in the model	XM_039827397.1	LOC25497411	LOW QUALITY PROTEIN: heat shock cognate 70 kDa protein			not a v5/v6 difference		245642
+MtrunA17Chr7	2570492	stop codon read through in the model	XM_024770295.2	LOC11406979	LOW QUALITY PROTEIN: MDIS1-interacting receptor like kinase 2			not a v5/v6 difference		25998
+MtrunA17Chr7	4889056	inserted 1 bp in the model	XM_024770264.2	LOC25497556	LOW QUALITY PROTEIN: receptor-like protein kinase FERONIA	MtrunA17Chr7:4889052 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr7	6265802	deleted 1 bp in the model	XM_039828246.1	LOC25497644	LOW QUALITY PROTEIN: S-adenosylmethionine decarboxylase proenzyme-like			not a v5/v6 difference		384568
+MtrunA17Chr7	6803779	stop codon read through in the model	XM_013592305.3	LOC25497681	LOW QUALITY PROTEIN: protein trichome birefringence-like 19			not a v5/v6 difference		29941
+MtrunA17Chr7	9704396	inserted 1 bp in the model	XM_039827825.1	LOC25499840	LOW QUALITY PROTEIN: homeobox-leucine zipper protein HDG11			not a v5/v6 difference		13311
+MtrunA17Chr7	13167346	inserted 2 bp in the model	XM_039827846.1	LOC112416252	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		774
+MtrunA17Chr7	13167359	stop codon read through in the model	XM_039827846.1	LOC112416252	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		143434
+MtrunA17Chr7	16538861	stop codon read through in the model	XM_039827872.1	LOC120576992	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		199230
+MtrunA17Chr7	16538918	deleted 2 bp in the model	XM_039827872.1	LOC120576992	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		318122
+MtrunA17Chr7	19265994	inserted 1 bp in the model	XM_039827888.1	LOC112420119	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		15757
+MtrunA17Chr7	19269058	inserted 2 bp in the model	XM_039827888.1	LOC112420119	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		12693
+MtrunA17Chr7	21552828	inserted 1 bp in the model	XM_013592866.3	LOC25499844	LOW QUALITY PROTEIN: probable plastid-lipid-associated protein 11, chloroplastic	MtrunA17Chr7:21552828 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr7	22900087	stop codon read through in the model	XM_013592911.3	LOC25499886	LOW QUALITY PROTEIN: MDIS1-interacting receptor like kinase 2			not a v5/v6 difference		85340
+MtrunA17Chr7	27256269	inserted 1 bp in the model	XM_039827495.1	LOC25498399	LOW QUALITY PROTEIN: probable terpene synthase 2	MtrunA17Chr7:27256269 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr7	27257639	inserted 1 bp in the model	XM_039827495.1	LOC25498399	LOW QUALITY PROTEIN: probable terpene synthase 2	MtrunA17Chr7:27257637 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr7	27257808	stop codon read through in the model	XM_039827495.1	LOC25498399	LOW QUALITY PROTEIN: probable terpene synthase 2			not a v5/v6 difference		14439
+MtrunA17Chr7	27259097	inserted 1 bp in the model	XM_039827495.1	LOC25498399	LOW QUALITY PROTEIN: probable terpene synthase 2	MtrunA17Chr7:27259097 INS 1 bp	0	corrected	class rule	0
+MtrunA17Chr7	31299018	deleted 2 bp in the model	XM_013593660.3	LOC25498726	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At3g09060			not a v5/v6 difference		62768
+MtrunA17Chr7	32627683	stop codon read through in the model	XM_003623330.4	LOC11405985	LOW QUALITY PROTEIN: NAC domain-containing protein 83			not a v5/v6 difference		133069
+MtrunA17Chr7	32853287	deleted 1 bp in the model	XM_013593747.2	LOC25499962	LOW QUALITY PROTEIN: soyasapogenol B glucuronide galactosyltransferase			not a v5/v6 difference		11702
+MtrunA17Chr7	33606990	stop codon read through in the model	XM_024769611.2	LOC11433124	LOW QUALITY PROTEIN: diaminopimelate epimerase, chloroplastic			not a v5/v6 difference		118531
+MtrunA17Chr7	33607029	stop codon read through in the model	XM_024769611.2	LOC11433124	LOW QUALITY PROTEIN: diaminopimelate epimerase, chloroplastic			not a v5/v6 difference		118492
+MtrunA17Chr7	33607047	stop codon read through in the model	XM_024769611.2	LOC11433124	LOW QUALITY PROTEIN: diaminopimelate epimerase, chloroplastic			not a v5/v6 difference		118474
+MtrunA17Chr7	33607302	stop codon read through in the model	XM_024769611.2	LOC11433124	LOW QUALITY PROTEIN: diaminopimelate epimerase, chloroplastic			not a v5/v6 difference		118219
+MtrunA17Chr7	33607780	inserted 1 bp in the model	XM_024769611.2	LOC11433124	LOW QUALITY PROTEIN: diaminopimelate epimerase, chloroplastic			not a v5/v6 difference		1400
+MtrunA17Chr7	33607799	stop codon read through in the model	XM_024769611.2	LOC11433124	LOW QUALITY PROTEIN: diaminopimelate epimerase, chloroplastic			not a v5/v6 difference		117722
+MtrunA17Chr7	34930256	inserted 2 bp in the model	XM_013593847.3	LOC25498875	LOW QUALITY PROTEIN: ankyrin repeat and zinc finger domain-containing protein 1	MtrunA17Chr7:34930255 INS 31 bp	1	corrected	reads	1
+MtrunA17Chr7	35119203	deleted 1 bp in the model	XM_003623747.4	LOC11428724	LOW QUALITY PROTEIN: phosphopantothenoylcysteine decarboxylase			not a v5/v6 difference		73134
+MtrunA17Chr7	35596832	inserted 1 bp in the model	XM_024770514.1	LOC112416511	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		4434
+MtrunA17Chr7	35711611	deleted 1 bp in the model	XM_024771246.2	LOC112416762	LOW QUALITY PROTEIN: transcription factor bHLH93-like			not a v5/v6 difference		88159
+MtrunA17Chr7	35711615	stop codon read through in the model	XM_024771246.2	LOC112416762	LOW QUALITY PROTEIN: transcription factor bHLH93-like			not a v5/v6 difference		70758
+MtrunA17Chr7	35775347	deleted 2 bp in the model	XM_003623870.4	LOC11438366	LOW QUALITY PROTEIN: kiwellin-1			not a v5/v6 difference		24422
+MtrunA17Chr7	36029869	stop codon read through in the model	XM_003623915.4	LOC11442155	LOW QUALITY PROTEIN: mediator of RNA polymerase II transcription subunit 12			not a v5/v6 difference		8020
+MtrunA17Chr7	36851483	deleted 1 bp in the model	XM_003624056.4	LOC11416905	LOW QUALITY PROTEIN: subtilisin-like protease SBT3			not a v5/v6 difference		208439
+MtrunA17Chr7	40806157	inserted 2 bp in the model	XM_039827995.1	LOC11426983	LOW QUALITY PROTEIN: transcription elongation factor SPT6 homolog			not a v5/v6 difference		12481
+MtrunA17Chr7	40806380	inserted 2 bp in the model	XM_039827995.1	LOC11426983	LOW QUALITY PROTEIN: transcription elongation factor SPT6 homolog			not a v5/v6 difference		12704
+MtrunA17Chr7	40853420	inserted 2 bp in the model	XM_003624746.4	LOC11443010	LOW QUALITY PROTEIN: COP9 signalosome complex subunit 2			not a v5/v6 difference		1311
+MtrunA17Chr7	40956367	stop codon read through in the model	XM_039827419.1	LOC120576852	LOW QUALITY PROTEIN: alpha-L-arabinofuranosidase 1-like			not a v5/v6 difference		255996
+MtrunA17Chr7	40956370	stop codon read through in the model	XM_039827419.1	LOC120576852	LOW QUALITY PROTEIN: alpha-L-arabinofuranosidase 1-like			not a v5/v6 difference		255999
+MtrunA17Chr7	41124638	inserted 1 bp in the model	XM_039828296.1	LOC11427547	LOW QUALITY PROTEIN: probable vacuolar amino acid transporter YPQ2			not a v5/v6 difference		6248
+MtrunA17Chr7	42282205	deleted 1 bp in the model	XM_039828005.1	LOC11427817	LOW QUALITY PROTEIN: early nodulin-like protein 1			not a v5/v6 difference		6926
+MtrunA17Chr7	44044240	stop codon read through in the model	XM_003625239.3	LOC11443480	LOW QUALITY PROTEIN: pre-mRNA-splicing factor cwf22			not a v5/v6 difference		242260
+MtrunA17Chr7	44044374	inserted 2 bp in the model	XM_003625239.3	LOC11443480	LOW QUALITY PROTEIN: pre-mRNA-splicing factor cwf22			not a v5/v6 difference		2831
+MtrunA17Chr7	45424949	deleted 1 bp in the model	XM_039827577.1	LOC25499201	LOW QUALITY PROTEIN: phospholipase A1-Igamma2, chloroplastic			not a v5/v6 difference		44071
+MtrunA17Chr7	45694003	deleted 2 bp in the model	XM_039827579.1	LOC120576912	LOW QUALITY PROTEIN: putative F-box protein At1g65770			not a v5/v6 difference		51257
+MtrunA17Chr7	46072539	stop codon read through in the model	XM_039828153.1	LOC11443489	LOW QUALITY PROTEIN: protein NRT1/ PTR FAMILY 5.3			not a v5/v6 difference		13341
+MtrunA17Chr7	46072548	stop codon read through in the model	XM_039828153.1	LOC11443489	LOW QUALITY PROTEIN: protein NRT1/ PTR FAMILY 5.3			not a v5/v6 difference		13332
+MtrunA17Chr7	46072551	stop codon read through in the model	XM_039828153.1	LOC11443489	LOW QUALITY PROTEIN: protein NRT1/ PTR FAMILY 5.3			not a v5/v6 difference		13329
+MtrunA17Chr7	50579715	deleted 1 bp in the model	XM_024771087.2	LOC25499532	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At5g06540			not a v5/v6 difference		168714
+MtrunA17Chr7	50580649	stop codon read through in the model	XM_024771087.2	LOC25499532	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At5g06540			not a v5/v6 difference		431913
+MtrunA17Chr7	50580700	inserted 2 bp in the model	XM_024771087.2	LOC25499532	LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At5g06540			not a v5/v6 difference		4582
+MtrunA17Chr7	52349559	stop codon read through in the model	XM_024771349.2	LOC11426631	LOW QUALITY PROTEIN: acyl transferase 4			not a v5/v6 difference		34246
+MtrunA17Chr7	52349814	stop codon read through in the model	XM_024771349.2	LOC11426631	LOW QUALITY PROTEIN: acyl transferase 4			not a v5/v6 difference		33991
+MtrunA17Chr7	52528031	inserted 1 bp in the model	XM_003626050.3	LOC11426638	LOW QUALITY PROTEIN: putative expansin-A17	MtrunA17Chr7:52528028 INS 1 bp	0	corrected	reads	0
+MtrunA17Chr7	54000640	deleted 1 bp in the model	XM_003626279.4	LOC11430562	LOW QUALITY PROTEIN: phosphoglycerate mutase-like protein AT74H			not a v5/v6 difference		556244
+MtrunA17Chr7	55218899	stop codon read through in the model	XM_039827294.1	LOC120576801	LOW QUALITY PROTEIN: DNA-directed RNA polymerase subunit beta''-like			not a v5/v6 difference		611432
+MtrunA17Chr7	55218902	stop codon read through in the model	XM_039827294.1	LOC120576801	LOW QUALITY PROTEIN: DNA-directed RNA polymerase subunit beta''-like			not a v5/v6 difference		611429
+MtrunA17Chr8	1511989	inserted 1 bp in the model	XM_039829569.1	LOC25480621	LOW QUALITY PROTEIN: 7-deoxyloganetin glucosyltransferase			not a v5/v6 difference		6680
+MtrunA17Chr8	1512578	deleted 1 bp in the model	XM_039829569.1	LOC25480621	LOW QUALITY PROTEIN: 7-deoxyloganetin glucosyltransferase			not a v5/v6 difference		117443
+MtrunA17Chr8	2449288	deleted 1 bp in the model	XM_024773356.2	LOC25500208	LOW QUALITY PROTEIN: putative rRNA methyltransferase YqxC			not a v5/v6 difference		99963
+MtrunA17Chr8	2751946	stop codon read through in the model	XM_024772379.2	LOC11434485	LOW QUALITY PROTEIN: peptidyl-prolyl cis-trans isomerase FKBP62			not a v5/v6 difference		82674
+MtrunA17Chr8	5123616	deleted 2 bp in the model	XM_013588804.3	LOC25500396	LOW QUALITY PROTEIN: dentin sialophosphoprotein			not a v5/v6 difference		918521
+MtrunA17Chr8	6405938	inserted 1 bp in the model	XM_003627141.4	LOC11418914	LOW QUALITY PROTEIN: linoleate 9S-lipoxygenase			not a v5/v6 difference		12509
+MtrunA17Chr8	6406005	deleted 1 bp in the model	XM_003627141.4	LOC11418914	LOW QUALITY PROTEIN: linoleate 9S-lipoxygenase			not a v5/v6 difference		193866
+MtrunA17Chr8	6700054	inserted 2 bp in the model	XM_013588948.3	LOC11429454	LOW QUALITY PROTEIN: uncharacterized protein	MtrunA17Chr8:6700056 INS 1 bp	2	corrected	reads	2
+MtrunA17Chr8	6700100	inserted 1 bp in the model	XM_013588948.3	LOC11429454	LOW QUALITY PROTEIN: uncharacterized protein	MtrunA17Chr8:6700098 INS 1 bp	2	corrected	reads	2
+MtrunA17Chr8	6700295	deleted 1 bp in the model	XM_013588948.3	LOC11429454	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		2144
+MtrunA17Chr8	7055285	inserted 1 bp in the model	XM_024773340.2	LOC11419914	LOW QUALITY PROTEIN: developmentally-regulated G-protein 2	MtrunA17Chr8:7055288 INS 1 bp	3	corrected	reads	3
+MtrunA17Chr8	10871506	inserted 1 bp in the model	XM_013589304.3	LOC25500810	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		4744
+MtrunA17Chr8	11865924	stop codon read through in the model	XM_039829603.1	LOC25500927	LOW QUALITY PROTEIN: LIM domain-containing protein PLIM2c			not a v5/v6 difference		153020
+MtrunA17Chr8	11865930	stop codon read through in the model	XM_039829603.1	LOC25500927	LOW QUALITY PROTEIN: LIM domain-containing protein PLIM2c			not a v5/v6 difference		153014
+MtrunA17Chr8	11865954	stop codon read through in the model	XM_039829603.1	LOC25500927	LOW QUALITY PROTEIN: LIM domain-containing protein PLIM2c			not a v5/v6 difference		152990
+MtrunA17Chr8	12233227	stop codon read through in the model	XM_039829001.1	LOC25502326	LOW QUALITY PROTEIN: disease resistance protein RUN1			not a v5/v6 difference		214276
+MtrunA17Chr8	12236481	stop codon read through in the model	XM_039829001.1	LOC25502326	LOW QUALITY PROTEIN: disease resistance protein RUN1			not a v5/v6 difference		217530
+MtrunA17Chr8	13738905	inserted 1 bp in the model	XM_013589565.3	LOC25501020	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		10
+MtrunA17Chr8	13739080	deleted 2 bp in the model	XM_013589565.3	LOC25501020	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		5104
+MtrunA17Chr8	13739100	stop codon read through in the model	XM_013589565.3	LOC25501020	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		32208
+MtrunA17Chr8	14037167	stop codon read through in the model	XM_024772882.2	LOC11443434	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		6589
+MtrunA17Chr8	14840916	stop codon read through in the model	XM_024772672.2	LOC11445115	LOW QUALITY PROTEIN: DNA-directed RNA polymerase V subunit 1			not a v5/v6 difference		22668
+MtrunA17Chr8	14840919	deleted 2 bp in the model	XM_024772672.2	LOC11445115	LOW QUALITY PROTEIN: DNA-directed RNA polymerase V subunit 1			not a v5/v6 difference		22711
+MtrunA17Chr8	18347047	inserted 2 bp in the model	XM_039828383.1	LOC120577280	LOW QUALITY PROTEIN: glucose-6-phosphate 1-dehydrogenase, chloroplastic-like			not a v5/v6 difference		35715
+MtrunA17Chr8	19665164	stop codon read through in the model	XM_013589672.3	LOC25502333	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		36504
+MtrunA17Chr8	19904945	deleted 1 bp in the model	XM_024771711.2	LOC11411843	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		386223
+MtrunA17Chr8	19905075	stop codon read through in the model	XM_024771711.2	LOC11411843	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		46596
+MtrunA17Chr8	19962286	stop codon read through in the model	XM_039829038.1	LOC11426177	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		103807
+MtrunA17Chr8	19985028	stop codon read through in the model	XM_039829038.1	LOC11426177	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		126549
+MtrunA17Chr8	19997737	inserted 1 bp in the model	XM_039829039.1	LOC11413393	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		8294
+MtrunA17Chr8	19998019	stop codon read through in the model	XM_039829039.1	LOC11413393	LOW QUALITY PROTEIN: G-type lectin S-receptor-like serine/threonine-protein kinase At1g67520			not a v5/v6 difference		139540
+MtrunA17Chr8	20049760	stop codon read through in the model	XM_039829040.1	LOC11409308	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		168803
+MtrunA17Chr8	20103691	inserted 2 bp in the model	XM_024771705.2	LOC11407263	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		10152
+MtrunA17Chr8	22970797	stop codon read through in the model	XM_039829055.1	LOC25493504	LOW QUALITY PROTEIN: F-box protein At4g02760			not a v5/v6 difference		16672
+MtrunA17Chr8	22984565	stop codon read through in the model	XM_039829055.1	LOC25493504	LOW QUALITY PROTEIN: F-box protein At4g02760			not a v5/v6 difference		30440
+MtrunA17Chr8	31084503	deleted 1 bp in the model	XM_039829294.1	LOC25501422	LOW QUALITY PROTEIN: caffeic acid 3-O-methyltransferase			not a v5/v6 difference		135087
+MtrunA17Chr8	31086430	stop codon read through in the model	XM_039829294.1	LOC25501422	LOW QUALITY PROTEIN: caffeic acid 3-O-methyltransferase			not a v5/v6 difference		48472
+MtrunA17Chr8	31102001	stop codon read through in the model	XM_039829131.1	LOC25501425	LOW QUALITY PROTEIN: anthranilate N-methyltransferase			not a v5/v6 difference		32901
+MtrunA17Chr8	31109172	deleted 1 bp in the model	XM_039829131.1	LOC25501425	LOW QUALITY PROTEIN: anthranilate N-methyltransferase			not a v5/v6 difference		159756
+MtrunA17Chr8	31631572	stop codon read through in the model	XM_013590690.3	LOC25501452	LOW QUALITY PROTEIN: peroxiredoxin-like 2A			not a v5/v6 difference		91821
+MtrunA17Chr8	32447570	deleted 2 bp in the model	XM_024772044.2	LOC11440509	LOW QUALITY PROTEIN: protein RRC1-like			not a v5/v6 difference		337442
+MtrunA17Chr8	32451996	inserted 1 bp in the model	XM_003628902.4	LOC11418543	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		14918
+MtrunA17Chr8	33888919	inserted 1 bp in the model	XM_024773070.2	LOC11444857	LOW QUALITY PROTEIN: protein STRICTOSIDINE SYNTHASE-LIKE 6-like			not a v5/v6 difference		2354
+MtrunA17Chr8	35268479	deleted 1 bp in the model	XM_013590943.3	LOC25501631	LOW QUALITY PROTEIN: histone H1-like			not a v5/v6 difference		93730
+MtrunA17Chr8	35705008	deleted 2 bp in the model	XM_039829364.1	LOC120577635	LOW QUALITY PROTEIN: RNA polymerase I termination factor-like			not a v5/v6 difference		274874
+MtrunA17Chr8	35705635	deleted 1 bp in the model	XM_039829364.1	LOC120577635	LOW QUALITY PROTEIN: RNA polymerase I termination factor-like			not a v5/v6 difference		274248
+MtrunA17Chr8	36247528	stop codon read through in the model	XM_039829157.1	LOC25502891	LOW QUALITY PROTEIN: polyubiquitin 11			not a v5/v6 difference		8287
+MtrunA17Chr8	38212921	stop codon read through in the model	XM_024773825.2	LOC25501683	LOW QUALITY PROTEIN: DEAD-box ATP-dependent RNA helicase 1			not a v5/v6 difference		96514
+MtrunA17Chr8	38215983	inserted 2 bp in the model	XM_024773825.2	LOC25501683	LOW QUALITY PROTEIN: DEAD-box ATP-dependent RNA helicase 1			not a v5/v6 difference		11061
+MtrunA17Chr8	38216995	stop codon read through in the model	XM_024773825.2	LOC25501683	LOW QUALITY PROTEIN: DEAD-box ATP-dependent RNA helicase 1			not a v5/v6 difference		92440
+MtrunA17Chr8	41802622	inserted 2 bp in the model	XM_024772468.2	LOC25501891	LOW QUALITY PROTEIN: monoacylglycerol lipase ABHD6-like			not a v5/v6 difference		15234
+MtrunA17Chr8	42513580	inserted 1 bp in the model	XM_024773555.2	LOC11432177	LOW QUALITY PROTEIN: 60S ribosomal protein L6-3	MtrunA17Chr8:42513583 INS 1 bp	3	corrected	reads	3
+MtrunA17Chr8	44836053	deleted 1 bp in the model	XM_013591550.2	LOC25502025	LOW QUALITY PROTEIN: general transcription factor IIE subunit 2	MtrunA17Chr8:44836051 DEL 1 bp	0	corrected	reads	0
+MtrunA17Chr8	45943435	deleted 1 bp in the model	XM_039828685.1	LOC25502159	LOW QUALITY PROTEIN: COP1-interactive protein 1			not a v5/v6 difference		104148
+MtrunA17Chr8	45943529	deleted 1 bp in the model	XM_039828685.1	LOC25502159	LOW QUALITY PROTEIN: COP1-interactive protein 1			not a v5/v6 difference		104054
+MtrunA17Chr8	46643664	deleted 1 bp in the model	XM_003630554.4	LOC11439424	LOW QUALITY PROTEIN: pollen receptor-like kinase 1			not a v5/v6 difference		543452
+MtrunA17Chr8	47623720	inserted 1 bp in the model	XM_013591872.3	LOC25502271	LOW QUALITY PROTEIN: uncharacterized protein			not a v5/v6 difference		2708
+MtrunA17Chr8	48066531	inserted 1 bp in the model	XM_003630815.4	LOC11417013	LOW QUALITY PROTEIN: AMSH-like ubiquitin thioesterase 1	MtrunA17Chr8:48066528 INS 1 bp	0	corrected	reads	0

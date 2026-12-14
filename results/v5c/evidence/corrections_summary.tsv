@@ -1,0 +1,14 @@
+category	events
+applied: 1-bp insertion	29197
+applied: 2-49-bp insertion in tandem repeat (>=3 copies)	7285
+applied: 2-49-bp insertion, non-repetitive	473
+applied: SNV in nuclear organelle-derived copy	835
+not applied: 2-49-bp insertion next to 1-2 tandem copies (symmetric class)	193
+not applied: SNV outside organelle-derived copies	5661
+not applied: deletion in v6	2055
+not applied: insertion >= 50 bp	134
+not applied: part of a complex difference (within 30 bp of an indel that is not applied)	244
+vetoed: RNA-seq supports v5 (1-bp insertion)	12
+vetoed: RNA-seq supports v5 (2-49-bp insertion in tandem repeat (>=3 copies))	2
+vetoed: RNA-seq supports v5 (2-49-bp insertion, non-repetitive)	2
+vetoed: RNA-seq supports v5 (SNV in nuclear organelle-derived copy)	10

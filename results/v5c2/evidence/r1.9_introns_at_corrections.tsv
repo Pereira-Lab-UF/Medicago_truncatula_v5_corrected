@@ -1,0 +1,6 @@
+# r1.9 introns: 143565; canonical on v5: 143556; lost the dinucleotide under the default placement: 4; repaired by placing the edit in the exon: 4; still non-canonical: 0
+transcript	seq	v5_intron_start	v5_intron_end	strand	v5_donor_acceptor	default_lift	after_placing_in_exon	outcome
+mRNA:MtrunA17Chr1g0177771	MtrunA17Chr1	29407337	29407793	-	GT-AG	GG-AG	GT-AG	repaired
+mRNA:MtrunA17Chr4g0015381	MtrunA17Chr4	12545234	12545277	+	GT-AG	GG-AG	GT-AG	repaired
+mRNA:MtrunA17Chr4g0015451	MtrunA17Chr4	12550052	12550228	-	GT-AG	GT-GG	GT-AG	repaired
+mRNA:MtrunA17Chr6g0457361	MtrunA17Chr6	7089832	7089881	-	GT-AG	GT-GG	GT-AG	repaired

@@ -1,0 +1,370 @@
+
+===== HM101: 59.3 M reads, 8.96 Gb (20.8x)
+decision	class	sites (unique probes)	reads with v5 haplotype	reads with v6 haplotype	% v6
+corrected	INS 1 bp, hp2-3	207	13	919	98.61
+corrected	INS 1 bp, hp>=4	21415	2425	22860	90.41
+corrected	INS 1 bp, non-repetitive	264	47	1127	96.00
+corrected	INS 2-49 bp, non-repetitive	111	14	197	93.36
+corrected	INS 2-49 bp, tandem>=3	6444	60	440	88.00
+corrected	SNV organelle-like	13	24	78	76.47
+corrected	cluster of 2	497	2	219	99.10
+corrected	cluster of 3	30	0	25	100.00
+corrected	cluster of 4	5	0	14	100.00
+corrected	cluster of 5	4	0	5	100.00
+corrected	cluster of 6	1	0	0	-
+kept as v5	DEL 1 bp, hp2-3	21	14	83	85.57
+kept as v5	DEL 1 bp, hp>=4	569	54	117	68.42
+kept as v5	DEL 1 bp, non-repetitive	4	7	8	53.33
+kept as v5	DEL 2-49 bp, tandem1-2	65	42	356	89.45
+kept as v5	DEL 2-49 bp, tandem>=3	594	20	94	82.46
+kept as v5	DEL >=50 bp	3	2	9	81.82
+kept as v5	INS 1 bp, hp2-3	2	23	0	0.00
+kept as v5	INS 1 bp, hp>=4	6	0	3	100.00
+kept as v5	INS 2-49 bp, non-repetitive	2	1	0	0.00
+kept as v5	INS 2-49 bp, tandem1-2	34	24	44	64.71
+kept as v5	INS 2-49 bp, tandem>=3	2	11	0	0.00
+kept as v5	INS >=50 bp	7	0	8	100.00
+kept as v5	SNV organelle-like	1	0	8	100.00
+kept as v5	SNV other	270	806	725	47.35
+kept as v5	cluster of 2	111	63	253	80.06
+kept as v5	cluster of 3	44	38	140	78.65
+kept as v5	cluster of 4	28	2	51	96.23
+kept as v5	cluster of 5	5	0	10	100.00
+kept as v5	cluster of 6	3	0	4	100.00
+kept as v5	cluster of 9	1	0	2	100.00
+mixed	cluster of 2	102	14	201	93.49
+mixed	cluster of 3	22	1	62	98.41
+mixed	cluster of 4	7	0	14	100.00
+mixed	cluster of 5	6	0	15	100.00
+mixed	cluster of 6	8	0	36	100.00
+mixed	cluster of 7	1	0	0	-
+mixed	cluster of 8	1	0	2	100.00
+ALL corrected: reads v5 2585, v6 25884, % v6 90.92
+ALL kept as v5: reads v5 1107, v6 1915, % v6 63.37
+ALL mixed: reads v5 15, v6 330, % v6 95.65
+
+1-bp homopolymer differences by run length in v6, against control runs of that length on which v5 and v6 agree
+decision	type	v6 run	sites	reads=v5 length	reads=v6 length	% v5-type	control: % of reads one base off the same way (true run = v6 length)	control reads
+corrected	INS	4	145	6	557	1.07	0.00	1105
+corrected	INS	5	354	3	1384	0.22	0.00	875
+corrected	INS	6	633	9	2043	0.44	0.13	773
+corrected	INS	7	796	10	1768	0.56	0.00	744
+corrected	INS	8	926	9	1570	0.57	0.44	689
+corrected	INS	9	961	12	1551	0.77	0.34	596
+corrected	INS	10	1077	51	1618	3.06	1.98	513
+corrected	INS	11	1005	113	1377	7.58	4.19	481
+corrected	INS	12	2052	249	2982	7.71	7.74	470
+corrected	INS	13	1950	273	2407	10.19	9.64	380
+corrected	INS	14	1986	299	2027	12.85	13.58	370
+corrected	INS	15	2034	330	1615	16.97	13.81	265
+corrected	INS	16	1837	331	1148	22.38	22.06	228
+corrected	INS	17	1525	277	683	28.85	27.44	198
+corrected	INS	18	1232	219	362	37.69	44.07	132
+corrected	INS	19	881	130	178	42.21	47.75	127
+corrected	INS	20	604	61	91	40.13	32.20	64
+corrected	INS	21	376	25	32	43.86	36.67	36
+corrected	INS	22	269	10	14	41.67	30.77	30
+corrected	INS	23	241	7	8	46.67	37.50	11
+corrected	INS	24	164	3	0	100.00	33.33	11
+kept as v5	DEL	4	4	1	4	20.00	0.00	1105
+kept as v5	DEL	5	1	1	0	100.00	0.00	875
+kept as v5	DEL	6	2	3	6	33.33	0.00	773
+kept as v5	DEL	7	1	0	5	0.00	0.00	744
+kept as v5	DEL	8	3	13	5	72.22	0.00	689
+kept as v5	DEL	9	8	0	13	0.00	0.17	596
+kept as v5	DEL	10	3	0	3	0.00	1.59	513
+kept as v5	DEL	11	5	5	3	62.50	6.06	481
+kept as v5	DEL	12	4	2	7	22.22	4.14	470
+kept as v5	DEL	14	12	2	12	14.29	7.43	370
+kept as v5	DEL	15	9	4	6	40.00	11.21	265
+kept as v5	DEL	16	13	3	7	30.00	13.11	228
+kept as v5	DEL	17	12	0	1	0.00	22.22	198
+kept as v5	DEL	18	23	3	6	33.33	17.50	132
+kept as v5	DEL	19	25	3	4	42.86	21.62	127
+kept as v5	DEL	20	23	3	2	60.00	11.11	64
+kept as v5	DEL	21	34	2	2	50.00	24.00	36
+kept as v5	DEL	22	38	1	1	50.00	18.18	30
+kept as v5	DEL	23	44	1	0	100.00	37.50	11
+kept as v5	DEL	24	33	0	1	0.00	25.00	11
+kept as v5	INS	4	1	17	0	100.00	0.00	1105
+kept as v5	INS	10	1	0	1	0.00	1.98	513
+kept as v5	INS	14	2	0	1	0.00	13.58	370
+kept as v5	INS	15	1	0	1	0.00	13.81	265
+
+===== EMS: 93.8 M reads, 9.38 Gb (21.8x)
+decision	class	sites (unique probes)	reads with v5 haplotype	reads with v6 haplotype	% v6
+corrected	INS 1 bp, hp2-3	207	45	1714	97.44
+corrected	INS 1 bp, hp>=4	21415	1857	78695	97.69
+corrected	INS 1 bp, non-repetitive	264	105	2026	95.07
+corrected	INS 2-49 bp, non-repetitive	111	19	349	94.84
+corrected	INS 2-49 bp, tandem>=3	6444	214	1676	88.68
+corrected	SNV organelle-like	13	33	100	75.19
+corrected	cluster of 2	497	2	551	99.64
+corrected	cluster of 3	30	0	22	100.00
+corrected	cluster of 4	5	0	12	100.00
+corrected	cluster of 5	4	0	5	100.00
+corrected	cluster of 6	1	0	0	-
+kept as v5	DEL 1 bp, hp2-3	21	31	144	82.29
+kept as v5	DEL 1 bp, hp>=4	569	107	238	68.99
+kept as v5	DEL 1 bp, non-repetitive	4	11	17	60.71
+kept as v5	DEL 2-49 bp, tandem1-2	65	33	477	93.53
+kept as v5	DEL 2-49 bp, tandem>=3	594	47	177	79.02
+kept as v5	DEL >=50 bp	3	3	3	50.00
+kept as v5	INS 1 bp, hp2-3	2	12	0	0.00
+kept as v5	INS 1 bp, hp>=4	6	0	5	100.00
+kept as v5	INS 2-49 bp, non-repetitive	2	0	5	100.00
+kept as v5	INS 2-49 bp, tandem1-2	34	50	59	54.13
+kept as v5	INS 2-49 bp, tandem>=3	2	10	0	0.00
+kept as v5	INS >=50 bp	7	0	0	-
+kept as v5	SNV organelle-like	1	0	6	100.00
+kept as v5	SNV other	270	1277	1087	45.98
+kept as v5	cluster of 2	111	21	417	95.21
+kept as v5	cluster of 3	44	10	122	92.42
+kept as v5	cluster of 4	28	0	64	100.00
+kept as v5	cluster of 5	5	0	7	100.00
+kept as v5	cluster of 6	3	0	4	100.00
+kept as v5	cluster of 9	1	0	0	-
+mixed	cluster of 2	102	8	470	98.33
+mixed	cluster of 3	22	0	56	100.00
+mixed	cluster of 4	7	0	27	100.00
+mixed	cluster of 5	6	0	8	100.00
+mixed	cluster of 6	8	0	13	100.00
+mixed	cluster of 7	1	0	0	-
+mixed	cluster of 8	1	0	0	-
+ALL corrected: reads v5 2275, v6 85150, % v6 97.40
+ALL kept as v5: reads v5 1612, v6 2832, % v6 63.73
+ALL mixed: reads v5 8, v6 574, % v6 98.63
+
+1-bp homopolymer differences by run length in v6, against control runs of that length on which v5 and v6 agree
+decision	type	v6 run	sites	reads=v5 length	reads=v6 length	% v5-type	control: % of reads one base off the same way (true run = v6 length)	control reads
+corrected	INS	4	145	16	1251	1.26	0.00	1652
+corrected	INS	5	354	11	2777	0.39	0.00	1625
+corrected	INS	6	633	7	4786	0.15	0.00	1761
+corrected	INS	7	796	6	5785	0.10	0.00	1819
+corrected	INS	8	926	18	6849	0.26	0.11	1856
+corrected	INS	9	961	28	6656	0.42	0.17	1765
+corrected	INS	10	1077	73	6881	1.05	0.61	1801
+corrected	INS	11	1005	100	5534	1.77	0.94	1597
+corrected	INS	12	2052	182	10517	1.70	1.84	1433
+corrected	INS	13	1950	230	8565	2.62	1.95	1093
+corrected	INS	14	1986	218	6869	3.08	4.08	947
+corrected	INS	15	2034	233	5392	4.14	3.31	693
+corrected	INS	16	1837	228	3628	5.91	6.09	579
+corrected	INS	17	1525	199	2253	8.12	7.89	328
+corrected	INS	18	1232	158	1198	11.65	8.12	243
+corrected	INS	19	881	79	578	12.02	10.99	201
+corrected	INS	20	604	44	253	14.81	12.00	133
+corrected	INS	21	376	20	86	18.87	18.18	86
+corrected	INS	22	269	17	54	23.94	16.22	38
+corrected	INS	23	241	4	22	15.38	20.00	11
+corrected	INS	24	164	1	6	14.29	20.00	5
+kept as v5	DEL	4	4	28	5	84.85	0.00	1652
+kept as v5	DEL	5	1	2	0	100.00	0.00	1625
+kept as v5	DEL	6	2	8	9	47.06	0.00	1761
+kept as v5	DEL	7	1	0	7	0.00	0.11	1819
+kept as v5	DEL	8	3	8	7	53.33	0.16	1856
+kept as v5	DEL	9	8	27	23	54.00	0.23	1765
+kept as v5	DEL	10	3	0	23	0.00	0.34	1801
+kept as v5	DEL	11	5	12	21	36.36	0.13	1597
+kept as v5	DEL	12	4	4	8	33.33	1.49	1433
+kept as v5	DEL	13	3	0	5	0.00	1.49	1093
+kept as v5	DEL	14	12	6	20	23.08	1.65	947
+kept as v5	DEL	15	9	3	15	16.67	4.17	693
+kept as v5	DEL	16	13	2	21	8.70	3.85	579
+kept as v5	DEL	17	12	1	7	12.50	3.63	328
+kept as v5	DEL	18	23	0	13	0.00	4.02	243
+kept as v5	DEL	19	25	1	11	8.33	5.56	201
+kept as v5	DEL	20	23	0	5	0.00	6.78	133
+kept as v5	DEL	21	34	0	2	0.00	12.50	86
+kept as v5	DEL	22	38	1	6	14.29	3.12	38
+kept as v5	DEL	23	44	0	1	0.00	11.11	11
+kept as v5	DEL	24	33	0	2	0.00	0.00	5
+kept as v5	INS	4	1	7	0	100.00	0.00	1652
+kept as v5	INS	10	1	0	1	0.00	0.61	1801
+kept as v5	INS	14	2	0	1	0.00	4.08	947
+kept as v5	INS	15	1	0	2	0.00	3.31	693
+kept as v5	INS	18	1	0	1	0.00	8.12	243
+
+===== IBRC: 27.9 M reads, 2.79 Gb (6.5x)
+decision	class	sites (unique probes)	reads with v5 haplotype	reads with v6 haplotype	% v6
+corrected	INS 1 bp, hp2-3	207	13	529	97.60
+corrected	INS 1 bp, hp>=4	21415	1693	24383	93.51
+corrected	INS 1 bp, non-repetitive	264	36	584	94.19
+corrected	INS 2-49 bp, non-repetitive	111	8	110	93.22
+corrected	INS 2-49 bp, tandem>=3	6444	268	923	77.50
+corrected	SNV organelle-like	13	11	46	80.70
+corrected	cluster of 2	497	2	157	98.74
+corrected	cluster of 3	30	0	10	100.00
+corrected	cluster of 4	5	0	2	100.00
+corrected	cluster of 5	4	0	0	-
+corrected	cluster of 6	1	0	0	-
+kept as v5	DEL 1 bp, hp2-3	21	17	41	70.69
+kept as v5	DEL 1 bp, hp>=4	569	42	77	64.71
+kept as v5	DEL 1 bp, non-repetitive	4	6	7	53.85
+kept as v5	DEL 2-49 bp, tandem1-2	65	11	164	93.71
+kept as v5	DEL 2-49 bp, tandem>=3	594	17	76	81.72
+kept as v5	DEL >=50 bp	3	1	3	75.00
+kept as v5	INS 1 bp, hp2-3	2	8	0	0.00
+kept as v5	INS 1 bp, hp>=4	6	0	2	100.00
+kept as v5	INS 2-49 bp, non-repetitive	2	0	1	100.00
+kept as v5	INS 2-49 bp, tandem1-2	34	11	26	70.27
+kept as v5	INS 2-49 bp, tandem>=3	2	3	1	25.00
+kept as v5	INS >=50 bp	7	0	0	-
+kept as v5	SNV organelle-like	1	0	2	100.00
+kept as v5	SNV other	270	359	399	52.64
+kept as v5	cluster of 2	111	7	125	94.70
+kept as v5	cluster of 3	44	5	48	90.57
+kept as v5	cluster of 4	28	0	24	100.00
+kept as v5	cluster of 5	5	0	4	100.00
+kept as v5	cluster of 6	3	0	0	-
+kept as v5	cluster of 9	1	0	0	-
+mixed	cluster of 2	102	2	164	98.80
+mixed	cluster of 3	22	0	20	100.00
+mixed	cluster of 4	7	0	13	100.00
+mixed	cluster of 5	6	0	4	100.00
+mixed	cluster of 6	8	0	6	100.00
+mixed	cluster of 7	1	0	0	-
+mixed	cluster of 8	1	0	0	-
+ALL corrected: reads v5 2031, v6 26744, % v6 92.94
+ALL kept as v5: reads v5 487, v6 1000, % v6 67.25
+ALL mixed: reads v5 2, v6 207, % v6 99.04
+
+1-bp homopolymer differences by run length in v6, against control runs of that length on which v5 and v6 agree
+decision	type	v6 run	sites	reads=v5 length	reads=v6 length	% v5-type	control: % of reads one base off the same way (true run = v6 length)	control reads
+corrected	INS	4	145	4	385	1.03	0.00	539
+corrected	INS	5	354	2	834	0.24	0.21	467
+corrected	INS	6	633	5	1497	0.33	0.00	520
+corrected	INS	7	796	1	1739	0.06	0.00	569
+corrected	INS	8	926	7	1922	0.36	0.00	499
+corrected	INS	9	961	16	1982	0.80	0.00	563
+corrected	INS	10	1077	36	2074	1.71	2.39	508
+corrected	INS	11	1005	62	1820	3.29	2.73	489
+corrected	INS	12	2052	152	3461	4.21	4.37	466
+corrected	INS	13	1950	171	2746	5.86	6.81	380
+corrected	INS	14	1986	216	2145	9.15	8.73	285
+corrected	INS	15	2034	251	1658	13.15	10.90	238
+corrected	INS	16	1837	248	1138	17.89	16.75	210
+corrected	INS	17	1525	194	656	22.82	28.35	132
+corrected	INS	18	1232	153	388	28.28	27.84	109
+corrected	INS	19	881	82	175	31.91	24.69	89
+corrected	INS	20	604	49	94	34.27	30.77	57
+corrected	INS	21	376	23	28	45.10	41.38	32
+corrected	INS	22	269	10	15	40.00	28.00	29
+corrected	INS	23	241	10	7	58.82	16.67	15
+corrected	INS	24	164	3	2	60.00	20.00	5
+kept as v5	DEL	4	4	4	6	40.00	0.00	539
+kept as v5	DEL	5	1	2	0	100.00	0.00	467
+kept as v5	DEL	6	2	1	4	20.00	0.00	520
+kept as v5	DEL	7	1	0	1	0.00	0.00	569
+kept as v5	DEL	8	3	4	1	80.00	0.00	499
+kept as v5	DEL	9	8	6	11	35.29	0.18	563
+kept as v5	DEL	10	3	1	4	20.00	1.01	508
+kept as v5	DEL	11	5	5	1	83.33	2.73	489
+kept as v5	DEL	12	4	2	3	40.00	1.79	466
+kept as v5	DEL	13	3	0	4	0.00	3.66	380
+kept as v5	DEL	14	12	3	6	33.33	3.83	285
+kept as v5	DEL	15	9	3	4	42.86	12.56	238
+kept as v5	DEL	16	13	0	2	0.00	10.67	210
+kept as v5	DEL	17	12	0	1	0.00	5.21	132
+kept as v5	DEL	18	23	0	3	0.00	14.63	109
+kept as v5	DEL	19	25	3	0	100.00	11.59	89
+kept as v5	DEL	20	23	0	6	0.00	12.20	57
+kept as v5	DEL	21	34	3	1	75.00	15.00	32
+kept as v5	DEL	22	38	0	1	0.00	18.18	29
+kept as v5	DEL	23	44	1	4	20.00	23.08	15
+kept as v5	DEL	24	33	0	1	0.00	0.00	5
+kept as v5	INS	4	1	5	0	100.00	0.00	539
+kept as v5	INS	10	1	0	1	0.00	2.39	508
+kept as v5	INS	14	2	0	1	0.00	8.73	285
+
+===== JCVI: 35.0 M reads, 3.54 Gb (8.2x)
+decision	class	sites (unique probes)	reads with v5 haplotype	reads with v6 haplotype	% v6
+corrected	INS 1 bp, hp2-3	207	18	740	97.63
+corrected	INS 1 bp, hp>=4	21415	1925	36614	95.01
+corrected	INS 1 bp, non-repetitive	264	55	798	93.55
+corrected	INS 2-49 bp, non-repetitive	111	10	204	95.33
+corrected	INS 2-49 bp, tandem>=3	6444	280	1359	82.92
+corrected	SNV organelle-like	13	19	60	75.95
+corrected	cluster of 2	497	2	338	99.41
+corrected	cluster of 3	30	0	34	100.00
+corrected	cluster of 4	5	0	7	100.00
+corrected	cluster of 5	4	0	1	100.00
+corrected	cluster of 6	1	0	0	-
+kept as v5	DEL 1 bp, hp2-3	21	20	56	73.68
+kept as v5	DEL 1 bp, hp>=4	569	67	103	60.59
+kept as v5	DEL 1 bp, non-repetitive	4	3	7	70.00
+kept as v5	DEL 2-49 bp, tandem1-2	65	14	206	93.64
+kept as v5	DEL 2-49 bp, tandem>=3	594	24	92	79.31
+kept as v5	DEL >=50 bp	3	0	6	100.00
+kept as v5	INS 1 bp, hp2-3	2	13	0	0.00
+kept as v5	INS 1 bp, hp>=4	6	0	3	100.00
+kept as v5	INS 2-49 bp, non-repetitive	2	0	1	100.00
+kept as v5	INS 2-49 bp, tandem1-2	34	17	38	69.09
+kept as v5	INS 2-49 bp, tandem>=3	2	1	0	0.00
+kept as v5	INS >=50 bp	7	0	0	-
+kept as v5	SNV organelle-like	1	0	2	100.00
+kept as v5	SNV other	270	560	512	47.76
+kept as v5	cluster of 2	111	11	183	94.33
+kept as v5	cluster of 3	44	4	61	93.85
+kept as v5	cluster of 4	28	0	25	100.00
+kept as v5	cluster of 5	5	0	4	100.00
+kept as v5	cluster of 6	3	0	1	100.00
+kept as v5	cluster of 9	1	0	0	-
+mixed	cluster of 2	102	3	224	98.68
+mixed	cluster of 3	22	0	17	100.00
+mixed	cluster of 4	7	0	10	100.00
+mixed	cluster of 5	6	0	8	100.00
+mixed	cluster of 6	8	0	5	100.00
+mixed	cluster of 7	1	0	0	-
+mixed	cluster of 8	1	0	0	-
+ALL corrected: reads v5 2309, v6 40155, % v6 94.56
+ALL kept as v5: reads v5 734, v6 1300, % v6 63.91
+ALL mixed: reads v5 3, v6 264, % v6 98.88
+
+1-bp homopolymer differences by run length in v6, against control runs of that length on which v5 and v6 agree
+decision	type	v6 run	sites	reads=v5 length	reads=v6 length	% v5-type	control: % of reads one base off the same way (true run = v6 length)	control reads
+corrected	INS	4	145	10	526	1.87	0.00	720
+corrected	INS	5	354	9	1238	0.72	0.00	728
+corrected	INS	6	633	6	2311	0.26	0.00	788
+corrected	INS	7	796	8	2857	0.28	0.00	792
+corrected	INS	8	926	10	3356	0.30	0.00	740
+corrected	INS	9	961	14	3379	0.41	0.27	747
+corrected	INS	10	1077	63	3328	1.86	1.66	743
+corrected	INS	11	1005	95	2596	3.53	3.83	694
+corrected	INS	12	2052	260	4735	5.21	5.97	636
+corrected	INS	13	1950	249	3812	6.13	8.07	555
+corrected	INS	14	1986	243	3056	7.37	7.77	423
+corrected	INS	15	2034	289	2350	10.95	10.24	351
+corrected	INS	16	1837	247	1647	13.04	13.18	245
+corrected	INS	17	1525	177	930	15.99	12.20	174
+corrected	INS	18	1232	122	564	17.78	18.37	155
+corrected	INS	19	881	75	262	22.26	19.77	90
+corrected	INS	20	604	33	120	21.57	26.32	62
+corrected	INS	21	376	11	31	26.19	15.91	47
+corrected	INS	22	269	7	20	25.93	20.83	25
+corrected	INS	23	241	4	13	23.53	36.36	12
+corrected	INS	24	164	2	5	28.57	33.33	6
+kept as v5	DEL	4	4	10	4	71.43	0.00	720
+kept as v5	DEL	5	1	1	0	100.00	0.00	728
+kept as v5	DEL	6	2	6	2	75.00	0.00	788
+kept as v5	DEL	7	1	0	3	0.00	0.00	792
+kept as v5	DEL	8	3	8	4	66.67	0.27	740
+kept as v5	DEL	9	8	16	13	55.17	0.54	747
+kept as v5	DEL	10	3	1	5	16.67	2.46	743
+kept as v5	DEL	11	5	4	5	44.44	2.40	694
+kept as v5	DEL	12	4	3	5	37.50	2.67	636
+kept as v5	DEL	13	3	0	2	0.00	4.30	555
+kept as v5	DEL	14	12	5	8	38.46	6.12	423
+kept as v5	DEL	15	9	4	6	40.00	5.99	351
+kept as v5	DEL	16	13	0	5	0.00	11.57	245
+kept as v5	DEL	17	12	0	6	0.00	6.49	174
+kept as v5	DEL	18	23	2	8	20.00	6.25	155
+kept as v5	DEL	19	25	3	6	33.33	5.48	90
+kept as v5	DEL	20	23	1	3	25.00	10.64	62
+kept as v5	DEL	21	34	0	1	0.00	7.50	47
+kept as v5	DEL	22	38	0	3	0.00	5.00	25
+kept as v5	DEL	23	44	0	4	0.00	12.50	12
+kept as v5	DEL	24	33	0	1	0.00	0.00	6
+kept as v5	INS	4	1	5	0	100.00	0.00	720
+kept as v5	INS	10	1	0	2	0.00	1.66	743
+kept as v5	INS	18	1	0	1	0.00	18.37	155

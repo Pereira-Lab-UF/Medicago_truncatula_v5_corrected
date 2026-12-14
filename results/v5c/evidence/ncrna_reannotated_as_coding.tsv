@@ -1,0 +1,21 @@
+gene_id	description	v6_gene_ids	chr	start	end	strand	protein_length
+MtrunA17_Chr1g0164921	F-box domain-containing protein	MtA17v6_Chr1g023270	MtrunA17Chr1	14647147	14650561	-	360
+MtrunA17_Chr1g0204581	Trafficking protein particle complex subunit	MtA17v6_Chr1g074880	MtrunA17Chr1	50060603	50063269	+	115
+MtrunA17_Chr2g0287661	Uncharacterized protein	MtA17v6_Chr2g014160	MtrunA17Chr2	7630142	7635178	-	68
+MtrunA17_Chr2g0320841	Late nodulin domain-containing protein	MtA17v6_Chr2g061050	MtrunA17Chr2	42039624	42040353	-	52
+MtrunA17_Chr3g1010153	Uncharacterized protein	MtA17v6_Chr3g014270	MtrunA17Chr3	9367692	9368621	-	309
+MtrunA17_Chr3g1011650	TMV resistance protein	MtA17v6_Chr3g035510	MtrunA17Chr3	26567296	26571008	-	1001
+MtrunA17_Chr4g1016009	C2H2 zinc-finger transcription factor	MtA17v6_Chr4g022820	MtrunA17Chr4	14053975	14054706	-	243
+MtrunA17_Chr4g0042981	Uncharacterized protein	MtA17v6_Chr4g056070	MtrunA17Chr4	40190306	40190868	+	81
+MtrunA17_Chr4g0063721	G-type lectin S-receptor-like serine/threonine-protein kinase	MtA17v6_Chr8g067450	MtrunA17Chr4	55192644	55195344	-	810
+MtrunA17_Chr5g0403211	Uncharacterized protein	MtA17v6_Chr5g012400	MtrunA17Chr5	7030614	7032741	+	161
+MtrunA17_Chr5g0428781	Cyclic AMP-responsive element-binding protein	MtA17v6_Chr5g051250	MtrunA17Chr5	30399886	30402798	+	147
+MtrunA17_Chr5g1024308	Uncharacterized protein	MtA17v6_Chr5g065460	MtrunA17Chr5	38531374	38531653	+	81
+MtrunA17_Chr5g1024325	Uncharacterized protein	MtA17v6_Chr5g065740	MtrunA17Chr5	38657155	38658175	-	153
+MtrunA17_Chr6g0455231	Uncharacterized protein	MtA17v6_Chr6g008630	MtrunA17Chr6	5385794	5386920	-	108
+MtrunA17_Chr6g0477421	Uncharacterized protein	MtA17v6_Chr6g040490	MtrunA17Chr6	32201771	32203342	-	305
+MtrunA17_Chr6g0484391	NB-ARC domain-containing protein	MtA17v6_Chr6g049970	MtrunA17Chr6	38982052	38982681	+	209
+MtrunA17_Chr7g0215931	Late nodulin domain-containing protein	MtA17v6_Chr7g002990	MtrunA17Chr7	1872925	1873375	+	59
+MtrunA17_Chr7g0230941	Chlorophyll A-B binding protein domain-containing protein	MtA17v6_Chr7g025730	MtrunA17Chr7	20471809	20473579	-	110
+MtrunA17_Chr7g0249851	Uncharacterized protein	MtA17v6_Chr7g052840	MtrunA17Chr7	37553452	37554298	+	140
+MtrunA17_Chr8g0376281	Uncharacterized protein	MtA17v6_Chr4g069370	MtrunA17Chr8	37893212	37895550	-	107

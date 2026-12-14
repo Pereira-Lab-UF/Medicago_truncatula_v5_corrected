@@ -1,0 +1,17 @@
+read_set	reads_in_files_with_junction_probes	fold	junction	probes_41bp_reads	probes_61bp_reads	flank_left_reads	flank_right_reads
+HM101	29663436	10.4	v5 Chr4:46,925,617 (v5 arrangement)	0	0	8	0
+HM101	29663436	10.4	v5 Chr8:37,031,548 (v5 arrangement)	43	58	9	4
+HM101	29663436	10.4	v6 chr4:52,279,218 (v6 arrangement)	0	0	6	4
+HM101	29663436	10.4	v6 chr8:44,346,387 (v6 arrangement)	0	0	9	0
+EMS	66005546	15.4	v5 Chr4:46,925,617 (v5 arrangement)	42	45	7	7
+EMS	66005546	15.4	v5 Chr8:37,031,548 (v5 arrangement)	34	38	6	14
+EMS	66005546	15.4	v6 chr4:52,279,218 (v6 arrangement)	0	0	7	16
+EMS	66005546	15.4	v6 chr8:44,346,387 (v6 arrangement)	0	0	8	7
+IBRC	27865772	6.5	v5 Chr4:46,925,617 (v5 arrangement)	9	10	2	10
+IBRC	27865772	6.5	v5 Chr8:37,031,548 (v5 arrangement)	2	2	5	3
+IBRC	27865772	6.5	v6 chr4:52,279,218 (v6 arrangement)	0	0	2	3
+IBRC	27865772	6.5	v6 chr8:44,346,387 (v6 arrangement)	0	0	5	10
+JCVI	35000000	8.2	v5 Chr4:46,925,617 (v5 arrangement)	36	43	2	3
+JCVI	35000000	8.2	v5 Chr8:37,031,548 (v5 arrangement)	46	59	10	8
+JCVI	35000000	8.2	v6 chr4:52,279,218 (v6 arrangement)	0	0	2	8
+JCVI	35000000	8.2	v6 chr8:44,346,387 (v6 arrangement)	0	0	10	3

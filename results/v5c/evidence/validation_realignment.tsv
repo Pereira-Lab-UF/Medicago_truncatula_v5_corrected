@@ -1,0 +1,16 @@
+difference_class	v6_vs_original_v5	v6_vs_v5c
+SNV elsewhere	5661	5645
+SNV in organelle-derived copy	845	18
+deletion in v6, 1-49 bp	2012	2026
+deletion in v6, >= 50 bp	43	45
+insertion in v6, 1-49 bp	37408	482
+insertion in v6, >= 50 bp	134	136
+total	46103	8352
+
+# v6-vs-v5c differences mapped back to v5 coordinates: do they match a v6-vs-v5 difference (within 60 bp)?
+# 'not matched' ones lie either outside the strict blocks of the original alignment (sequence that only
+# became alignable at < 0.1 % divergence after correction) or inside them (alignment path changed)
+type	matches_original	not_matched_outside_original_strict_blocks	not_matched_inside_original_strict_blocks
+DEL	2046	23	2
+INS	584	28	6
+SNV	5630	15	18

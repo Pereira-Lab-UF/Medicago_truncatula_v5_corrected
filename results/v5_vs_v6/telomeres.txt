@@ -1,0 +1,34 @@
+== MtrunA17r5.0-20161119-ANR.genome.fasta
+MtrunA17Chr1	start	largest_array=11356 bp	distance_from_end=12 bp
+MtrunA17Chr1	end	largest_array=9488 bp	distance_from_end=0 bp
+MtrunA17Chr2	start	largest_array=8191 bp	distance_from_end=648 bp
+MtrunA17Chr2	end	largest_array=6764 bp	distance_from_end=1639 bp
+MtrunA17Chr3	start	largest_array=6330 bp	distance_from_end=21 bp
+MtrunA17Chr3	end	largest_array=4930 bp	distance_from_end=1985 bp
+MtrunA17Chr4	start	largest_array=6763 bp	distance_from_end=2 bp
+MtrunA17Chr4	end	largest_array=9950 bp	distance_from_end=2 bp
+MtrunA17Chr5	start	largest_array=8975 bp	distance_from_end=12 bp
+MtrunA17Chr5	end	largest_array=6096 bp	distance_from_end=1471 bp
+MtrunA17Chr6	start	largest_array=12147 bp	distance_from_end=21 bp
+MtrunA17Chr6	end	largest_array=10255 bp	distance_from_end=6 bp
+MtrunA17Chr7	start	largest_array=8034 bp	distance_from_end=35 bp
+MtrunA17Chr7	end	largest_array=9530 bp	distance_from_end=10 bp
+MtrunA17Chr8	start	largest_array=7846 bp	distance_from_end=3 bp
+MtrunA17Chr8	end	largest_array=6292 bp	distance_from_end=123 bp
+== A17_T2T.v6.0.fa
+chr1	start	largest_array=670 bp	distance_from_end=37 bp
+chr1	end	largest_array=429 bp	distance_from_end=51 bp
+chr2	start	largest_array=853 bp	distance_from_end=18 bp
+chr2	end	largest_array=2710 bp	distance_from_end=14 bp
+chr3	start	largest_array=4784 bp	distance_from_end=6 bp
+chr3	end	largest_array=2685 bp	distance_from_end=112 bp
+chr4	start	largest_array=2596 bp	distance_from_end=60 bp
+chr4	end	largest_array=2294 bp	distance_from_end=15 bp
+chr5	start	largest_array=1436 bp	distance_from_end=977 bp
+chr5	end	largest_array=9148 bp	distance_from_end=10 bp
+chr6	start	largest_array=8196 bp	distance_from_end=68 bp
+chr6	end	largest_array=823 bp	distance_from_end=13 bp
+chr7	start	largest_array=6626 bp	distance_from_end=3 bp
+chr7	end	largest_array=1678 bp	distance_from_end=0 bp
+chr8	start	largest_array=1653 bp	distance_from_end=7 bp
+chr8	end	largest_array=1272 bp	distance_from_end=10 bp

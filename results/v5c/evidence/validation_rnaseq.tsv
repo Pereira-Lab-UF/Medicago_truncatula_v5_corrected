@@ -1,0 +1,33 @@
+# mapping and assignment (percent of 3 M read pairs), organelle read pairs (primary, and MAPQ >= 10)
+sample	genome	pairs	mapped_pct	mapq10_pct	assigned_pct	no_feature_pct	ambiguous_pct	low_mapq_pct	chloroplast_pairs	chloroplast_mapq10	mito_pairs	mito_mapq10
+root_0h_r1	v5	3000000	99.56	95.31	84.47	10.84	0.36	3.94	85	0	971	768
+root_0h_r1	v5c	3000000	99.56	95.43	85.02	10.47	0.31	3.82	88	0	954	734
+root_0h_r2	v5	3000000	99.53	96.93	86.1	10.77	0.38	2.33	102	0	1080	851
+root_0h_r2	v5c	3000000	99.53	97.04	86.69	10.37	0.31	2.22	77	0	1051	825
+root_0h_r3	v5	3000000	99.44	96.42	86.49	9.91	0.37	2.74	179	0	1557	1234
+root_0h_r3	v5c	3000000	99.44	96.53	86.98	9.6	0.3	2.62	185	0	1553	1226
+root_48h_r1	v5	3000000	99.14	97.01	87.29	9.72	0.32	1.86	191	1	618	487
+root_48h_r1	v5c	3000000	99.14	97.12	87.79	9.38	0.27	1.76	178	1	629	488
+root_48h_r2	v5	3000000	99.37	97.21	86.79	10.39	0.34	1.92	169	1	690	584
+root_48h_r2	v5c	3000000	99.37	97.31	87.37	9.97	0.27	1.81	173	1	694	566
+root_48h_r3	v5	3000000	98.66	96.36	86.8	9.6	0.31	2.0	291	4	573	460
+root_48h_r3	v5c	3000000	98.66	96.46	87.26	9.29	0.26	1.9	270	3	583	464
+shoot_48h_r1	v5	3000000	98.94	95.76	92.09	2.18	1.77	2.92	1745	0	245	168
+shoot_48h_r1	v5c	3000000	98.94	95.88	92.56	2.0	1.59	2.81	1667	0	254	179
+
+# mean over samples
+genome	mapped_pct	mapq10_pct	assigned_pct	no_feature_pct	ambiguous_pct	low_mapq_pct	chloroplast_pairs	chloroplast_mapq10	mito_pairs	mito_mapq10
+v5	99.23	96.43	87.15	9.06	0.55	2.53	394.57	0.86	819.14	650.29
+v5c	99.23	96.54	87.67	8.73	0.47	2.42	376.86	0.71	816.86	640.29
+
+# per-gene counts, root samples, v5c vs r1.9 collapsed to v5c IDs (expressed: mean CPM >= 1 on either)
+group	genes	median_log2_ratio	frac_gt_1_5x	frac_gt_2x
+isoforms added	7252	-0.0066	0.0023	0.0011
+merged split gene	350	0.0122	0.0086	0.0057
+model replaced	23	-0.0072	0.087	0.0435
+other change	587	-0.0058	0.0034	0.0034
+unchanged gene model	8201	-0.0072	0.0015	0.0011
+
+# pearson r of log2(CPM+1), expressed genes	0.9965
+# new genes (from v6): 720; expressed (mean CPM >= 1) 35; share of assigned root reads 0.113%
+# DE root 48h vs 0h (padj<0.05, |log2FC|>=1): v5 (r1.9 collapsed) 1002, v5c 998, shared 985, Jaccard 0.970, log2FC r (shared) 0.9998

@@ -1,0 +1,61 @@
+idx	gene_id	my_tf	my_category	note
+1	MtrunA17_Chr1g0156531	no	unknown	zf-GRF only, no homologs
+2	MtrunA17_Chr1g0156641	no	unknown	no domain; no bZIP
+3	MtrunA17_Chr1g0161141	no	other	TolB-like beta-propeller (At4g01870 58%)
+4	MtrunA17_Chr1g0168021	no	unknown	zf-GRF only
+5	MtrunA17_Chr1g0172501	no	RNA	PRP4 U4/U6 snRNP WD40
+6	MtrunA17_Chr1g0172971	no	other	TRM22-like weak; no FAR1 domain
+7	MtrunA17_Chr1g0178871	no	transcription-related	TAF12 (TFIID)
+8	MtrunA17_Chr1g0183051	no	ubiquitin	WDS/WDR26 (CTLH E3 complex) LisH-CTLH-WD40
+9	MtrunA17_Chr1g0189231	no	other	inositol 5-phosphatase 15 with WD40
+10	MtrunA17_Chr1g0190511	no	transposon	MuDR/MUG3 transposase + SWIM
+11	MtrunA17_Chr1g0206031	no	ubiquitin	RBR E3 (RING-IBR)
+12	MtrunA17_Chr1g0212081	no	ubiquitin	CIP8 RING E3
+13	MtrunA17_Chr1g0213341	no	other	TONNEAU1b (LisH)
+14	MtrunA17_Chr2g0290321	no	transcription-related	ADA2b SAGA coactivator (ZZ+SANT+SWIRM)
+15	MtrunA17_Chr2g0295251	no	transcription-related	TOPLESS-related co-repressor
+16	MtrunA17_Chr2g0296641	no	other	WD40 (DCAF4-like/katanin p80 PANTHER)
+17	MtrunA17_Chr2g0301761	no	ubiquitin	RBR E3
+18	MtrunA17_Chr2g0301871	no	ubiquitin	ATL4 RING-H2
+19	MtrunA17_Chr2g0306441	no	transposon	DDI1-like with retrotransposon gag + zinc knuckles
+20	MtrunA17_Chr2g0308971	no	ubiquitin	RING E3 (zinc-ribbon + RING)
+21	MtrunA17_Chr2g0311981	no	ubiquitin	BOI-related E3
+22	MtrunA17_Chr2g0317671	no	ubiquitin	ATL19-like RING-H2
+23	MtrunA17_Chr2g0322241	no	other	strictosidine synthase-like 3 (not WD40)
+24	MtrunA17_Chr2g0327791	no	ubiquitin	ATL80-like RING-H2
+25	MtrunA17_Chr2g0333591	no	ubiquitin	BRIZ2 (BRAP2 RING ZnF UBP)
+26	MtrunA17_Chr2g0333901	no	transposon	no domains; weak retrotransposon Pol hits
+27	MtrunA17_Chr3g0080991	no	transcription-related	SPT6 elongation factor (+zinc knuckles)
+28	MtrunA17_Chr3g0090321	no	ubiquitin	F-box/WD40
+29	MtrunA17_Chr3g0104031	no	histone	histone H4 100%
+30	MtrunA17_Chr3g0110331	no	ubiquitin	ARI7 RBR E3
+31	MtrunA17_Chr3g0126721	no	TF-family-noDBD	CCT-only CMF (CCT101-like, full length); debatable (CCT is an NF-Y-associated DNA-binding module)
+32	MtrunA17_Chr3g0126931	no	ubiquitin	ATL65 RING-H2
+33	MtrunA17_Chr3g0131661	no	other	MHF1/CENP-S histone fold (DNA repair/centromere)
+34	MtrunA17_Chr3g0132491	no	ubiquitin	ATL11 RING-H2
+35	MtrunA17_Chr4g0028121	no	ubiquitin	RZFP34 CHY-RING E3
+36	MtrunA17_Chr4g0030951	no	histone	histone H2B.1 (worked example)
+37	MtrunA17_Chr4g0031031	no	histone	histone H2A
+38	MtrunA17_Chr4g0034371	no	ubiquitin	ARI1 RBR E3
+39	MtrunA17_Chr4g0038201	no	ubiquitin	ARI8-like RBR E3
+40	MtrunA17_Chr4g0041431	no	other	TIR-NB-ARC-LRR resistance protein
+41	MtrunA17_Chr4g0046301	no	histone	histone H3.2
+42	MtrunA17_Chr4g0052671	no	ubiquitin	ATL73 RING-H2
+43	MtrunA17_Chr4g0064091	no	ubiquitin	BRIZ1
+44	MtrunA17_Chr4g0065661	no	ubiquitin	LUL3 RING E3
+45	MtrunA17_Chr4g0073141	no	ubiquitin	ATL13 RING-H2
+46	MtrunA17_Chr4g0075141	no	histone	divergent histone H2B (36-39% to H2B)
+47	MtrunA17_Chr4g0075341	no	transcription-related	SUVR5 histone methyltransferase N-terminal ZF fragment (6% of SUVR5)
+48	MtrunA17_Chr5g0411081	no	ubiquitin	ATL52 RING-H2
+49	MtrunA17_Chr5g0423581	no	unknown	zf-GRF only
+50	MtrunA17_Chr5g0445561	no	ubiquitin	GOLIATH-like PA-RING
+51	MtrunA17_Chr5g0448301	no	transcription-related	JmjC lysine demethylase (JMJ26/29-like)
+52	MtrunA17_Chr6g0486651	no	ubiquitin	ATL12/ATL42 RING-H2
+53	MtrunA17_Chr7g0236491	no	transcription-related	EAF1 (NuA4; HSA+SANT)
+54	MtrunA17_Chr7g0252661	no	transcription-related	LWD1 clock WD40 co-regulator (91% id)
+55	MtrunA17_Chr7g0260021	no	RNA	WDR4 tRNA m7G methyltransferase subunit
+56	MtrunA17_Chr7g0274741	no	ubiquitin	ATL6-like RING-H2
+57	MtrunA17_Chr8g0366561	no	ubiquitin	ATL53-like RING-H2
+58	MtrunA17_Chr8g0373341	no	ubiquitin	tubby-like F-box protein 2 (iTAK TF family; PlantTFDB non-TF)
+59	MtrunA17_Chr8g0381731	no	ubiquitin	RING E3
+60	MtrunA17_Chr8g0392731	no	other	AIP1 actin-interacting WD40

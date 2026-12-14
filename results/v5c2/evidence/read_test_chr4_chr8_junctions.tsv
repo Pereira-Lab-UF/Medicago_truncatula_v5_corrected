@@ -1,0 +1,27 @@
+# exact matches of junction probes in whole-genome Illumina reads of the A17 read sets of the read test
+# in_v5 / in_v6: how many of the junction probes occur in each assembly (each junction exists in one assembly only)
+read_set	reads	fold_coverage	junction	probes	probes_in_v5	probes_in_v6	matches_41bp_probes	matches_61bp_probes	largest_count_on_one_probe	probes_with_reads	left_flank_matches	right_flank_matches
+HM101	59326872	20.8	v5 Chr4:46,925,617 (junction of the v5 arrangement)	19	19	0	4	3	1	7	12	0
+HM101	59326872	20.8	v5 Chr8:37,031,548 (junction of the v5 arrangement)	19	19	0	99	130	16	19	19	9
+HM101	59326872	20.8	v6 chr4:52,279,218 (junction of the v6 arrangement)	19	0	19	0	0	0	0	10	9
+HM101	59326872	20.8	v6 chr8:44,346,387 (junction of the v6 arrangement)	19	0	19	0	0	0	0	19	0
+EMS	105711012	24.6	v5 Chr4:46,925,617 (junction of the v5 arrangement)	19	19	0	62	71	9	19	8	7
+EMS	105711012	24.6	v5 Chr8:37,031,548 (junction of the v5 arrangement)	19	19	0	75	81	12	19	14	16
+EMS	105711012	24.6	v6 chr4:52,279,218 (junction of the v6 arrangement)	19	0	19	0	0	0	0	8	18
+EMS	105711012	24.6	v6 chr8:44,346,387 (junction of the v6 arrangement)	19	0	19	0	0	0	0	15	7
+IBRC	27865772	6.5	v5 Chr4:46,925,617 (junction of the v5 arrangement)	19	19	0	9	10	2	17	2	10
+IBRC	27865772	6.5	v5 Chr8:37,031,548 (junction of the v5 arrangement)	19	19	0	2	2	1	4	5	3
+IBRC	27865772	6.5	v6 chr4:52,279,218 (junction of the v6 arrangement)	19	0	19	0	0	0	0	2	3
+IBRC	27865772	6.5	v6 chr8:44,346,387 (junction of the v6 arrangement)	19	0	19	0	0	0	0	5	10
+JCVI	85214751	20.0	v5 Chr4:46,925,617 (junction of the v5 arrangement)	19	19	0	87	106	13	19	11	6
+JCVI	85214751	20.0	v5 Chr8:37,031,548 (junction of the v5 arrangement)	19	19	0	81	102	13	19	18	21
+JCVI	85214751	20.0	v6 chr4:52,279,218 (junction of the v6 arrangement)	19	0	19	0	0	0	0	11	21
+JCVI	85214751	20.0	v6 chr8:44,346,387 (junction of the v6 arrangement)	19	0	19	0	0	0	0	18	6
+EPISYM	75000000	13.3	v5 Chr4:46,925,617 (junction of the v5 arrangement)	19	19	0	15	10	3	15	4	0
+EPISYM	75000000	13.3	v5 Chr8:37,031,548 (junction of the v5 arrangement)	19	19	0	16	9	3	12	1	1
+EPISYM	75000000	13.3	v6 chr4:52,279,218 (junction of the v6 arrangement)	19	0	19	0	0	0	0	4	1
+EPISYM	75000000	13.3	v6 chr8:44,346,387 (junction of the v6 arrangement)	19	0	19	0	0	0	0	1	0
+LZU	905000000	315.7	v5 Chr4:46,925,617 (junction of the v5 arrangement)	19	19	0	2105	2952	311	19	275	44
+LZU	905000000	315.7	v5 Chr8:37,031,548 (junction of the v5 arrangement)	19	19	0	459	464	127	19	443	170
+LZU	905000000	315.7	v6 chr4:52,279,218 (junction of the v6 arrangement)	19	0	19	0	0	0	0	268	166
+LZU	905000000	315.7	v6 chr8:44,346,387 (junction of the v6 arrangement)	19	0	19	0	0	0	0	448	44

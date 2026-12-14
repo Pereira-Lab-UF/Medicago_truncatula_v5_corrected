@@ -1,0 +1,64 @@
+alignments (primary, mapq>=0): 8402
+query total 494467734, aligned 459637489 (92.96%), unaligned 34830245
+target total 430008013, covered 428145222 (99.57%), uncovered 1862791, covered >=2x 3467837
+aligned columns 468036151, matches 462488634 (identity 98.8147%)
+SNVs 910081, insertions 153529, deletions 13471; per Mb aligned: SNV 1944.5, indel 356.8
+indel size classes: {'del_1': 8002, 'ins_1': 127433, 'ins_2-49': 22642, 'del_2-49': 3838, 'ins_>=50': 3454, 'del_>=50': 1631}
+query chr1: 64668130 bp, aligned 60566378 (93.7%), unaligned 4101752
+query chr2: 60331346 bp, aligned 54959128 (91.1%), unaligned 5372218
+query chr3: 69975685 bp, aligned 65071643 (93.0%), unaligned 4904042
+query chr4: 64976975 bp, aligned 63006363 (97.0%), unaligned 1970612
+query chr5: 58527949 bp, aligned 52525072 (89.7%), unaligned 6002877
+query chr6: 49910596 bp, aligned 46961183 (94.1%), unaligned 2949413
+query chr7: 63897308 bp, aligned 59624907 (93.3%), unaligned 4272401
+query chr8: 62179745 bp, aligned 56922815 (91.5%), unaligned 5256930
+target MtrunA17Chr0c01: 1205179 bp, covered 1205152 (100.0%), covered by >=2 query alignments 26339
+target MtrunA17Chr0c02: 597968 bp, covered 597968 (100.0%), covered by >=2 query alignments 2055
+target MtrunA17Chr0c03: 275140 bp, covered 275140 (100.0%), covered by >=2 query alignments 2775
+target MtrunA17Chr0c04: 257632 bp, covered 251986 (97.8%), covered by >=2 query alignments 4072
+target MtrunA17Chr0c05: 150389 bp, covered 150366 (100.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c06: 113505 bp, covered 113505 (100.0%), covered by >=2 query alignments 55188
+target MtrunA17Chr0c07: 103625 bp, covered 76241 (73.6%), covered by >=2 query alignments 69589
+target MtrunA17Chr0c08: 97354 bp, covered 91721 (94.2%), covered by >=2 query alignments 76186
+target MtrunA17Chr0c09: 63286 bp, covered 63254 (99.9%), covered by >=2 query alignments 0
+target MtrunA17Chr0c10: 53388 bp, covered 53388 (100.0%), covered by >=2 query alignments 667
+target MtrunA17Chr0c11: 45761 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c12: 43307 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c13: 41540 bp, covered 2829 (6.8%), covered by >=2 query alignments 0
+target MtrunA17Chr0c14: 38627 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c15: 36939 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c16: 36837 bp, covered 30153 (81.9%), covered by >=2 query alignments 20738
+target MtrunA17Chr0c17: 34091 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c18: 33035 bp, covered 33035 (100.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c19: 31600 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c20: 31121 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c21: 30237 bp, covered 17687 (58.5%), covered by >=2 query alignments 16064
+target MtrunA17Chr0c22: 28310 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c23: 27546 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c24: 26982 bp, covered 18782 (69.6%), covered by >=2 query alignments 17605
+target MtrunA17Chr0c25: 26781 bp, covered 14663 (54.8%), covered by >=2 query alignments 7728
+target MtrunA17Chr0c26: 24993 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c27: 24837 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c28: 23812 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c29: 23547 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c30: 23407 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c31: 23291 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr0c32: 22751 bp, covered 0 (0.0%), covered by >=2 query alignments 0
+target MtrunA17Chr1: 56706830 bp, covered 56639634 (99.9%), covered by >=2 query alignments 131906
+target MtrunA17Chr2: 51972579 bp, covered 51821197 (99.7%), covered by >=2 query alignments 260928
+target MtrunA17Chr3: 58931556 bp, covered 58891719 (99.9%), covered by >=2 query alignments 174043
+target MtrunA17Chr4: 64763011 bp, covered 64473825 (99.6%), covered by >=2 query alignments 222280
+target MtrunA17Chr5: 44819618 bp, covered 44696891 (99.7%), covered by >=2 query alignments 225656
+target MtrunA17Chr6: 42866092 bp, covered 42537296 (99.2%), covered by >=2 query alignments 726278
+target MtrunA17Chr7: 56236587 bp, covered 56170878 (99.9%), covered by >=2 query alignments 1083468
+target MtrunA17Chr8: 49719271 bp, covered 49587023 (99.7%), covered by >=2 query alignments 163872
+target MtrunA17CP: 124033 bp, covered 73131 (59.0%), covered by >=2 query alignments 0
+target MtrunA17MT: 271618 bp, covered 257758 (94.9%), covered by >=2 query alignments 180400
+synteny chr1: main MtrunA17Chr1 (+) 58422278 bp; on other sequences 3028809 bp; inverted relative to main 117540 bp
+synteny chr2: main MtrunA17Chr2 (+) 51961548 bp; on other sequences 3514685 bp; inverted relative to main 136250 bp
+synteny chr3: main MtrunA17Chr3 (+) 59375291 bp; on other sequences 6540281 bp; inverted relative to main 95909 bp
+synteny chr4: main MtrunA17Chr4 (+) 47354809 bp; on other sequences 16598987 bp; inverted relative to main 155247 bp
+synteny chr5: main MtrunA17Chr5 (+) 45463882 bp; on other sequences 7664585 bp; inverted relative to main 633150 bp
+synteny chr6: main MtrunA17Chr6 (+) 44229552 bp; on other sequences 3311684 bp; inverted relative to main 669897 bp
+synteny chr7: main MtrunA17Chr7 (+) 56914148 bp; on other sequences 3717574 bp; inverted relative to main 24594 bp
+synteny chr8: main MtrunA17Chr8 (+) 37581643 bp; on other sequences 19693075 bp; inverted relative to main 57277 bp

@@ -1,0 +1,26 @@
+idx	gene_id	my_view	my_class
+1	MtrunA17_Chr1g0186481	DUF3475/DUF668 PSI1-like (family level)	domain-level
+2	MtrunA17_Chr1g0192951	no domain/homolog; PANTHER compositional label only	unsupported
+3	MtrunA17_Chr1g0206971	no evidence beyond PANTHER clone label	unsupported
+4	MtrunA17_Chr2g0280531	At1g79660 homolog; 'Ephrin-A3' is a spurious TAIR/PANTHER label	unsupported
+5	MtrunA17_Chr2g0288311	no evidence	unsupported
+6	MtrunA17_Chr2g0294831	DUF761-motif/DUF4378 protein	domain-level
+7	MtrunA17_Chr2g0295961	TSPO translocator protein homolog	supported
+8	MtrunA17_Chr2g0323921	SCAMP	supported
+9	MtrunA17_Chr3g0126671	no domain; TAIR 'LOW protein' label	unsupported
+10	MtrunA17_Chr4g0004401	no domain; PANTHER 'stress induced' label	unsupported
+11	MtrunA17_Chr4g0037681	DUF protein, At3g19900-like uncharacterized	domain-level
+12	MtrunA17_Chr4g0042771	At1g26650 homolog; 'Son of sevenless' label spurious (no RasGEF)	unsupported
+13	MtrunA17_Chr4g0053641	PsbR-like (PSII 10 kDa) partial	supported
+14	MtrunA17_Chr4g0056071	NFD6/NOXY2-like	supported
+15	MtrunA17_Chr4g0056841	MFS sucrose-transporter-like fragment	supported
+16	MtrunA17_Chr4g0065271	no homeodomain; PANTHER label only	unsupported
+17	MtrunA17_Chr5g0393861	At3g19660-like uncharacterized	unsupported
+18	MtrunA17_Chr5g0437711	72-aa fragment of IMK3 LRR-RLK	domain-level
+19	MtrunA17_Chr7g0215031	no EF-hand; PANTHER calcium-binding label only	unsupported
+20	MtrunA17_Chr7g0234391	NOI/RIN4-like (AvrRpt-cleavage domain)	supported
+21	MtrunA17_Chr7g0268281	48-aa fragment of importin SAD2	domain-level
+22	MtrunA17_Chr8g0365281	no peptidase domain; PANTHER ULP4 label only	unsupported
+23	MtrunA17_Chr8g0373661	HRGP-like, compositional	unsupported
+24	MtrunA17_Chr8g0385511	NFU-like (At 50% over 82%) moderate	supported
+25	MtrunA17_Chr8g0390541	TAIR 'LOW protein' helicase-like label, no domain	unsupported

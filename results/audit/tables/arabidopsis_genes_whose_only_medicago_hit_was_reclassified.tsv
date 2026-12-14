@@ -1,0 +1,52 @@
+ath_gene	ath_desc	best_r19	r19_class	pid	ath_cov	n_r19_hits
+At1g47695	F-box/RNI/FBD-like domain protein	MtrunA17_Chr5g0425831	gene_fragment	57.5	0.63	1
+At1g47702	Putative F-box protein At1g47702	MtrunA17_Chr5g0425831	gene_fragment	57.5	0.63	1
+MDF20.1	Transmembrane protein	MtrunA17_Chr5g0445481	gene_fragment	53.2	0.97	2
+At1g27220	Paired amphipathic helix repeat-containing protein	MtrunA17_Chr1g0206771	gene_fragment	39.6	0.53	1
+At3g61660	Uncharacterized protein	MtrunA17_Chr7g0275481	gene_fragment	31.4	0.73	2
+AtMg00370	Uncharacterized mitochondrial protein AtMg00370	MtrunA17_Chr1g0208331	pseudogene	58.9	0.94	3
+At3g29794	Zinc finger MYM-type-like protein	MtrunA17_Chr3g0144611	pseudogene	54.5	0.73	1
+At5g35475	General transcription factor 2-related zinc finger protein	MtrunA17_Chr3g0144611	pseudogene	35.4	0.84	1
+At1g21722	Transmembrane protein	MtrunA17_Chr3g0124741	pseudogene	34.1	0.94	1
+At5g28950	Nuclease	MtrunA17_Chr1g0207391	transposable_element	72.4	0.66	5
+At1g79740	HAT transposon superfamily	MtrunA17_Chr3g0126261	transposable_element	70.2	0.86	5
+At5g12010	Nuclease	MtrunA17_Chr1g0150771	transposable_element	69.2	0.91	2
+At2g44870	Replicase polyprotein 1ab protein	MtrunA17_Chr4g0015181	transposable_element	62.9	0.81	1
+MJC20.8	Nuclease	MtrunA17_Chr6g0478531	transposable_element	61.8	0.94	5
+At4g29780	Nuclease	MtrunA17_Chr1g0150771	transposable_element	61.4	0.8	2
+At5g35695	Nuclease HARBI1-like protein	MtrunA17_Chr1g0207391	transposable_element	60.5	0.87	5
+At4g20325	Ribonuclease H2 subunit B	MtrunA17_Chr3g0139161	transposable_element	57.1	0.98	2
+AtMg01250	Uncharacterized mitochondrial protein AtMg01250	MtrunA17_Chr2g0306281	transposable_element	55.2	0.55	5
+RNH1C	ribonuclease H	MtrunA17_Chr2g0329701	transposable_element	53.9	0.81	3
+AtMg00860	Uncharacterized mitochondrial protein AtMg00860	MtrunA17_Chr4g0041691	transposable_element	53.7	0.78	5
+PETs	Polyprotein of EF-Ts, chloroplastic	MtrunA17_Chr6g0486531	transposable_element	53.5	0.99	1
+AtMg00240	Uncharacterized mitochondrial protein AtMg00240	MtrunA17_Chr6g0480691	transposable_element	52.4	0.74	5
+At3g01410	ribonuclease H	MtrunA17_Chr2g0329701	transposable_element	50.7	0.97	3
+RE1	Retrovirus-related Pol polyprotein from transposon RE1	MtrunA17_Chr2g0279231	transposable_element	47.9	0.66	5
+AtMg00820	Uncharacterized mitochondrial protein AtMg00820	MtrunA17_Chr1g0213431	transposable_element	47.9	0.78	5
+AtMg00810	Uncharacterized mitochondrial protein AtMg00810	MtrunA17_Chr6g0480691	transposable_element	47.6	0.94	5
+RE2	Retrovirus-related Pol polyprotein from transposon RE2	MtrunA17_Chr2g0279231	transposable_element	46.9	0.68	5
+AtMg00710	Uncharacterized mitochondrial protein AtMg00710	MtrunA17_Chr3g0107231	transposable_element	46.8	0.64	5
+AtMg00310	Uncharacterized mitochondrial protein AtMg00310	MtrunA17_Chr3g0079991	transposable_element	42.0	0.93	5
+At1g72275	LOW protein: nuclease-like protein	MtrunA17_Chr4g0064951	transposable_element	41.7	0.92	2
+At3g30525	Nuclease	MtrunA17_Chr1g0190171	transposable_element	41.0	0.92	5
+At5g28730	Nuclease	MtrunA17_Chr1g0182341	transposable_element	40.4	0.62	5
+At3g23910	Reverse transcriptase-like protein	MtrunA17_Chr3g0121521	transposable_element	40.2	0.94	2
+At3g24255	RNA-directed DNA polymerase (Reverse transcriptase)-related 	MtrunA17_Chr3g0121521	transposable_element	38.5	0.94	5
+At1g43722	Nuclease	MtrunA17_Chr1g0190171	transposable_element	38.3	0.92	5
+AtMg00300	Uncharacterized mitochondrial protein AtMg00300	MtrunA17_Chr8g0373071	transposable_element	38.0	0.52	1
+At1g48720	Copia-like polyprotein/retrotransposon	MtrunA17_Chr3g0144121	transposable_element	35.2	0.94	1
+At3g22935	Uncharacterized protein	MtrunA17_Chr4g0031251	transposable_element	34.0	0.61	1
+At4g10613	RNA-directed DNA polymerase (Reverse transcriptase)-related 	MtrunA17_Chr5g0430981	transposable_element	33.9	0.82	1
+At4g29090	Ribonuclease H-like superfamily protein	MtrunA17_Chr3g0079991	transposable_element	33.6	0.52	1
+At1g65750	Putative ribonuclease H protein At1g65750	MtrunA17_Chr3g0131371	transposable_element	32.7	0.55	1
+MGH6.16	HAT transposon superfamily protein	MtrunA17_Chr3g0112101	transposable_element	31.9	0.87	2
+At5g42905	ribonuclease H	MtrunA17_Chr2g0302231	transposable_element	31.9	0.55	1
+MGH6.14	HAT transposon superfamily protein	MtrunA17_Chr3g0112101	transposable_element	31.8	0.78	1
+At3g31402	General transcription factor 2-related zinc finger protein	MtrunA17_Chr8g0388951	transposable_element	31.6	0.53	1
+MGN6.1	Transmembrane protein	MtrunA17_Chr5g0418501	transposable_element	31.6	0.81	1
+At4g09775	Non-LTR retroelement reverse transcriptase	MtrunA17_Chr1g0162501	transposable_element	31.2	1.0	1
+At4g04650	RNA-directed DNA polymerase (Reverse transcriptase)-related 	MtrunA17_Chr4g0006871	transposable_element	30.4	0.77	1
+At1g27870	Polynucleotidyl transferase, ribonuclease H-like superfamily	MtrunA17_Chr1g0162501	transposable_element	30.3	0.65	1
+At2g13980	Polynucleotidyl transferase, ribonuclease H-like superfamily	MtrunA17_Chr1g0162501	transposable_element	30.3	0.94	4
+At5g15685	Mutator transposase MUDRA protein	MtrunA17_Chr8g0338961	transposable_element	30.0	0.51	1

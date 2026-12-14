@@ -1,0 +1,74 @@
+# Assembly name:  MtrunA17r5.0-ANR
+# Organism name:  Medicago truncatula (barrel medic)
+# Infraspecific name:  cultivar=Jemalong A17
+# Taxid:          3880
+# BioSample:      SAMN08400029
+# BioProject:     PRJNA431767
+# Submitter:      INRA/CNRS
+# Date:           2018-09-12
+# Assembly type:  haploid
+# Release type:   major
+# Assembly level: Chromosome
+# Genome representation: full
+# WGS project:    PSQE01
+# Assembly method: CANU v. 1.3; PBcR v. wqs-8.3rc1; FALCON v. 0.7
+# Expected final version: no
+# Genome coverage: 109.0x
+# RefSeq category: Reference Genome
+# GenBank assembly accession: GCA_003473485.2
+# RefSeq assembly accession: GCF_003473485.1
+# RefSeq assembly and GenBank assemblies identical: no
+#
+## Assembly-Units:
+## GenBank Unit Accession	RefSeq Unit Accession	Assembly-Unit name
+## GCA_003473505.2	GCF_003473505.1	Primary Assembly
+## 	GCF_016905045.1	non-nuclear
+#
+# Ordered by chromosome/plasmid; the chromosomes/plasmids are followed by
+# unlocalized scaffolds.
+# Unplaced scaffolds are listed at the end.
+# RefSeq is equal or derived from GenBank object.
+#
+# Sequence-Name	Sequence-Role	Assigned-Molecule	Assigned-Molecule-Location/Type	GenBank-Accn	Relationship	RefSeq-Accn	Assembly-Unit	Sequence-Length	UCSC-style-name
+MtrunA17Chr1	assembled-molecule	1	Chromosome	CM010648.1	=	NC_053042.1	Primary Assembly	56706830	na
+MtrunA17Chr2	assembled-molecule	2	Chromosome	CM010649.1	=	NC_053043.1	Primary Assembly	51972579	na
+MtrunA17Chr3	assembled-molecule	3	Chromosome	CM010650.1	=	NC_053044.1	Primary Assembly	58931556	na
+MtrunA17Chr4	assembled-molecule	4	Chromosome	CM010651.1	=	NC_053045.1	Primary Assembly	64763011	na
+MtrunA17Chr5	assembled-molecule	5	Chromosome	CM010652.1	=	NC_053046.1	Primary Assembly	44819618	na
+MtrunA17Chr6	assembled-molecule	6	Chromosome	CM010653.1	=	NC_053047.1	Primary Assembly	42866092	na
+MtrunA17Chr7	assembled-molecule	7	Chromosome	CM010654.1	=	NC_053048.1	Primary Assembly	56236587	na
+MtrunA17Chr8	assembled-molecule	8	Chromosome	CM010655.1	=	NC_053049.1	Primary Assembly	49719271	na
+MtrunA17Chr0c01	unplaced-scaffold	na	na	PSQE01000009.1	=	NW_024340360.1	Primary Assembly	1205179	na
+MtrunA17Chr0c02	unplaced-scaffold	na	na	PSQE01000010.1	=	NW_024340361.1	Primary Assembly	597968	na
+MtrunA17Chr0c03	unplaced-scaffold	na	na	PSQE01000011.1	=	NW_024340364.1	Primary Assembly	275140	na
+MtrunA17Chr0c04	unplaced-scaffold	na	na	PSQE01000012.1	=	NW_024340365.1	Primary Assembly	257632	na
+MtrunA17Chr0c05	unplaced-scaffold	na	na	PSQE01000013.1	=	NW_024340368.1	Primary Assembly	150389	na
+MtrunA17Chr0c06	unplaced-scaffold	na	na	PSQE01000014.1	=	NW_024340369.1	Primary Assembly	113505	na
+MtrunA17Chr0c09	unplaced-scaffold	na	na	PSQE01000015.1	=	NW_024340372.1	Primary Assembly	63286	na
+MtrunA17Chr0c10	unplaced-scaffold	na	na	PSQE01000016.1	=	NW_024340373.1	Primary Assembly	53388	na
+MtrunA17Chr0c11	unplaced-scaffold	na	na	PSQE01000017.1	=	NW_024340376.1	Primary Assembly	45761	na
+MtrunA17Chr0c12	unplaced-scaffold	na	na	PSQE01000018.1	=	NW_024340377.1	Primary Assembly	43307	na
+MtrunA17Chr0c14	unplaced-scaffold	na	na	PSQE01000019.1	=	NW_024340378.1	Primary Assembly	38627	na
+MtrunA17Chr0c15	unplaced-scaffold	na	na	PSQE01000020.1	=	NW_024340379.1	Primary Assembly	36939	na
+MtrunA17Chr0c17	unplaced-scaffold	na	na	PSQE01000021.1	=	NW_024340380.1	Primary Assembly	34091	na
+MtrunA17Chr0c18	unplaced-scaffold	na	na	PSQE01000022.1	=	NW_024340381.1	Primary Assembly	33035	na
+MtrunA17Chr0c19	unplaced-scaffold	na	na	PSQE01000023.1	=	NW_024340382.1	Primary Assembly	31600	na
+MtrunA17Chr0c20	unplaced-scaffold	na	na	PSQE01000024.1	=	NW_024340383.1	Primary Assembly	31121	na
+MtrunA17Chr0c22	unplaced-scaffold	na	na	PSQE01000025.1	=	NW_024340384.1	Primary Assembly	28310	na
+MtrunA17Chr0c27	unplaced-scaffold	na	na	PSQE01000026.1	=	NW_024340385.1	Primary Assembly	24837	na
+MtrunA17Chr0c28	unplaced-scaffold	na	na	PSQE01000027.1	=	NW_024340386.1	Primary Assembly	23812	na
+MtrunA17Chr0c29	unplaced-scaffold	na	na	PSQE01000028.1	=	NW_024340387.1	Primary Assembly	23547	na
+MtrunA17Chr0c30	unplaced-scaffold	na	na	PSQE01000029.1	=	NW_024340388.1	Primary Assembly	23407	na
+MtrunA17Chr0c31	unplaced-scaffold	na	na	PSQE01000030.1	=	NW_024340389.1	Primary Assembly	23291	na
+MtrunA17Chr0c32	unplaced-scaffold	na	na	PSQE01000031.1	=	NW_024340390.1	Primary Assembly	22751	na
+MtrunA17Chr0c07	unplaced-scaffold	na	na	PSQE01000032.1	=	NW_024340359.1	Primary Assembly	103625	na
+MtrunA17Chr0c08	unplaced-scaffold	na	na	PSQE01000033.1	=	NW_024340362.1	Primary Assembly	97354	na
+MtrunA17Chr0c13	unplaced-scaffold	na	na	PSQE01000034.1	=	NW_024340363.1	Primary Assembly	41540	na
+MtrunA17Chr0c16	unplaced-scaffold	na	na	PSQE01000035.1	=	NW_024340366.1	Primary Assembly	36837	na
+MtrunA17Chr0c21	unplaced-scaffold	na	na	PSQE01000036.1	=	NW_024340367.1	Primary Assembly	30237	na
+MtrunA17Chr0c23	unplaced-scaffold	na	na	PSQE01000037.1	=	NW_024340370.1	Primary Assembly	27546	na
+MtrunA17Chr0c24	unplaced-scaffold	na	na	PSQE01000038.1	=	NW_024340371.1	Primary Assembly	26982	na
+MtrunA17Chr0c25	unplaced-scaffold	na	na	PSQE01000039.1	=	NW_024340374.1	Primary Assembly	26781	na
+MtrunA17Chr0c26	unplaced-scaffold	na	na	PSQE01000040.1	=	NW_024340375.1	Primary Assembly	24993	na
+MT	assembled-molecule	MT	Mitochondrion	na	<>	NC_029641.1	non-nuclear	271618	na
+Pltd	assembled-molecule	Pltd	Plastid	na	<>	NC_003119.8	non-nuclear	124033	na

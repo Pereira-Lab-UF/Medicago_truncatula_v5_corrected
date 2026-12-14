@@ -1,0 +1,365 @@
+# datasets
+HM101: 59.3 M reads, 8.96 Gb (= 20.8x of 430 Mb), mean read 151 bp; files ['HM101_R1.counts.tsv', 'HM101_R2.counts.tsv']
+EMS: 93.8 M reads, 9.38 Gb (= 21.8x of 430 Mb), mean read 100 bp; files ['EMS_R1.counts.tsv', 'EMS_R2.counts.tsv']
+IBRC: 27.9 M reads, 2.79 Gb (= 6.5x of 430 Mb), mean read 100 bp; files ['IBRC_R1.counts.tsv', 'IBRC_R2.counts.tsv']
+JCVI: 35.0 M reads, 3.54 Gb (= 8.2x of 430 Mb), mean read 101 bp; files ['JCVI_R1.partial.tsv']
+
+# control windows (unique in v5 and v6): mean reads per probe, by probe length
+HM101 | 41 bp: mean 6.5, median 5, zero 26/478; 61 bp: mean 4.2, median 3, zero 46/491; 81 bp: mean 3.2, median 2, zero 90/507; 101 bp: mean 1.9, median 1, zero 135/529; 121 bp: mean 0.9, median 1, zero 264/537
+EMS | 41 bp: mean 9.3, median 9, zero 0/478; 61 bp: mean 6.3, median 6, zero 2/491; 81 bp: mean 3.0, median 3, zero 29/507; 101 bp: mean 0.0, median 0, zero 529/529; 121 bp: mean 0.0, median 0, zero 537/537
+IBRC | 41 bp: mean 3.2, median 3, zero 28/478; 61 bp: mean 2.0, median 2, zero 82/491; 81 bp: mean 1.0, median 1, zero 207/507; 101 bp: mean 0.0, median 0, zero 529/529; 121 bp: mean 0.0, median 0, zero 537/537
+JCVI | 41 bp: mean 4.0, median 4, zero 11/478; 61 bp: mean 2.7, median 2, zero 46/491; 81 bp: mean 1.3, median 1, zero 137/507; 101 bp: mean 0.1, median 0, zero 496/529; 121 bp: mean 0.0, median 0, zero 537/537
+
+# control homopolymers (v5 and v6 agree on the length n): share of reads showing n-1 / n / n+1
+HM101
+  n= 4: sites 184, reads 1105, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 6.0
+  n= 5: sites 184, reads 875, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 4.8
+  n= 6: sites 198, reads 773, n-1 0.13 %, n 99.87 %, n+1 0.00 %, reads/site 3.9
+  n= 7: sites 211, reads 744, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 3.5
+  n= 8: sites 214, reads 689, n-1 0.44 %, n 99.56 %, n+1 0.00 %, reads/site 3.2
+  n= 9: sites 224, reads 596, n-1 0.34 %, n 99.50 %, n+1 0.17 %, reads/site 2.7
+  n=10: sites 228, reads 513, n-1 1.95 %, n 96.49 %, n+1 1.56 %, reads/site 2.2
+  n=11: sites 231, reads 481, n-1 3.95 %, n 90.23 %, n+1 5.82 %, reads/site 2.1
+  n=12: sites 234, reads 470, n-1 7.45 %, n 88.72 %, n+1 3.83 %, reads/site 2.0
+  n=13: sites 239, reads 380, n-1 9.21 %, n 86.32 %, n+1 4.47 %, reads/site 1.6
+  n=14: sites 237, reads 370, n-1 12.70 %, n 80.81 %, n+1 6.49 %, reads/site 1.6
+  n=15: sites 233, reads 265, n-1 12.45 %, n 77.74 %, n+1 9.81 %, reads/site 1.1
+  n=16: sites 228, reads 228, n-1 19.74 %, n 69.74 %, n+1 10.53 %, reads/site 1.0
+  n=17: sites 231, reads 198, n-1 22.73 %, n 60.10 %, n+1 17.17 %, reads/site 0.9
+  n=18: sites 232, reads 132, n-1 39.39 %, n 50.00 %, n+1 10.61 %, reads/site 0.6
+  n=19: sites 240, reads 127, n-1 41.73 %, n 45.67 %, n+1 12.60 %, reads/site 0.5
+  n=20: sites 242, reads 64, n-1 29.69 %, n 62.50 %, n+1 7.81 %, reads/site 0.3
+  n=21: sites 231, reads 36, n-1 30.56 %, n 52.78 %, n+1 16.67 %, reads/site 0.2
+  n=22: sites 194, reads 30, n-1 26.67 %, n 60.00 %, n+1 13.33 %, reads/site 0.2
+  n=23: sites 134, reads 11, n-1 27.27 %, n 45.45 %, n+1 27.27 %, reads/site 0.1
+  n=24: sites 95, reads 11, n-1 27.27 %, n 54.55 %, n+1 18.18 %, reads/site 0.1
+EMS
+  n= 4: sites 184, reads 1652, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 9.0
+  n= 5: sites 184, reads 1625, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 8.8
+  n= 6: sites 198, reads 1761, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 8.9
+  n= 7: sites 211, reads 1819, n-1 0.00 %, n 99.89 %, n+1 0.11 %, reads/site 8.6
+  n= 8: sites 214, reads 1856, n-1 0.11 %, n 99.73 %, n+1 0.16 %, reads/site 8.7
+  n= 9: sites 224, reads 1765, n-1 0.17 %, n 99.60 %, n+1 0.23 %, reads/site 7.9
+  n=10: sites 228, reads 1801, n-1 0.61 %, n 99.06 %, n+1 0.33 %, reads/site 7.9
+  n=11: sites 231, reads 1597, n-1 0.94 %, n 98.94 %, n+1 0.13 %, reads/site 6.9
+  n=12: sites 234, reads 1433, n-1 1.81 %, n 96.72 %, n+1 1.47 %, reads/site 6.1
+  n=13: sites 239, reads 1093, n-1 1.92 %, n 96.61 %, n+1 1.46 %, reads/site 4.6
+  n=14: sites 237, reads 947, n-1 4.01 %, n 94.40 %, n+1 1.58 %, reads/site 4.0
+  n=15: sites 233, reads 693, n-1 3.17 %, n 92.78 %, n+1 4.04 %, reads/site 3.0
+  n=16: sites 228, reads 579, n-1 5.87 %, n 90.50 %, n+1 3.63 %, reads/site 2.5
+  n=17: sites 231, reads 328, n-1 7.62 %, n 89.02 %, n+1 3.35 %, reads/site 1.4
+  n=18: sites 232, reads 243, n-1 7.82 %, n 88.48 %, n+1 3.70 %, reads/site 1.0
+  n=19: sites 240, reads 201, n-1 10.45 %, n 84.58 %, n+1 4.98 %, reads/site 0.8
+  n=20: sites 242, reads 133, n-1 11.28 %, n 82.71 %, n+1 6.02 %, reads/site 0.5
+  n=21: sites 231, reads 86, n-1 16.28 %, n 73.26 %, n+1 10.47 %, reads/site 0.4
+  n=22: sites 194, reads 38, n-1 15.79 %, n 81.58 %, n+1 2.63 %, reads/site 0.2
+  n=23: sites 134, reads 11, n-1 18.18 %, n 72.73 %, n+1 9.09 %, reads/site 0.1
+  n=24: sites 95, reads 5, n-1 20.00 %, n 80.00 %, n+1 0.00 %, reads/site 0.1
+IBRC
+  n= 4: sites 184, reads 539, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 2.9
+  n= 5: sites 184, reads 467, n-1 0.21 %, n 99.79 %, n+1 0.00 %, reads/site 2.5
+  n= 6: sites 198, reads 520, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 2.6
+  n= 7: sites 211, reads 569, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 2.7
+  n= 8: sites 214, reads 499, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 2.3
+  n= 9: sites 224, reads 563, n-1 0.00 %, n 99.82 %, n+1 0.18 %, reads/site 2.5
+  n=10: sites 228, reads 508, n-1 2.36 %, n 96.65 %, n+1 0.98 %, reads/site 2.2
+  n=11: sites 231, reads 489, n-1 2.66 %, n 94.68 %, n+1 2.66 %, reads/site 2.1
+  n=12: sites 234, reads 466, n-1 4.29 %, n 93.99 %, n+1 1.72 %, reads/site 2.0
+  n=13: sites 239, reads 380, n-1 6.58 %, n 90.00 %, n+1 3.42 %, reads/site 1.6
+  n=14: sites 237, reads 285, n-1 8.42 %, n 88.07 %, n+1 3.51 %, reads/site 1.2
+  n=15: sites 233, reads 238, n-1 9.66 %, n 78.99 %, n+1 11.34 %, reads/site 1.0
+  n=16: sites 228, reads 210, n-1 15.24 %, n 75.71 %, n+1 9.05 %, reads/site 0.9
+  n=17: sites 231, reads 132, n-1 27.27 %, n 68.94 %, n+1 3.79 %, reads/site 0.6
+  n=18: sites 232, reads 109, n-1 24.77 %, n 64.22 %, n+1 11.01 %, reads/site 0.5
+  n=19: sites 240, reads 89, n-1 22.47 %, n 68.54 %, n+1 8.99 %, reads/site 0.4
+  n=20: sites 242, reads 57, n-1 28.07 %, n 63.16 %, n+1 8.77 %, reads/site 0.2
+  n=21: sites 231, reads 32, n-1 37.50 %, n 53.12 %, n+1 9.38 %, reads/site 0.1
+  n=22: sites 194, reads 29, n-1 24.14 %, n 62.07 %, n+1 13.79 %, reads/site 0.1
+  n=23: sites 134, reads 15, n-1 13.33 %, n 66.67 %, n+1 20.00 %, reads/site 0.1
+  n=24: sites 95, reads 5, n-1 20.00 %, n 80.00 %, n+1 0.00 %, reads/site 0.1
+JCVI
+  n= 4: sites 184, reads 720, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 3.9
+  n= 5: sites 184, reads 728, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 4.0
+  n= 6: sites 198, reads 788, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 4.0
+  n= 7: sites 211, reads 792, n-1 0.00 %, n 100.00 %, n+1 0.00 %, reads/site 3.8
+  n= 8: sites 214, reads 740, n-1 0.00 %, n 99.73 %, n+1 0.27 %, reads/site 3.5
+  n= 9: sites 224, reads 747, n-1 0.27 %, n 99.20 %, n+1 0.54 %, reads/site 3.3
+  n=10: sites 228, reads 743, n-1 1.62 %, n 95.96 %, n+1 2.42 %, reads/site 3.3
+  n=11: sites 231, reads 694, n-1 3.75 %, n 93.95 %, n+1 2.31 %, reads/site 3.0
+  n=12: sites 234, reads 636, n-1 5.82 %, n 91.67 %, n+1 2.52 %, reads/site 2.7
+  n=13: sites 239, reads 555, n-1 7.75 %, n 88.29 %, n+1 3.96 %, reads/site 2.3
+  n=14: sites 237, reads 423, n-1 7.33 %, n 87.00 %, n+1 5.67 %, reads/site 1.8
+  n=15: sites 233, reads 351, n-1 9.69 %, n 84.90 %, n+1 5.41 %, reads/site 1.5
+  n=16: sites 228, reads 245, n-1 11.84 %, n 77.96 %, n+1 10.20 %, reads/site 1.1
+  n=17: sites 231, reads 174, n-1 11.49 %, n 82.76 %, n+1 5.75 %, reads/site 0.8
+  n=18: sites 232, reads 155, n-1 17.42 %, n 77.42 %, n+1 5.16 %, reads/site 0.7
+  n=19: sites 240, reads 90, n-1 18.89 %, n 76.67 %, n+1 4.44 %, reads/site 0.4
+  n=20: sites 242, reads 62, n-1 24.19 %, n 67.74 %, n+1 8.06 %, reads/site 0.3
+  n=21: sites 231, reads 47, n-1 14.89 %, n 78.72 %, n+1 6.38 %, reads/site 0.2
+  n=22: sites 194, reads 25, n-1 20.00 %, n 76.00 %, n+1 4.00 %, reads/site 0.1
+  n=23: sites 134, reads 12, n-1 33.33 %, n 58.33 %, n+1 8.33 %, reads/site 0.1
+  n=24: sites 95, reads 6, n-1 33.33 %, n 66.67 %, n+1 0.00 %, reads/site 0.1
+
+# HM101: sites with unique probes on both haplotypes; reads >= 4; verdict by 80 % rule
+decision	class	testable	reads=v6	reads=v5	mixed	low coverage	% v6 of decided
+corrected	INS 1 bp, run 12-15	421	269	1	151	7386	99.6
+corrected	INS 1 bp, run 16-24	35	14	1	20	5378	93.3
+corrected	INS 1 bp, run 4-7	717	711	3	3	1992	99.6
+corrected	INS 1 bp, run 8-11	692	624	3	65	4403	99.5
+corrected	INS 1 bp, run<=3	207	200	7	0	264	96.6
+corrected	INS 1 bp, run>24	0	0	0	0	391	-
+corrected	INS 2-49 bp, non-repetitive	23	21	2	0	88	91.3
+corrected	INS 2-49 bp, tandem>=3	44	38	2	4	6400	95.0
+corrected	SNV organelle-like	12	10	2	0	1	83.3
+corrected	cluster of 2	22	22	0	0	475	100.0
+corrected	cluster of 3	4	4	0	0	26	100.0
+corrected	cluster of 4	2	2	0	0	3	100.0
+corrected	cluster of 5	0	0	0	0	4	-
+corrected	cluster of 6	0	0	0	0	1	-
+kept as v5	DEL 1 bp, run 12-15	2	1	1	0	22	50.0
+kept as v5	DEL 1 bp, run 16-24	0	0	0	0	221	-
+kept as v5	DEL 1 bp, run 4-7	4	3	1	0	6	75.0
+kept as v5	DEL 1 bp, run 8-11	6	4	2	0	9	66.7
+kept as v5	DEL 1 bp, run<=3	14	11	3	0	11	78.6
+kept as v5	DEL 1 bp, run>24	0	0	0	0	299	-
+kept as v5	DEL 2-49 bp, tandem1-2	44	40	4	0	21	90.9
+kept as v5	DEL 2-49 bp, tandem>=3	9	7	0	2	585	100.0
+kept as v5	DEL >=50 bp	2	2	0	0	1	100.0
+kept as v5	INS 1 bp, run 12-15	0	0	0	0	3	-
+kept as v5	INS 1 bp, run 16-24	0	0	0	0	2	-
+kept as v5	INS 1 bp, run 8-11	0	0	0	0	1	-
+kept as v5	INS 1 bp, run<=3	2	0	2	0	0	0.0
+kept as v5	INS 2-49 bp, non-repetitive	0	0	0	0	2	-
+kept as v5	INS 2-49 bp, tandem1-2	4	2	2	0	30	50.0
+kept as v5	INS 2-49 bp, tandem>=3	1	0	1	0	1	0.0
+kept as v5	INS >=50 bp	0	0	0	0	7	-
+kept as v5	SNV organelle-like	1	1	0	0	0	100.0
+kept as v5	SNV other	155	65	82	8	115	44.2
+kept as v5	cluster of 2	29	24	1	4	82	96.0
+kept as v5	cluster of 3	16	14	1	1	28	93.3
+kept as v5	cluster of 4	5	4	0	1	23	100.0
+kept as v5	cluster of 5	1	1	0	0	4	100.0
+kept as v5	cluster of 6	0	0	0	0	3	-
+kept as v5	cluster of 9	0	0	0	0	1	-
+mixed	cluster of 2	17	16	1	0	85	94.1
+mixed	cluster of 3	7	7	0	0	15	100.0
+mixed	cluster of 4	1	1	0	0	6	100.0
+mixed	cluster of 5	1	1	0	0	5	100.0
+mixed	cluster of 6	3	3	0	0	5	100.0
+mixed	cluster of 7	0	0	0	0	1	-
+mixed	cluster of 8	0	0	0	0	1	-
+TOTAL corrected: testable 2179, reads=v6 1915 (87.88 %), reads=v5 21 (0.96 %), mixed 243
+TOTAL kept as v5: testable 295, reads=v6 179 (60.68 %), reads=v5 100 (33.90 %), mixed 16
+TOTAL mixed: testable 29, reads=v6 28 (96.55 %), reads=v5 1 (3.45 %), mixed 0
+# HM101: 1-bp homopolymer indels, likelihood verdict with the control error profile (|LLR| >= 3)
+corrected	INS 1 bp, run 12-15	v6 380	v5 3	undecided 38
+corrected	INS 1 bp, run 16-24	v6 18	v5 1	undecided 16
+corrected	INS 1 bp, run 4-7	v6 714	v5 3	undecided 0
+corrected	INS 1 bp, run 8-11	v6 677	v5 4	undecided 11
+corrected	INS 1 bp, run<=3	v6 200	v5 7	undecided 0
+kept as v5	DEL 1 bp, run 12-15	v6 1	v5 1	undecided 0
+kept as v5	DEL 1 bp, run 4-7	v6 3	v5 1	undecided 0
+kept as v5	DEL 1 bp, run 8-11	v6 4	v5 2	undecided 0
+kept as v5	DEL 1 bp, run<=3	v6 11	v5 3	undecided 0
+kept as v5	INS 1 bp, run<=3	v6 0	v5 2	undecided 0
+# HM101: organelle-derived SNV sites with a v6 probe unique to v6: {'v6 hap at >= 30 % of nuclear depth': 261, 'v6 hap present, low': 8, 'v6 hap absent (0 reads)': 16}
+
+# EMS: sites with unique probes on both haplotypes; reads >= 4; verdict by 80 % rule
+decision	class	testable	reads=v6	reads=v5	mixed	low coverage	% v6 of decided
+corrected	INS 1 bp, run 12-15	3162	2996	9	157	4645	99.7
+corrected	INS 1 bp, run 16-24	261	199	0	62	5152	100.0
+corrected	INS 1 bp, run 4-7	2333	2330	3	0	376	99.9
+corrected	INS 1 bp, run 8-11	3871	3831	11	29	1224	99.7
+corrected	INS 1 bp, run<=3	419	405	12	2	52	97.1
+corrected	INS 1 bp, run>24	0	0	0	0	391	-
+corrected	INS 2-49 bp, non-repetitive	46	43	1	2	65	97.7
+corrected	INS 2-49 bp, tandem>=3	132	117	10	5	6312	92.1
+corrected	SNV organelle-like	11	10	1	0	2	90.9
+corrected	cluster of 2	61	61	0	0	436	100.0
+corrected	cluster of 3	2	2	0	0	28	100.0
+corrected	cluster of 4	2	2	0	0	3	100.0
+corrected	cluster of 5	0	0	0	0	4	-
+corrected	cluster of 6	0	0	0	0	1	-
+kept as v5	DEL 1 bp, run 12-15	10	6	4	0	14	60.0
+kept as v5	DEL 1 bp, run 16-24	6	6	0	0	215	100.0
+kept as v5	DEL 1 bp, run 4-7	7	3	4	0	3	42.9
+kept as v5	DEL 1 bp, run 8-11	10	6	4	0	5	60.0
+kept as v5	DEL 1 bp, run<=3	25	18	7	0	0	72.0
+kept as v5	DEL 1 bp, run>24	0	0	0	0	299	-
+kept as v5	DEL 2-49 bp, tandem1-2	59	55	4	0	6	93.2
+kept as v5	DEL 2-49 bp, tandem>=3	27	23	3	1	567	88.5
+kept as v5	DEL >=50 bp	0	0	0	0	3	-
+kept as v5	INS 1 bp, run 12-15	0	0	0	0	3	-
+kept as v5	INS 1 bp, run 16-24	0	0	0	0	2	-
+kept as v5	INS 1 bp, run 8-11	0	0	0	0	1	-
+kept as v5	INS 1 bp, run<=3	2	0	2	0	0	0.0
+kept as v5	INS 2-49 bp, non-repetitive	1	1	0	0	1	100.0
+kept as v5	INS 2-49 bp, tandem1-2	11	6	5	0	23	54.5
+kept as v5	INS 2-49 bp, tandem>=3	1	0	1	0	1	0.0
+kept as v5	INS >=50 bp	0	0	0	0	7	-
+kept as v5	SNV organelle-like	1	1	0	0	0	100.0
+kept as v5	SNV other	255	116	131	8	15	47.0
+kept as v5	cluster of 2	54	51	2	1	57	96.2
+kept as v5	cluster of 3	17	15	1	1	27	93.8
+kept as v5	cluster of 4	8	8	0	0	20	100.0
+kept as v5	cluster of 5	1	1	0	0	4	100.0
+kept as v5	cluster of 6	1	1	0	0	2	100.0
+kept as v5	cluster of 9	0	0	0	0	1	-
+mixed	cluster of 2	45	44	1	0	57	97.8
+mixed	cluster of 3	8	8	0	0	14	100.0
+mixed	cluster of 4	4	4	0	0	3	100.0
+mixed	cluster of 5	0	0	0	0	6	-
+mixed	cluster of 6	1	1	0	0	7	100.0
+mixed	cluster of 7	0	0	0	0	1	-
+mixed	cluster of 8	0	0	0	0	1	-
+TOTAL corrected: testable 10300, reads=v6 9996 (97.05 %), reads=v5 47 (0.46 %), mixed 257
+TOTAL kept as v5: testable 496, reads=v6 317 (63.91 %), reads=v5 168 (33.87 %), mixed 11
+TOTAL mixed: testable 58, reads=v6 57 (98.28 %), reads=v5 1 (1.72 %), mixed 0
+# EMS: 1-bp homopolymer indels, likelihood verdict with the control error profile (|LLR| >= 3)
+corrected	INS 1 bp, run 12-15	v6 3144	v5 10	undecided 8
+corrected	INS 1 bp, run 16-24	v6 254	v5 0	undecided 7
+corrected	INS 1 bp, run 4-7	v6 2330	v5 3	undecided 0
+corrected	INS 1 bp, run 8-11	v6 3860	v5 11	undecided 0
+corrected	INS 1 bp, run<=3	v6 407	v5 12	undecided 0
+kept as v5	DEL 1 bp, run 12-15	v6 6	v5 4	undecided 0
+kept as v5	DEL 1 bp, run 16-24	v6 6	v5 0	undecided 0
+kept as v5	DEL 1 bp, run 4-7	v6 3	v5 4	undecided 0
+kept as v5	DEL 1 bp, run 8-11	v6 6	v5 4	undecided 0
+kept as v5	DEL 1 bp, run<=3	v6 18	v5 7	undecided 0
+kept as v5	INS 1 bp, run<=3	v6 0	v5 2	undecided 0
+# EMS: organelle-derived SNV sites with a v6 probe unique to v6: {'v6 hap at >= 30 % of nuclear depth': 243, 'v6 hap absent (0 reads)': 31, 'v6 hap present, low': 11}
+
+# IBRC: sites with unique probes on both haplotypes; reads >= 4; verdict by 80 % rule
+decision	class	testable	reads=v6	reads=v5	mixed	low coverage	% v6 of decided
+corrected	INS 1 bp, run 12-15	363	278	1	84	7444	99.6
+corrected	INS 1 bp, run 16-24	17	9	0	8	5396	100.0
+corrected	INS 1 bp, run 4-7	550	547	1	2	2159	99.8
+corrected	INS 1 bp, run 8-11	775	738	2	35	4320	99.7
+corrected	INS 1 bp, run<=3	122	118	4	0	349	96.7
+corrected	INS 1 bp, run>24	0	0	0	0	391	-
+corrected	INS 2-49 bp, non-repetitive	8	8	0	0	103	100.0
+corrected	INS 2-49 bp, tandem>=3	26	21	2	3	6418	91.3
+corrected	SNV organelle-like	6	5	1	0	7	83.3
+corrected	cluster of 2	5	5	0	0	492	100.0
+corrected	cluster of 3	1	1	0	0	29	100.0
+corrected	cluster of 4	0	0	0	0	5	-
+corrected	cluster of 5	0	0	0	0	4	-
+corrected	cluster of 6	0	0	0	0	1	-
+kept as v5	DEL 1 bp, run 12-15	0	0	0	0	24	-
+kept as v5	DEL 1 bp, run 16-24	0	0	0	0	221	-
+kept as v5	DEL 1 bp, run 4-7	4	3	1	0	6	75.0
+kept as v5	DEL 1 bp, run 8-11	3	2	0	1	12	100.0
+kept as v5	DEL 1 bp, run<=3	11	7	4	0	14	63.6
+kept as v5	DEL 1 bp, run>24	0	0	0	0	299	-
+kept as v5	DEL 2-49 bp, tandem1-2	15	14	1	0	50	93.3
+kept as v5	DEL 2-49 bp, tandem>=3	3	3	0	0	591	100.0
+kept as v5	DEL >=50 bp	0	0	0	0	3	-
+kept as v5	INS 1 bp, run 12-15	0	0	0	0	3	-
+kept as v5	INS 1 bp, run 16-24	0	0	0	0	2	-
+kept as v5	INS 1 bp, run 8-11	0	0	0	0	1	-
+kept as v5	INS 1 bp, run<=3	1	0	1	0	1	0.0
+kept as v5	INS 2-49 bp, non-repetitive	0	0	0	0	2	-
+kept as v5	INS 2-49 bp, tandem1-2	1	1	0	0	33	100.0
+kept as v5	INS 2-49 bp, tandem>=3	0	0	0	0	2	-
+kept as v5	INS >=50 bp	0	0	0	0	7	-
+kept as v5	SNV organelle-like	0	0	0	0	1	-
+kept as v5	SNV other	81	35	35	11	189	50.0
+kept as v5	cluster of 2	9	9	0	0	102	100.0
+kept as v5	cluster of 3	4	3	1	0	40	75.0
+kept as v5	cluster of 4	0	0	0	0	28	-
+kept as v5	cluster of 5	0	0	0	0	5	-
+kept as v5	cluster of 6	0	0	0	0	3	-
+kept as v5	cluster of 9	0	0	0	0	1	-
+mixed	cluster of 2	12	12	0	0	90	100.0
+mixed	cluster of 3	2	2	0	0	20	100.0
+mixed	cluster of 4	2	2	0	0	5	100.0
+mixed	cluster of 5	0	0	0	0	6	-
+mixed	cluster of 6	0	0	0	0	8	-
+mixed	cluster of 7	0	0	0	0	1	-
+mixed	cluster of 8	0	0	0	0	1	-
+TOTAL corrected: testable 1873, reads=v6 1730 (92.37 %), reads=v5 11 (0.59 %), mixed 132
+TOTAL kept as v5: testable 132, reads=v6 77 (58.33 %), reads=v5 43 (32.58 %), mixed 12
+TOTAL mixed: testable 16, reads=v6 16 (100.00 %), reads=v5 0 (0.00 %), mixed 0
+# IBRC: 1-bp homopolymer indels, likelihood verdict with the control error profile (|LLR| >= 3)
+corrected	INS 1 bp, run 12-15	v6 346	v5 3	undecided 14
+corrected	INS 1 bp, run 16-24	v6 14	v5 0	undecided 3
+corrected	INS 1 bp, run 4-7	v6 548	v5 2	undecided 0
+corrected	INS 1 bp, run 8-11	v6 771	v5 2	undecided 2
+corrected	INS 1 bp, run<=3	v6 118	v5 4	undecided 0
+kept as v5	DEL 1 bp, run 4-7	v6 3	v5 1	undecided 0
+kept as v5	DEL 1 bp, run 8-11	v6 2	v5 1	undecided 0
+kept as v5	DEL 1 bp, run<=3	v6 7	v5 4	undecided 0
+kept as v5	INS 1 bp, run<=3	v6 0	v5 1	undecided 0
+# IBRC: organelle-derived SNV sites with a v6 probe unique to v6: {'v6 hap at >= 30 % of nuclear depth': 218, 'v6 hap absent (0 reads)': 67}
+
+# JCVI: sites with unique probes on both haplotypes; reads >= 4; verdict by 80 % rule
+decision	class	testable	reads=v6	reads=v5	mixed	low coverage	% v6 of decided
+corrected	INS 1 bp, run 12-15	769	613	2	154	7038	99.7
+corrected	INS 1 bp, run 16-24	28	14	0	14	5385	100.0
+corrected	INS 1 bp, run 4-7	1326	1321	4	1	1383	99.7
+corrected	INS 1 bp, run 8-11	1725	1643	6	76	3370	99.6
+corrected	INS 1 bp, run<=3	212	203	8	1	259	96.2
+corrected	INS 1 bp, run>24	0	0	0	0	391	-
+corrected	INS 2-49 bp, non-repetitive	25	25	0	0	86	100.0
+corrected	INS 2-49 bp, tandem>=3	67	54	4	9	6377	93.1
+corrected	SNV organelle-like	8	7	1	0	5	87.5
+corrected	cluster of 2	25	24	0	1	472	100.0
+corrected	cluster of 3	4	4	0	0	26	100.0
+corrected	cluster of 4	0	0	0	0	5	-
+corrected	cluster of 5	0	0	0	0	4	-
+corrected	cluster of 6	0	0	0	0	1	-
+kept as v5	DEL 1 bp, run 12-15	2	2	0	0	22	100.0
+kept as v5	DEL 1 bp, run 16-24	0	0	0	0	221	-
+kept as v5	DEL 1 bp, run 4-7	4	1	3	0	6	25.0
+kept as v5	DEL 1 bp, run 8-11	6	2	4	0	9	33.3
+kept as v5	DEL 1 bp, run<=3	12	9	3	0	13	75.0
+kept as v5	DEL 1 bp, run>24	0	0	0	0	299	-
+kept as v5	DEL 2-49 bp, tandem1-2	30	28	2	0	35	93.3
+kept as v5	DEL 2-49 bp, tandem>=3	9	9	0	0	585	100.0
+kept as v5	DEL >=50 bp	0	0	0	0	3	-
+kept as v5	INS 1 bp, run 12-15	0	0	0	0	3	-
+kept as v5	INS 1 bp, run 16-24	0	0	0	0	2	-
+kept as v5	INS 1 bp, run 8-11	0	0	0	0	1	-
+kept as v5	INS 1 bp, run<=3	2	0	2	0	0	0.0
+kept as v5	INS 2-49 bp, non-repetitive	0	0	0	0	2	-
+kept as v5	INS 2-49 bp, tandem1-2	4	2	2	0	30	50.0
+kept as v5	INS 2-49 bp, tandem>=3	0	0	0	0	2	-
+kept as v5	INS >=50 bp	0	0	0	0	7	-
+kept as v5	SNV organelle-like	0	0	0	0	1	-
+kept as v5	SNV other	155	72	82	1	115	46.8
+kept as v5	cluster of 2	23	21	1	1	88	95.5
+kept as v5	cluster of 3	6	6	0	0	38	100.0
+kept as v5	cluster of 4	2	2	0	0	26	100.0
+kept as v5	cluster of 5	0	0	0	0	5	-
+kept as v5	cluster of 6	0	0	0	0	3	-
+kept as v5	cluster of 9	0	0	0	0	1	-
+mixed	cluster of 2	18	18	0	0	84	100.0
+mixed	cluster of 3	0	0	0	0	22	-
+mixed	cluster of 4	1	1	0	0	6	100.0
+mixed	cluster of 5	1	1	0	0	5	100.0
+mixed	cluster of 6	0	0	0	0	8	-
+mixed	cluster of 7	0	0	0	0	1	-
+mixed	cluster of 8	0	0	0	0	1	-
+TOTAL corrected: testable 4189, reads=v6 3908 (93.29 %), reads=v5 25 (0.60 %), mixed 256
+TOTAL kept as v5: testable 255, reads=v6 154 (60.39 %), reads=v5 99 (38.82 %), mixed 2
+TOTAL mixed: testable 20, reads=v6 20 (100.00 %), reads=v5 0 (0.00 %), mixed 0
+# JCVI: 1-bp homopolymer indels, likelihood verdict with the control error profile (|LLR| >= 3)
+corrected	INS 1 bp, run 12-15	v6 748	v5 5	undecided 16
+corrected	INS 1 bp, run 16-24	v6 25	v5 0	undecided 3
+corrected	INS 1 bp, run 4-7	v6 1322	v5 4	undecided 0
+corrected	INS 1 bp, run 8-11	v6 1714	v5 7	undecided 4
+corrected	INS 1 bp, run<=3	v6 203	v5 9	undecided 0
+kept as v5	DEL 1 bp, run 12-15	v6 2	v5 0	undecided 0
+kept as v5	DEL 1 bp, run 4-7	v6 1	v5 3	undecided 0
+kept as v5	DEL 1 bp, run 8-11	v6 2	v5 4	undecided 0
+kept as v5	DEL 1 bp, run<=3	v6 9	v5 3	undecided 0
+kept as v5	INS 1 bp, run<=3	v6 0	v5 2	undecided 0
+# JCVI: organelle-derived SNV sites with a v6 probe unique to v6: {'v6 hap absent (0 reads)': 38, 'v6 hap at >= 30 % of nuclear depth': 230, 'v6 hap present, low': 17}
+
+# agreement between read sets (sites decided in both, unique probes)
+HM101 vs EMS {('corrected', 'v5', 'v5'): 15, ('corrected', 'v5', 'v6'): 1, ('corrected', 'v6', 'v5'): 1, ('corrected', 'v6', 'v6'): 1594, ('kept as v5', 'v5', 'v5'): 96, ('kept as v5', 'v6', 'v6'): 144, ('mixed', 'v5', 'v5'): 1, ('mixed', 'v6', 'v6'): 22}
+HM101 vs IBRC {('corrected', 'v5', 'v5'): 7, ('corrected', 'v6', 'v6'): 402, ('kept as v5', 'v5', 'v5'): 27, ('kept as v5', 'v6', 'v6'): 43, ('mixed', 'v6', 'v6'): 11}
+HM101 vs JCVI {('corrected', 'v5', 'v5'): 10, ('corrected', 'v6', 'v6'): 682, ('kept as v5', 'v5', 'v5'): 54, ('kept as v5', 'v6', 'v6'): 60, ('mixed', 'v6', 'v6'): 8}
+EMS vs IBRC {('corrected', 'v5', 'v5'): 10, ('corrected', 'v5', 'v6'): 1, ('corrected', 'v6', 'v6'): 1405, ('kept as v5', 'v5', 'v5'): 41, ('kept as v5', 'v6', 'v6'): 66, ('mixed', 'v6', 'v6'): 13}
+EMS vs JCVI {('corrected', 'v5', 'v5'): 23, ('corrected', 'v6', 'v6'): 3168, ('kept as v5', 'v5', 'v5'): 95, ('kept as v5', 'v5', 'v6'): 1, ('kept as v5', 'v6', 'v6'): 133, ('mixed', 'v6', 'v6'): 16}
+IBRC vs JCVI {('corrected', 'v5', 'v5'): 6, ('corrected', 'v6', 'v6'): 662, ('kept as v5', 'v5', 'v5'): 30, ('kept as v5', 'v6', 'v6'): 33, ('mixed', 'v6', 'v6'): 6}

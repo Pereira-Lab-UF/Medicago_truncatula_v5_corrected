@@ -1,0 +1,41 @@
+idx	gene_id	my_tf	my_family	note
+1	MtrunA17_Chr1g0150691	yes	ERF	AP2 x1, ERF018-like
+2	MtrunA17_Chr1g0151471	yes	GATA	complete GATA ZnF (Pfam E=1e-9), short protein
+3	MtrunA17_Chr1g0155811	yes	DBB	2 B-boxes, BBX21-like; PlantTFDB DBB (biologically HY5 co-regulator); published label 'TF interactor and regulator'
+4	MtrunA17_Chr1g0159461	yes	GRAS	SCL1-like; PlantTFDB GRAS (no canonical DBD)
+5	MtrunA17_Chr1g0167781	yes	ERF	ERF1B-like
+6	MtrunA17_Chr1g0174861	yes	C2H2	single C2H2 finger, no homologs: TF by PlantTFDB rule, biologically uncertain
+7	MtrunA17_Chr1g0187541	uncertain	C2H2?	only weak PROSITE C2H2 profile (score 9), no Pfam, no homologs
+8	MtrunA17_Chr1g0194351	yes	MYB_related	SWC4/DMAP1 SWR1 subunit; PlantTFDB lists AtSWC4 as MYB_related (biologically chromatin)
+9	MtrunA17_Chr1g0207311	yes	bHLH	bHLH84/RSL-like
+10	MtrunA17_Chr2g0289181	yes	WRKY	complete WRKY domain
+11	MtrunA17_Chr2g0293911	yes	MYB	MtMYB092 R2R3
+12	MtrunA17_Chr2g0303981	yes	M-type_MADS	SRF-type MADS
+13	MtrunA17_Chr2g0316931	yes	ERF	ERF4-like
+14	MtrunA17_Chr2g0323031	yes	bHLH	ILR3/bHLH115-like
+15	MtrunA17_Chr2g0328901	yes	Trihelix	MtGT-16
+16	MtrunA17_Chr3g0077411	yes	B3	REM/VRN1-like
+17	MtrunA17_Chr3g0080861	yes	MYB	GAMYB MYB33/65-like
+18	MtrunA17_Chr3g0110971	yes	GRAS	MtDELLA1; PlantTFDB GRAS
+19	MtrunA17_Chr3g0113031	yes	NAC	ANAC079/100-like
+20	MtrunA17_Chr3g0136551	yes	ERF	ERF018-like
+21	MtrunA17_Chr4g0031411	yes	Dof	DOF3.6-like
+22	MtrunA17_Chr4g0044091	yes	HD-ZIP	homeodomain+HALZ, ATHB-17-like (published WOX family label wrong)
+23	MtrunA17_Chr4g0046201	yes	LBD	LOB domain
+24	MtrunA17_Chr4g0046291	yes	VOZ	VOZ1 70% id
+25	MtrunA17_Chr4g0047341	yes	LSD	LOL2-like; PlantTFDB LSD (DNA binding unclear)
+26	MtrunA17_Chr4g0066931	yes	ERF	MtPUCHI
+27	MtrunA17_Chr5g0404981	yes	GATA	GATA5-like
+28	MtrunA17_Chr6g0452271	yes	MYB	MtMYB133 R2R3
+29	MtrunA17_Chr6g0452691	yes	LBD	LBD27-like
+30	MtrunA17_Chr6g0460661	yes	MYB	MtMYB096 R2R3 complete
+31	MtrunA17_Chr6g0463911	yes	Trihelix	MtGT-28
+32	MtrunA17_Chr6g0481061	yes	MYB_related	REVEILLE7-like
+33	MtrunA17_Chr7g0238991	yes	M-type_MADS	AGL62-like
+34	MtrunA17_Chr7g0271251	yes	bHLH	PIF3-like
+35	MtrunA17_Chr7g0274481	yes	MYB	CDC5-like (PlantTFDB MYB; also NTC splicing component)
+36	MtrunA17_Chr7g0274781	yes	Whirly	mitochondrial WHY2, ssDNA-binding; PlantTFDB Whirly (biologically not a nuclear TF)
+37	MtrunA17_Chr8g0334801	yes	ERF	ERF034-like
+38	MtrunA17_Chr8g0342521	yes	MYB	MYB26-like complete R2R3
+39	MtrunA17_Chr8g0375041	yes	HSF	HSFB1-like
+40	MtrunA17_Chr8g0378061	yes	HSF	HSFA5

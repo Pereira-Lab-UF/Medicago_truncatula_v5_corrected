@@ -1,0 +1,6 @@
+clusters: {'target': 44938, 'v6 haplotype not found in v6 at the expected place': 12, 'N in the window': 1}
+control candidates: 37955
+tag candidates: 4944679 counted in v6: 4094956
+controls that occur once in v6 and once in v5: {'ctlR': 2963, 'ctlD': 14102, 'ctlH': 7194}
+tags (unique in v6, absent from the organelle genomes): 3089477; unique in v6: 3090217 of 4944679 candidates
+targets written: 69197
