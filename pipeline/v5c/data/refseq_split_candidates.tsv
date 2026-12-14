@@ -1,0 +1,311 @@
+r19_genes	refseq_proteins	refseq_product	mt4_gene
+MtrunA17_Chr1g0146211;MtrunA17_Chr1g0146221	XP_024630950.1,XP_039687545.1	RCC1 and BTB domain-containing protein 2, transcript variant X1	Medtr1g006695
+MtrunA17_Chr1g0150031;MtrunA17_Chr1g0150041	XP_024631051.2	probable folate-biopterin transporter 6	Medtr1g014220
+MtrunA17_Chr1g0151121;MtrunA17_Chr1g0151131	XP_024634200.1	uncharacterized protein	Medtr1g015740
+MtrunA17_Chr1g0152791;MtrunA17_Chr1g0152801	XP_039688615.1	3-oxo-Delta(4,5)-steroid 5-beta-reductase	Medtr1g018580
+MtrunA17_Chr1g0154281;MtrunA17_Chr1g0154291	XP_003589294.1	inactive protein kinase SELMODRAFT_444075, transcript variant X1	Medtr1g021570
+MtrunA17_Chr1g0154971;MtrunA17_Chr1g0154981	XP_013466082.1	protein LIKE COV 3	Medtr1g022150
+MtrunA17_Chr1g0154991;MtrunA17_Chr1g0155001	XP_013466085.1	glucan endo-1,3-beta-glucosidase 7, transcript variant X1	Medtr1g022160
+MtrunA17_Chr1g0157841;MtrunA17_Chr1g0157851	XP_013466268.1	glutamate synthase [NADH], amyloplastic, transcript variant X1	Medtr1g027020
+MtrunA17_Chr1g0158611;MtrunA17_Chr1g0158621	XP_013466338.1	rust resistance kinase Lr10, transcript variant X1	Medtr1g028080
+MtrunA17_Chr1g0160991;MtrunA17_Chr1g0161001	XP_013466536.2,XP_024627083.1,XP_024627526.1,XP_024627789.1,XP_024628068.1	50S ribosomal protein L15, transcript variant X2	Medtr1g031890
+MtrunA17_Chr1g0161991;MtrunA17_Chr1g0162001	XP_024630287.1	pentatricopeptide repeat-containing protein At5g39710	Medtr1g033450
+MtrunA17_Chr1g0163361;MtrunA17_Chr1g0163371	XP_039688504.1	alkane hydroxylase MAH1	Medtr1g035760
+MtrunA17_Chr1g0163981;MtrunA17_Chr1g0163991	XP_013466855.1	uncharacterized protein	Medtr1g037130
+MtrunA17_Chr1g0165161;MtrunA17_Chr1g0165171	XP_039686103.1	probable leucine-rich repeat receptor-like protein kinase At1g35710	Medtr1g039090
+MtrunA17_Chr1g0166021;MtrunA17_Chr1g0166031	XP_039690396.1	pentatricopeptide repeat-containing protein At2g25580	Medtr1g040705
+MtrunA17_Chr1g0166721;MtrunA17_Chr1g0166731	XP_013467076.1	protein NRT1/ PTR FAMILY 5.2	Medtr1g041835
+MtrunA17_Chr1g0169381;MtrunA17_Chr1g0169401	XP_013467172.1,XP_013467173.1,XP_039690689.1	E3 ubiquitin-protein ligase SINA-like 10, transcript variant X3	Medtr1g046650
+MtrunA17_Chr1g0171201;MtrunA17_Chr1g0171211	NP_001407734.1,XP_013467370.2	FAD-linked sulfhydryl oxidase ERV1, transcript variant 1	Medtr1g050465
+MtrunA17_Chr1g0172641;MtrunA17_Chr1g0172651	XP_013467478.2,XP_024632173.2,XP_039691067.1	structural maintenance of chromosomes protein 3, transcript variant X1	Medtr1g051825
+MtrunA17_Chr1g0174841;MtrunA17_Chr1g0174851	XP_013467632.3	protein STRUBBELIG-RECEPTOR FAMILY 2	Medtr1g053525
+MtrunA17_Chr1g0176111;MtrunA17_Chr1g0176121	XP_013467740.1	serine/arginine-rich SC35-like splicing factor SCL33	Medtr1g054675
+MtrunA17_Chr1g0178511;MtrunA17_Chr1g0178521	XP_013467978.1	FBD-associated F-box protein At3g52670	Medtr1g059860
+MtrunA17_Chr1g0179311;MtrunA17_Chr1g0179321	XP_013468064.1,XP_024633676.1	heat stress transcription factor A-3, transcript variant X1	Medtr1g061170
+MtrunA17_Chr1g0180131;MtrunA17_Chr1g0180151	XP_013468103.2,XP_039683381.1	protein fluG, transcript variant X1	Medtr1g062620
+MtrunA17_Chr1g0180241;MtrunA17_Chr1g0180251	XP_013468111.1	protein fluG	Medtr1g062710
+MtrunA17_Chr1g0183501;MtrunA17_Chr1g0183511	XP_013468451.1	CRIB domain-containing protein RIC6	Medtr1g069650
+MtrunA17_Chr1g0183861;MtrunA17_Chr1g0183871	XP_024635426.1	structural maintenance of chromosomes protein 1	Medtr1g069910
+MtrunA17_Chr1g0184861;MtrunA17_Chr1g0184871	XP_003590542.1,XP_039684130.1,XP_039684133.1	guanylate-binding protein 4, transcript variant X2	Medtr1g070940
+MtrunA17_Chr1g0187181;MtrunA17_Chr1g0187191	XP_024630812.2	DNA topoisomerase 2	Medtr1g075370
+MtrunA17_Chr1g0188561;MtrunA17_Chr1g0188571	XP_013468821.1	uncharacterized protein	Medtr1g077190
+MtrunA17_Chr1g0189181;MtrunA17_Chr1g0189201	XP_039684794.1,XP_039684797.1	nuclear pore complex protein NUP98A, transcript variant X2	Medtr1g078050
+MtrunA17_Chr1g0192501;MtrunA17_Chr1g0192511	XP_024638592.1	protein DEHYDRATION-INDUCED 19 homolog 3	Medtr1g083780
+MtrunA17_Chr1g0194171;MtrunA17_Chr1g0194181	XP_024639100.1	uncharacterized protein	Medtr1g086340
+MtrunA17_Chr1g0197211;MtrunA17_Chr1g0197221	XP_013469268.2	uncharacterized protein	Medtr1g090683
+MtrunA17_Chr1g0199841;MtrunA17_Chr1g0199851	XP_003591930.2,XP_013469485.1	aminodeoxychorismate synthase, chloroplastic, transcript variant X2	Medtr1g095360
+MtrunA17_Chr1g0200741;MtrunA17_Chr1g0200751	XP_024641537.1	tRNA nucleotidyltransferase cca2	Medtr1g096810
+MtrunA17_Chr1g0203801;MtrunA17_Chr1g0203811	XP_003592315.2	serine/arginine-rich splicing factor RS40, transcript variant X1	Medtr1g101520
+MtrunA17_Chr1g0204221;MtrunA17_Chr1g0204231	XP_003592373.2	PTI1-like tyrosine-protein kinase At3g15890	Medtr1g102190
+MtrunA17_Chr1g0206741;MtrunA17_Chr1g0206751	XP_013469946.2	methionine aminopeptidase 2B, transcript variant X1	Medtr1g105940
+MtrunA17_Chr1g0207671;MtrunA17_Chr1g0207681	XP_013470014.1,XP_024626916.1	TIP41-like protein, transcript variant X2	Medtr1g107045
+MtrunA17_Chr1g0208511;MtrunA17_Chr1g0208521	XP_024630917.1	exonuclease V, chloroplastic	Medtr1g062090
+MtrunA17_Chr1g0213131;MtrunA17_Chr1g0213141	XP_003592777.1,XP_003592778.2,XP_024628785.1,XP_024628790.1,XP_024628794.1,XP_024628800.1,XP_039686006.1	ribulose-1,5 bisphosphate carboxylase/oxygenase large subunit N-methyltransferase, chloroplastic, transcript variant X3	Medtr1g115980
+MtrunA17_Chr1g0213511;MtrunA17_Chr1g0213521	XP_003592831.1	gem-associated protein 2	Medtr1g116530
+MtrunA17_Chr2g0278001;MtrunA17_Chr2g0278011	XP_024632121.1,XP_024632124.1,XP_024632126.1,XP_039686134.1,XP_039686135.1	uncharacterized protein, transcript variant X2	Medtr2g007250
+MtrunA17_Chr2g0279091;MtrunA17_Chr2g0279101	XP_003593193.2	pumilio homolog 2	Medtr2g008770
+MtrunA17_Chr2g0279371;MtrunA17_Chr2g0279381	XP_039686150.1	serine carboxypeptidase-like 18	Medtr2g009200
+MtrunA17_Chr2g0279461;MtrunA17_Chr2g0279471	XP_003593244.2	pyruvate decarboxylase 1	Medtr2g009330
+MtrunA17_Chr2g0280001;MtrunA17_Chr2g0280011	XP_003593326.3	cytochrome P450 89A2	Medtr2g010250
+MtrunA17_Chr2g0280101;MtrunA17_Chr2g0280111	XP_039686157.1	probable sphingolipid transporter spinster homolog 2	Medtr2g010370
+MtrunA17_Chr2g0280831;MtrunA17_Chr2g0280841	XP_039686257.1	G-type lectin S-receptor-like serine/threonine-protein kinase At1g11300	Medtr2g011340
+MtrunA17_Chr2g0281141;MtrunA17_Chr2g0281151	XP_024632200.1	heterogeneous nuclear ribonucleoprotein U-like protein 1	Medtr2g011780
+MtrunA17_Chr2g0283021;MtrunA17_Chr2g0283031	XP_003593674.1	uncharacterized protein	Medtr2g014890
+MtrunA17_Chr2g0283981;MtrunA17_Chr2g0283991	XP_024632230.1	protein MALE DISCOVERER 2	Medtr2g016320,Medtr2g016360
+MtrunA17_Chr2g0286071;MtrunA17_Chr2g0286081	XP_003593946.2	phospho-N-acetylmuramoyl-pentapeptide-transferase homolog, transcript variant X1	Medtr2g019630
+MtrunA17_Chr2g0287231;MtrunA17_Chr2g0287241	XP_003594095.2	elongation factor Tu, mitochondrial	Medtr2g021300
+MtrunA17_Chr2g0289901;MtrunA17_Chr2g0289911	XP_039686292.1	E3 ubiquitin-protein ligase UPL5	Medtr2g025810
+MtrunA17_Chr2g0291091;MtrunA17_Chr2g0291101	XP_039686027.1	RNA cytidine acetyltransferase 1	Medtr2g028030
+MtrunA17_Chr2g0292951;MtrunA17_Chr2g0292961	XP_003594601.2,XP_013463036.1,XP_013463038.1,XP_024632172.1,XP_039686339.1,XP_039686340.1	desmoplakin, transcript variant X4	Medtr2g031380
+MtrunA17_Chr2g0293061;MtrunA17_Chr2g0293071	XP_003594613.1	wall-associated receptor kinase-like 8	Medtr2g031520
+MtrunA17_Chr2g0300681;MtrunA17_Chr2g0300691	XP_013463552.2	protein FIP1	Medtr2g041690
+MtrunA17_Chr2g0301021;MtrunA17_Chr2g0301031	XP_024632754.1	subtilisin-like protease SBT4.8	Medtr2g042650
+MtrunA17_Chr2g0301931;MtrunA17_Chr2g0301941	XP_039686052.1	putative pectinesterase/pectinesterase inhibitor 45	Medtr2g044660
+MtrunA17_Chr2g0305541;MtrunA17_Chr2g0305551	XP_024630505.2	uncharacterized protein	Medtr0026s0210
+MtrunA17_Chr2g0308781;MtrunA17_Chr2g0308791	XP_013464131.1,XP_024631350.1,XP_039686542.1	DAR GTPase 2, mitochondrial, transcript variant X2	Medtr2g061470
+MtrunA17_Chr2g0310451;MtrunA17_Chr2g0310461	XP_024632831.1	topless-related protein 2	Medtr2g065670
+MtrunA17_Chr2g0312091;MtrunA17_Chr2g0312101	XP_003596201.1	uncharacterized protein	Medtr2g069480
+MtrunA17_Chr2g0312381;MtrunA17_Chr2g0312391	XP_039686579.1,XP_039686580.1,XP_039686581.1,XP_039686582.1	F-box/FBD/LRR-repeat protein At1g13570, transcript variant X2	Medtr2g064400
+MtrunA17_Chr2g0313421;MtrunA17_Chr2g0313431	XP_039686595.1	probable disease resistance protein At4g27220	Medtr2g071850,Medtr2g071960,Medtr2g071980
+MtrunA17_Chr2g0314181;MtrunA17_Chr2g0314191	XP_013464466.1	F-box/FBD/LRR-repeat protein At3g14710	Medtr2g072730
+MtrunA17_Chr2g0314691;MtrunA17_Chr2g0314701	XP_013464523.1	pectinesterase PPME1	Medtr2g073390
+MtrunA17_Chr2g0316411;MtrunA17_Chr2g0316421	XP_039686638.1,XP_039686639.1	DNA N6-methyl adenine demethylase, transcript variant X1	Medtr2g078220
+MtrunA17_Chr2g0319671;MtrunA17_Chr2g0319681	XP_003596663.1	homeobox-leucine zipper protein MERISTEM L1	Medtr2g083330
+MtrunA17_Chr2g0321151;MtrunA17_Chr2g0321161	XP_024632910.1	uncharacterized protein	Medtr2g086020
+MtrunA17_Chr2g0324861;MtrunA17_Chr2g0324871	XP_013465148.1	nuclear cap-binding protein subunit 2	Medtr2g090655
+MtrunA17_Chr2g0324981;MtrunA17_Chr2g0324991	XP_024633339.2	zinc finger protein MAGPIE	Medtr2g090745
+MtrunA17_Chr2g0325051;MtrunA17_Chr2g0325061	XP_024633104.1,XP_024633109.1,XP_039686712.1,XP_039686713.1,XP_039686714.1,XP_039686715.1,XP_039686716.1	neurofilament heavy polypeptide, transcript variant X3	Medtr2g090800
+MtrunA17_Chr2g0325741;MtrunA17_Chr2g0325751	XP_013465254.1	COP1-interactive protein 1	Medtr2g091325
+MtrunA17_Chr2g0326441;MtrunA17_Chr2g0326451	XP_003597215.2,XP_039686760.1,XP_039686761.1	beta-galactosidase 8, transcript variant X2	Medtr2g094020
+MtrunA17_Chr2g0326991;MtrunA17_Chr2g0327001	XP_013465324.1,XP_013465325.1,XP_024632508.1	helicase protein MOM1, transcript variant X3	Medtr2g095030
+MtrunA17_Chr2g0329861;MtrunA17_Chr2g0329871	XP_039687069.1	U-box domain-containing protein 52	Medtr2g099530
+MtrunA17_Chr2g0331331;MtrunA17_Chr2g0331341	XP_003597706.1,XP_024632623.1	protein JINGUBANG, transcript variant X2	Medtr2g101410
+MtrunA17_Chr2g0333911;MtrunA17_Chr2g0333921	XP_024633050.1,XP_024633051.1,XP_039686865.1	ABC transporter C family member 13, transcript variant X2	Medtr2g105190
+MtrunA17_Chr3g0077591;MtrunA17_Chr3g0077601	XP_003598047.1,XP_003598049.2,XP_039687123.1	splicing factor U2af large subunit B, transcript variant X2	Medtr3g005670
+MtrunA17_Chr3g0078351;MtrunA17_Chr3g0078361	XP_039688412.1	putative disease resistance RPP13-like protein 1	Medtr3g007190
+MtrunA17_Chr3g0079551;MtrunA17_Chr3g0079561	XP_003598266.2,XP_039688180.1	dehydrogenase/reductase SDR family member on chromosome X, transcript variant X3	Medtr3g009190
+MtrunA17_Chr3g0084621;MtrunA17_Chr3g0084631	XP_024635641.1	G-type lectin S-receptor-like serine/threonine-protein kinase At4g27290	Medtr3g020230
+MtrunA17_Chr3g0084651;MtrunA17_Chr3g0084661	XP_003598740.1	G-type lectin S-receptor-like serine/threonine-protein kinase At4g27290	Medtr3g020280
+MtrunA17_Chr3g0085531;MtrunA17_Chr3g0085541	XP_024630000.1	disease resistance protein RUN1	Medtr0468s0010
+MtrunA17_Chr3g0085711;MtrunA17_Chr3g0085721	XP_003598880.2	putative disease resistance protein RGA3	Medtr3g022920
+MtrunA17_Chr3g0087191;MtrunA17_Chr3g0087201	XP_013459122.1	beta-glucosidase 12	Medtr3g026280
+MtrunA17_Chr3g0088681;MtrunA17_Chr3g0088691	XP_024634443.1	F-box protein SKIP23	Medtr3g029870
+MtrunA17_Chr3g0089601;MtrunA17_Chr3g0089611	XP_003599370.1	putative disease resistance RPP13-like protein 1	Medtr3g032370
+MtrunA17_Chr3g0093041;MtrunA17_Chr3g0093051	XP_013459380.1	ABC transporter A family member 2	Medtr3g437990
+MtrunA17_Chr3g0094211;MtrunA17_Chr3g0094221	XP_013459327.1	uncharacterized protein	Medtr3g436400
+MtrunA17_Chr3g0096421;MtrunA17_Chr3g0096431	XP_024635429.1,XP_024635430.1,XP_039688361.1	proline--tRNA ligase, cytoplasmic, transcript variant X2	Medtr3g048190
+MtrunA17_Chr3g0097581;MtrunA17_Chr3g0097591	XP_039688325.1	uncharacterized protein	Medtr3g453030
+MtrunA17_Chr3g0098291;MtrunA17_Chr3g0098301	XP_003600008.1,XP_024634932.1,XP_024634933.1,XP_039687245.1	uncharacterized protein, transcript variant X1	Medtr3g050500
+MtrunA17_Chr3g0098781;MtrunA17_Chr3g0098791	XP_024635046.1	G-type lectin S-receptor-like serine/threonine-protein kinase At4g27290	Medtr3g051420
+MtrunA17_Chr3g0102801;MtrunA17_Chr3g0102811	XP_013460072.1	uncharacterized protein, transcript variant X1	Medtr3g461030
+MtrunA17_Chr3g0106451;MtrunA17_Chr3g0106461	XP_003599282.1	cation/H(+) symporter 13	Medtr3g031160
+MtrunA17_Chr3g0106571;MtrunA17_Chr3g0106581	XP_013460361.1	alanine--glyoxylate aminotransferase 2 homolog 2, mitochondrial	Medtr3g465800
+MtrunA17_Chr3g0108691;MtrunA17_Chr3g0108701	XP_024633767.1	bifunctional bis(5'-adenosyl)-triphosphatase/adenylylsulfatase FHIT	Medtr3g062940
+MtrunA17_Chr3g0109761;MtrunA17_Chr3g0109771	XP_003600631.2	UTP--glucose-1-phosphate uridylyltransferase	Medtr3g064480,Medtr3g064490
+MtrunA17_Chr3g0112371;MtrunA17_Chr3g0112381	XP_003600756.1,XP_039687342.1	ultraviolet-B receptor UVR8, transcript variant X1	Medtr3g069030
+MtrunA17_Chr3g0112481;MtrunA17_Chr3g0112491	XP_024635328.1,XP_024635329.1	folylpolyglutamate synthase, transcript variant X2	Medtr3g069160,Medtr3g069180
+MtrunA17_Chr3g0117151;MtrunA17_Chr3g0117161	XP_024633885.1	uncharacterized protein	Medtr3g077300
+MtrunA17_Chr3g0117241;MtrunA17_Chr3g0117251	XP_003601227.1,XP_039687418.1,XP_039687419.1	short-chain dehydrogenase TIC 32 B, chloroplastic, transcript variant X2	Medtr3g077410
+MtrunA17_Chr3g0119931;MtrunA17_Chr3g0119941	XP_003601463.2	triacylglycerol lipase 2	Medtr3g080980
+MtrunA17_Chr3g0120031;MtrunA17_Chr3g0120041	XP_013461117.1	triacylglycerol lipase 2	Medtr3g081060
+MtrunA17_Chr3g0120571;MtrunA17_Chr3g0120581	XP_003601496.2	uncharacterized membrane protein At3g27390	Medtr3g082330,Medtr3g082410
+MtrunA17_Chr3g0121491;MtrunA17_Chr3g0121511	XP_024633555.1	transcription initiation factor TFIID subunit 7	Medtr3g083880
+MtrunA17_Chr3g0122521;MtrunA17_Chr3g0122531	XP_013461219.1	uncharacterized protein	Medtr3g085395
+MtrunA17_Chr3g0123371;MtrunA17_Chr3g0123381	XP_003601876.2	D-cysteine desulfhydrase 2, mitochondrial	Medtr3g086360
+MtrunA17_Chr3g0123421;MtrunA17_Chr3g0123441	XP_003601884.2	protein ZINC INDUCED FACILITATOR 1	Medtr3g086440
+MtrunA17_Chr3g0125621;MtrunA17_Chr3g0125631	XP_039688022.1	inactive protein kinase SELMODRAFT_444075	Medtr3g088855
+MtrunA17_Chr3g0131831;MtrunA17_Chr3g0131841	XP_039687669.1	uncharacterized protein	Medtr3g098740
+MtrunA17_Chr3g0132911;MtrunA17_Chr3g0132921	XP_024634085.1	kinesin-like protein KIN-4C	Medtr3g100270
+MtrunA17_Chr3g0134471;MtrunA17_Chr3g0134481	XP_039687723.1	two-component response regulator ARR12	Medtr3g102600
+MtrunA17_Chr3g0135441;MtrunA17_Chr3g0135451	XP_039688044.1	uncharacterized protein	Medtr3g104070
+MtrunA17_Chr3g0135631;MtrunA17_Chr3g0135641	XP_003603139.1	far upstream element-binding protein 1	Medtr3g104280
+MtrunA17_Chr3g0136341;MtrunA17_Chr3g0136351	XP_013461848.1,XP_024634102.1,XP_024634103.1	myosin-15, transcript variant X1	Medtr3g105200
+MtrunA17_Chr3g0138131;MtrunA17_Chr3g0138141	XP_003603438.1	potassium channel AKT1	Medtr3g107720
+MtrunA17_Chr3g0139941;MtrunA17_Chr3g0139951	XP_024634048.1	protein tesmin/TSO1-like CXC 5	Medtr3g110122
+MtrunA17_Chr3g0140091;MtrunA17_Chr3g0140101	XP_024634338.1	lactoylglutathione lyase GLX1, transcript variant X2	Medtr3g110185
+MtrunA17_Chr3g0140201;MtrunA17_Chr3g0140211	XP_013462033.2,XP_024635529.1	ultraviolet-B receptor UVR8, transcript variant X1	Medtr3g109650
+MtrunA17_Chr3g0141441;MtrunA17_Chr3g0141451	XP_013462108.1	uncharacterized protein, transcript variant X1	Medtr3g111730
+MtrunA17_Chr3g0143571;MtrunA17_Chr3g0143581	XP_024634994.1,XP_039688125.1	high mobility group B protein 9, transcript variant X2	Medtr3g114920
+MtrunA17_Chr3g0144901;MtrunA17_Chr3g0144911	XP_003603968.1	phosphatidylinositol/phosphatidylcholine transfer protein SFH8	Medtr3g117100
+MtrunA17_Chr4g0004091;MtrunA17_Chr4g0004101	XP_013454724.1	malonate--CoA ligase	Medtr4g011790
+MtrunA17_Chr4g0004831;MtrunA17_Chr4g0004841	XP_024637728.1,XP_039689117.1	malonate--CoA ligase, transcript variant X2	Medtr4g013210
+MtrunA17_Chr4g0006831;MtrunA17_Chr4g0006841	XP_003604703.1	vacuolar cation/proton exchanger 3	Medtr4g016720
+MtrunA17_Chr4g0007611;MtrunA17_Chr4g0007621	XP_013454883.1	ammonium transporter 2	Medtr4g017820
+MtrunA17_Chr4g0009991;MtrunA17_Chr4g0010001	XP_024636162.2	two-component response regulator ARR14	Medtr4g021855
+MtrunA17_Chr4g0010071;MtrunA17_Chr4g0010081	XP_024636163.1	dynamin-2B	Medtr4g022340
+MtrunA17_Chr4g0010411;MtrunA17_Chr4g0010421	XP_003605013.3	protein EMSY-LIKE 3	Medtr4g022860
+MtrunA17_Chr4g0011661;MtrunA17_Chr4g0011671	XP_024636182.2	probable disease resistance protein At4g27220	Medtr0602s0010,Medtr4g025430,Medtr4g025470
+MtrunA17_Chr4g0013971;MtrunA17_Chr4g0013981	XP_003605459.2	splicing factor U2af large subunit A, transcript variant X1	Medtr4g031680
+MtrunA17_Chr4g0014601;MtrunA17_Chr4g0014611	XP_039688456.1,XP_039688457.1	isoflavone 4'-O-methyltransferase, transcript variant X2	Medtr4g033170
+MtrunA17_Chr4g0015251;MtrunA17_Chr4g0015261	XP_039688562.1	NAD(P)H-quinone oxidoreductase subunit K, chloroplastic	Medtr0002s0630
+MtrunA17_Chr4g0016411;MtrunA17_Chr4g0016421	XP_039688983.1	NAD(P)H-quinone oxidoreductase subunit J, chloroplastic	Medtr0002s0630,Medtr4g051225,Medtr7g021790
+MtrunA17_Chr4g0018341;MtrunA17_Chr4g0018351	XP_013455341.1	endoglucanase 8	Medtr4g035955
+MtrunA17_Chr4g0018561;MtrunA17_Chr4g0018571	XP_013455375.2	GDSL esterase/lipase At5g22810	Medtr4g036375
+MtrunA17_Chr4g0019071;MtrunA17_Chr4g0019081	XP_013442399.1	purple acid phosphatase	Medtr0188s0020
+MtrunA17_Chr4g0019401;MtrunA17_Chr4g0019411	XP_024636243.2	cation/H(+) antiporter 28	Medtr4g037755
+MtrunA17_Chr4g0022041;MtrunA17_Chr4g0022051	XP_024630537.1	receptor-like protein EIX1	Medtr0017s0230,Medtr0061s0050
+MtrunA17_Chr4g0025131;MtrunA17_Chr4g0025141	XP_039689700.1	DEAD-box ATP-dependent RNA helicase 38	Medtr4g049910
+MtrunA17_Chr4g0025691;MtrunA17_Chr4g0025701	XP_039689129.1,XP_039689130.1,XP_039689131.1,XP_039689132.1	disease resistance protein RUN1, transcript variant X7	Medtr4g051662
+MtrunA17_Chr4g0025731;MtrunA17_Chr4g0025741	XP_039689126.1,XP_039689127.1,XP_039689128.1	disease resistance protein RUN1, transcript variant X2	Medtr4g051682
+MtrunA17_Chr4g0027561;MtrunA17_Chr4g0027571	XP_013455894.2	GDSL esterase/lipase At5g22810	Medtr4g056280
+MtrunA17_Chr4g0033171;MtrunA17_Chr4g0033181	XP_013456242.1	linoleate 13S-lipoxygenase 2-1, chloroplastic	Medtr4g066170
+MtrunA17_Chr4g0033811;MtrunA17_Chr4g0033821	XP_003606825.2,XP_039689952.1,XP_039689953.1	ribosome biogenesis protein BMS1 homolog, transcript variant X3	Medtr4g068150
+MtrunA17_Chr4g0034461;MtrunA17_Chr4g0034471	XP_013456368.1	4-hydroxy-3-methylbut-2-enyl diphosphate reductase, chloroplastic	Medtr4g069070
+MtrunA17_Chr4g0037051;MtrunA17_Chr4g0037061	XP_039689733.1	pre-rRNA-processing protein ESF1	Medtr4g073330
+MtrunA17_Chr4g0037111;MtrunA17_Chr4g0037121	XP_003607198.1	synaptotagmin-1	Medtr4g073400
+MtrunA17_Chr4g0037581;MtrunA17_Chr4g0037591	XP_013456507.1,XP_024637883.1,XP_024637885.1,XP_024637886.1	uncharacterized protein, transcript variant X2	Medtr4g074120
+MtrunA17_Chr4g0039861;MtrunA17_Chr4g0039871	XP_003607431.1,XP_024638463.1,XP_024638464.1,XP_024638466.1,XP_024638467.1,XP_024638468.1,XP_024638470.1,XP_024638471.1,XP_024638472.1,XP_039689365.1,XP_039689366.1	mitochondrial import inner membrane translocase subunit TIM22-4, transcript variant X9	Medtr4g077950
+MtrunA17_Chr4g0042311;MtrunA17_Chr4g0042321	XP_024637734.2	protein NAP1	Medtr4g081610
+MtrunA17_Chr4g0043121;MtrunA17_Chr4g0043131	XP_024637771.1,XP_024637772.1	probable methyltransferase PMT5, transcript variant X1	Medtr4g083030
+MtrunA17_Chr4g0046211;MtrunA17_Chr4g0046221	XP_013456912.1	rac-like GTP-binding protein RAC13	Medtr4g088055
+MtrunA17_Chr4g0048651;MtrunA17_Chr4g0048661	XP_003608283.2	G-type lectin S-receptor-like serine/threonine-protein kinase RKS1	Medtr4g091690
+MtrunA17_Chr4g0050951;MtrunA17_Chr4g0050961	XP_024638798.2	protein RDM16	Medtr4g094355
+MtrunA17_Chr4g0052751;MtrunA17_Chr4g0052771	XP_024637285.1	uncharacterized protein	Medtr4g094742
+MtrunA17_Chr4g0054111;MtrunA17_Chr4g0054121	XP_003608531.1,XP_039689776.1	pentatricopeptide repeat-containing protein At5g67570, chloroplastic, transcript variant X1	Medtr4g097120
+MtrunA17_Chr4g0057511;MtrunA17_Chr4g0057521	XP_039688734.1	subtilisin-like protease SBT5.4	Medtr4g103490
+MtrunA17_Chr4g0059831;MtrunA17_Chr4g0059851	XP_013457859.2	HIPL1 protein	Medtr4g107400
+MtrunA17_Chr4g0060281;MtrunA17_Chr4g0060301	XP_013457885.2,XP_039689045.1,XP_039689046.1	anamorsin homolog, transcript variant X2	Medtr4g108000
+MtrunA17_Chr4g0060411;MtrunA17_Chr4g0060421	XP_039688741.1	ABC transporter A family member 7	Medtr4g108163
+MtrunA17_Chr4g0061531;MtrunA17_Chr4g0061541	XP_013458005.1	nuclear transport factor 2, transcript variant X1	Medtr4g109640
+MtrunA17_Chr4g0062991;MtrunA17_Chr4g0063001	XP_003609221.3,XP_013458069.1,XP_039689467.1	GDP-fucose transporter 1, transcript variant X2	Medtr4g113270
+MtrunA17_Chr4g0064671;MtrunA17_Chr4g0064681	XP_003609454.2	ubiquitin C-terminal hydrolase 22	Medtr4g115880
+MtrunA17_Chr4g0065341;MtrunA17_Chr4g0065351	XP_039689363.1,XP_039689364.1	sugar transport protein 7, transcript variant X2	Medtr4g116790
+MtrunA17_Chr4g0066021;MtrunA17_Chr4g0066031	XP_039688756.1	F-box/kelch-repeat protein At3g06240	Medtr4g117750
+MtrunA17_Chr4g0066591;MtrunA17_Chr4g0066601	XP_003609565.1	serine/arginine-rich SC35-like splicing factor SCL28	Medtr4g118630
+MtrunA17_Chr4g0069911;MtrunA17_Chr4g0069921	XP_003609938.1,XP_024637820.1	conserved oligomeric Golgi complex subunit 3, transcript variant X2	Medtr4g124570
+MtrunA17_Chr4g0072631;MtrunA17_Chr4g0072641	XP_003610152.3	probable xyloglucan endotransglucosylase/hydrolase protein 23	Medtr4g128570
+MtrunA17_Chr5g0395411;MtrunA17_Chr5g0395421	XP_024638983.2	probable cyclic nucleotide-gated ion channel 20, chloroplastic	Medtr5g007630
+MtrunA17_Chr5g0397171;MtrunA17_Chr5g0397181	XP_003611057.1,XP_024640938.1	endoglucanase, transcript variant X2	Medtr5g009970
+MtrunA17_Chr5g0398551;MtrunA17_Chr5g0398571	XP_003611216.1	protein DETOXIFICATION 56	Medtr5g011540
+MtrunA17_Chr5g0399421;MtrunA17_Chr5g0399431	XP_003611337.3,XP_024639558.1,XP_039690800.1	DNA mismatch repair protein MSH4, transcript variant X2	Medtr5g012900
+MtrunA17_Chr5g0399781;MtrunA17_Chr5g0399791	XP_003611383.2	GATA transcription factor 26	Medtr5g013370
+MtrunA17_Chr5g0403441;MtrunA17_Chr5g0403451	XP_003611900.1	cytochrome P450 704B1	Medtr5g019140
+MtrunA17_Chr5g0403541;MtrunA17_Chr5g0403551	XP_003611914.3	calcium uniporter protein 2, mitochondrial	Medtr5g019350
+MtrunA17_Chr5g0404081;MtrunA17_Chr5g0404091	XP_024640461.2	protein GAMETE EXPRESSED 2	Medtr5g020160
+MtrunA17_Chr5g0404181;MtrunA17_Chr5g0404191	XP_003612008.2,XP_013453530.1	sugar transporter ERD6-like 6, transcript variant X2	Medtr5g020270
+MtrunA17_Chr5g0404761;MtrunA17_Chr5g0404771	XP_003612083.2	probable methyltransferase PMT27	Medtr5g021100
+MtrunA17_Chr5g0404801;MtrunA17_Chr5g0404811	XP_003612089.1,XP_024640907.1	protein WALLS ARE THIN 1, transcript variant X1	Medtr5g021160
+MtrunA17_Chr5g0405061;MtrunA17_Chr5g0405071	XP_003612119.2,XP_024640311.1	zinc finger CCCH domain-containing protein 44, transcript variant X1	Medtr5g021500
+MtrunA17_Chr5g0409151;MtrunA17_Chr5g0409171	XP_039690822.1	formin-like protein 14	Medtr5g026645
+MtrunA17_Chr5g0409681;MtrunA17_Chr5g0409691	XP_039690542.1	uncharacterized protein	Medtr5g027350
+MtrunA17_Chr5g0410861;MtrunA17_Chr5g0410871	XP_024639009.1	mitogen-activated protein kinase kinase 10	Medtr5g029670
+MtrunA17_Chr5g0411851;MtrunA17_Chr5g0411861	XP_024639222.1	probable mannitol dehydrogenase	Medtr5g031290
+MtrunA17_Chr5g0413181;MtrunA17_Chr5g0413191	XP_003613181.2	2-phytyl-1,4-beta-naphthoquinone methyltransferase, chloroplastic	Medtr5g033700
+MtrunA17_Chr5g0415881;MtrunA17_Chr5g0415891	XP_013453762.1	uncharacterized protein At1g27050	Medtr5g038225
+MtrunA17_Chr5g0419951;MtrunA17_Chr5g0419961	XP_024640582.1	receptor-like protein 7	Medtr5g046350
+MtrunA17_Chr5g0420571;MtrunA17_Chr5g0420581	XP_024641024.1	dipeptidyl aminopeptidase BI	Medtr5g048280
+MtrunA17_Chr5g0423881;MtrunA17_Chr5g0423891	XP_003614709.2	senescence-induced receptor-like serine/threonine-protein kinase	Medtr5g058090
+MtrunA17_Chr5g0427801;MtrunA17_Chr5g0427811	XP_003615337.2	BTB/POZ domain-containing protein At2g30600	Medtr5g066730
+MtrunA17_Chr5g0428581;MtrunA17_Chr5g0428591	XP_003615455.1	cysteine-rich receptor-like protein kinase 10	Medtr5g068260
+MtrunA17_Chr5g0430531;MtrunA17_Chr5g0430541	XP_003615732.2,XP_024639932.1	disease resistance protein RUN1, transcript variant X2	Medtr5g071610
+MtrunA17_Chr5g0430761;MtrunA17_Chr5g0430771	XP_003615753.2	6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase	Medtr5g071900
+MtrunA17_Chr5g0434181;MtrunA17_Chr5g0434191	XP_024640214.1	probable dolichyl pyrophosphate Glc1Man9GlcNAc2 alpha-1,3-glucosyltransferase	Medtr5g077540
+MtrunA17_Chr5g0434271;MtrunA17_Chr5g0434281	XP_039690674.1	phenylalanine--tRNA ligase beta subunit, cytoplasmic	Medtr5g077610
+MtrunA17_Chr5g0435231;MtrunA17_Chr5g0435241	XP_003616406.1	serine/arginine-rich SC35-like splicing factor SCL30	Medtr5g079870
+MtrunA17_Chr5g0437921;MtrunA17_Chr5g0437931	XP_039690228.1	uncharacterized protein	Medtr5g083740
+MtrunA17_Chr5g0439361;MtrunA17_Chr5g0439371	XP_003616929.1	protein ACCELERATED CELL DEATH 6	Medtr5g085830
+MtrunA17_Chr5g0440741;MtrunA17_Chr5g0440751	XP_024639128.2	transcription factor MYBS3	Medtr5g088060,Medtr5g488160
+MtrunA17_Chr5g0444181;MtrunA17_Chr5g0444191	XP_013454393.1	calcium-dependent protein kinase	Medtr5g092815
+MtrunA17_Chr5g0444681;MtrunA17_Chr5g0444691	XP_003617617.1	protein suppressor of white apricot, transcript variant X1	Medtr5g093560
+MtrunA17_Chr5g0444951;MtrunA17_Chr5g0444961	XP_003617651.2,XP_013454407.1,XP_024640947.1	uncharacterized protein, transcript variant X3	Medtr5g093940
+MtrunA17_Chr5g0446041;MtrunA17_Chr5g0446051	XP_024640819.2	nardilysin-like	Medtr5g095180
+MtrunA17_Chr5g0447301;MtrunA17_Chr5g0447311	XP_003617922.1	cytosolic enolase 3	Medtr5g096970
+MtrunA17_Chr6g0450881;MtrunA17_Chr6g0450891	XP_013450814.2	peptidyl-prolyl cis-trans isomerase CYP38, chloroplastic	Medtr6g007607
+MtrunA17_Chr6g0451181;MtrunA17_Chr6g0451191	XP_013450844.1	WAT1-related protein At3g28050	Medtr6g007743
+MtrunA17_Chr6g0456811;MtrunA17_Chr6g0456821	XP_013451252.1	probable isoprenylcysteine alpha-carbonyl methylesterase ICMEL2	Medtr6g016980
+MtrunA17_Chr6g0458371;MtrunA17_Chr6g0458381	XP_013451350.1	cystinosin homolog	Medtr6g022210
+MtrunA17_Chr6g0460121;MtrunA17_Chr6g0460131	XP_003618897.2,XP_024641420.1	caffeoylshikimate esterase, transcript variant X2	Medtr6g025610
+MtrunA17_Chr6g0460521;MtrunA17_Chr6g0460531	XP_013451493.1	protein DETOXIFICATION 21	Medtr6g027190
+MtrunA17_Chr6g0462691;MtrunA17_Chr6g0462701	XP_024642151.2	heat shock cognate 70 kDa protein	Medtr6g033855
+MtrunA17_Chr6g0463391;MtrunA17_Chr6g0463401	XP_013451786.1	ABC transporter C family member 10	Medtr6g034755
+MtrunA17_Chr6g0464521;MtrunA17_Chr6g0464531	XP_024641942.1	polypyrimidine tract-binding protein homolog 3	Medtr6g043520
+MtrunA17_Chr6g0474061;MtrunA17_Chr6g0474071	XP_013452556.1,XP_013452557.1	ABC transporter B family member 28, transcript variant X2	Medtr6g465300
+MtrunA17_Chr6g0474751;MtrunA17_Chr6g0474761	XP_013443548.1,XP_024630586.1	disease resistance protein RPV1, transcript variant X2	Medtr0007s0140
+MtrunA17_Chr6g0474961;MtrunA17_Chr6g0474971	XP_024630157.2	cysteine-rich receptor-like protein kinase 6	Medtr0264s0030
+MtrunA17_Chr6g0474991;MtrunA17_Chr6g0475001	XP_024641490.2	cysteine-rich receptor-like protein kinase 10	Medtr6g463830
+MtrunA17_Chr6g0475951;MtrunA17_Chr6g0475961	XP_024642009.1	polyubiquitin-like	Medtr6g061930
+MtrunA17_Chr6g0475991;MtrunA17_Chr6g0476001	XP_013452607.1,XP_039691051.1	pre-mRNA-splicing factor ATP-dependent RNA helicase DEAH1, transcript variant X1	Medtr6g061840
+MtrunA17_Chr6g0478121;MtrunA17_Chr6g0478141	XP_003619789.2	uncharacterized protein, transcript variant X2	Medtr6g068990
+MtrunA17_Chr6g0478591;MtrunA17_Chr6g0478601	XP_013452653.1,XP_024641998.1	probable serine/threonine protein kinase IREH1, transcript variant X2	Medtr6g470940
+MtrunA17_Chr6g0480601;MtrunA17_Chr6g0480611	XP_013452778.1	DNA polymerase epsilon subunit B	Medtr6g075170
+MtrunA17_Chr6g0481221;MtrunA17_Chr6g0481231	XP_039682543.1,XP_039682544.1,XP_039682546.1,XP_039682547.1	disease resistance protein RPP4, transcript variant X1	Medtr0277s0010
+MtrunA17_Chr6g0483831;MtrunA17_Chr6g0483841	XP_024641506.1	LEAF RUST 10 DISEASE-RESISTANCE proteinUS RECEPTOR-LIKE PROTEIN KINASE-like 1.1	Medtr6g082890
+MtrunA17_Chr6g0485791;MtrunA17_Chr6g0485801	XP_024641228.1,XP_024641229.1,XP_024641230.1,XP_024641231.1,XP_039682671.1	tRNA(Ile)-lysidine synthase, transcript variant X1	Medtr6g087530
+MtrunA17_Chr6g0488191;MtrunA17_Chr6g0488201	XP_039691110.1	protein FORGETTER 1	Medtr6g091930
+MtrunA17_Chr7g0218031;MtrunA17_Chr7g0218041	XP_024626450.2	ent-copalyl diphosphate synthase, chloroplastic	Medtr7g011770
+MtrunA17_Chr7g0223051;MtrunA17_Chr7g0223061	XP_003621847.1,XP_024627240.1,XP_039683683.1,XP_039683684.1	putative pentatricopeptide repeat-containing protein At4g17915, transcript variant X1	Medtr7g024140
+MtrunA17_Chr7g0223351;MtrunA17_Chr7g0223354	XP_013447883.1	uncharacterized N-acetyltransferase p20	Medtr7g024765
+MtrunA17_Chr7g0223551;MtrunA17_Chr7g0223561	XP_024626132.2	pentatricopeptide repeat-containing protein At4g21880, mitochondrial	Medtr7g025530
+MtrunA17_Chr7g0223861;MtrunA17_Chr7g0223871	XP_024626556.1	heat shock 70 kDa protein	Medtr7g026180
+MtrunA17_Chr7g0224481;MtrunA17_Chr7g0224491	XP_039683760.1	homeobox-leucine zipper protein HDG11	Medtr7g427700,Medtr7g427710
+MtrunA17_Chr7g0225631;MtrunA17_Chr7g0225641	XP_024627295.2,XP_024627296.2	RNA pseudouridine synthase 3, mitochondrial, transcript variant X2	Medtr7g029385
+MtrunA17_Chr7g0228131;MtrunA17_Chr7g0228141	XP_013448201.1,XP_024627209.1	DNA replication ATP-dependent helicase/nuclease JHS1, transcript variant X1	Medtr7g034575
+MtrunA17_Chr7g0229331;MtrunA17_Chr7g0229341	XP_039683458.1	NAD(P)H-quinone oxidoreductase subunit J, chloroplastic	Medtr0002s0630,Medtr4g035040,Medtr7g021800
+MtrunA17_Chr7g0231531;MtrunA17_Chr7g0231541	XP_039683338.1	probable leucine-rich repeat receptor-like protein kinase At1g35710	Medtr7g039330
+MtrunA17_Chr7g0232521;MtrunA17_Chr7g0232531	XP_024625948.1	uncharacterized protein	Medtr7g446270
+MtrunA17_Chr7g0236521;MtrunA17_Chr7g0236531	XP_024626675.1	G-type lectin S-receptor-like serine/threonine-protein kinase At1g11330	Medtr7g056623
+MtrunA17_Chr7g0237721;MtrunA17_Chr7g0237731	XP_003622989.2,XP_024626010.1,XP_024626014.1,XP_024626015.1	general transcription factor 3C polypeptide 5, transcript variant X1	Medtr7g059160
+MtrunA17_Chr7g0238831;MtrunA17_Chr7g0238841	XP_013448869.1,XP_039684171.1	cycloartenol synthase, transcript variant X1	Medtr7g062020
+MtrunA17_Chr7g0239741;MtrunA17_Chr7g0239751	XP_013448977.2	uncharacterized protein, transcript variant X1	Medtr7g063670
+MtrunA17_Chr7g0242661;MtrunA17_Chr7g0242671	XP_024627034.1	phosphoinositide phosphatase SAC8	Medtr7g068890
+MtrunA17_Chr7g0243411;MtrunA17_Chr7g0243421	XP_024625928.2,XP_024625929.2,XP_039684241.1	protein DETOXIFICATION 44, chloroplastic, transcript variant X2	Medtr7g070210
+MtrunA17_Chr7g0246411;MtrunA17_Chr7g0246421	XP_003623806.1	probable fructokinase-7	Medtr7g075860
+MtrunA17_Chr7g0246871;MtrunA17_Chr7g0246881	XP_003623859.1	digalactosyldiacylglycerol synthase 2, chloroplastic	Medtr7g076400
+MtrunA17_Chr7g0247771;MtrunA17_Chr7g0247781	XP_003623963.3	mediator of RNA polymerase II transcription subunit 12	Medtr7g077700
+MtrunA17_Chr7g0249381;MtrunA17_Chr7g0249391	XP_003624182.1	basic leucine zipper and W2 domain-containing protein 2	Medtr7g080110
+MtrunA17_Chr7g0249961;MtrunA17_Chr7g0249971	XP_003624250.1	UDP-glycosyltransferase 74G1	Medtr7g080935
+MtrunA17_Chr7g0257121;MtrunA17_Chr7g0257131	XP_003625106.2,XP_039683640.1	DNA topoisomerase 2-binding protein 1, transcript variant X1	Medtr7g090980
+MtrunA17_Chr7g0257731;MtrunA17_Chr7g0257741	XP_013449630.1	probable galactinol--sucrose galactosyltransferase 2	Medtr7g091880
+MtrunA17_Chr7g0261631;MtrunA17_Chr7g0261641	XP_003625332.2,XP_013449932.1	phospholipid--sterol O-acyltransferase, transcript variant X3	Medtr7g098010
+MtrunA17_Chr7g0268001;MtrunA17_Chr7g0268011	XP_024626855.2	pentatricopeptide repeat-containing protein At5g06540	Medtr7g106930
+MtrunA17_Chr7g0268101;MtrunA17_Chr7g0268111	XP_013450275.1	D-lactate dehydrogenase [cytochrome], mitochondrial, transcript variant X1	Medtr7g107050
+MtrunA17_Chr7g0268501;MtrunA17_Chr7g0268521	XP_039683217.1	uncharacterized protein	Medtr7g107520
+MtrunA17_Chr7g0268881;MtrunA17_Chr7g0268891	XP_024626404.1	cullin-1	Medtr7g108340
+MtrunA17_Chr7g0269681;MtrunA17_Chr7g0269691	XP_013450387.1,XP_039684046.1	kinesin-like protein KIN-14I, transcript variant X2	Medtr7g109130
+MtrunA17_Chr7g0269711;MtrunA17_Chr7g0269721	XP_013450395.2	protein DEHYDRATION-INDUCED 19 homolog 3	Medtr7g109145
+MtrunA17_Chr7g0270001;MtrunA17_Chr7g0270011	XP_024626863.2,XP_039684116.1	histone-lysine N-methyltransferase EZA1, transcript variant X1	Medtr7g109560
+MtrunA17_Chr7g0271331;MtrunA17_Chr7g0271341	XP_024627134.1	G patch domain-containing protein 8	Medtr7g111520
+MtrunA17_Chr7g0273151;MtrunA17_Chr7g0273161	XP_003626324.2	glutathione synthetase, chloroplastic	Medtr7g113890
+MtrunA17_Chr7g0273261;MtrunA17_Chr7g0273271	XP_003626331.2,XP_024627112.1	sugar transporter ERD6-like 5, transcript variant X3	Medtr7g113960
+MtrunA17_Chr7g0273921;MtrunA17_Chr7g0273931	XP_024626465.1,XP_024626466.1	multisubstrate pseudouridine synthase 7, transcript variant X1	Medtr7g114850
+MtrunA17_Chr7g0274501;MtrunA17_Chr7g0274511	XP_013450562.1,XP_013450563.2,XP_024627186.1,XP_039683688.1	uncharacterized protein, transcript variant X1	Medtr7g115570
+MtrunA17_Chr7g0275541;MtrunA17_Chr7g0275551	XP_003626561.2	THO complex subunit 2	Medtr7g117220
+MtrunA17_Chr7g0276501;MtrunA17_Chr7g0276511	XP_013450622.2	uncharacterized protein C594.04c	Medtr7g117475
+MtrunA17_Chr8g0334781;MtrunA17_Chr8g0334791	XP_003626724.2,XP_024629478.1	uncharacterized protein, transcript variant X1	Medtr8g006370
+MtrunA17_Chr8g0340051;MtrunA17_Chr8g0340061	XP_003626966.2,XP_039684346.1	G-type lectin S-receptor-like serine/threonine-protein kinase At1g11330, transcript variant X2	Medtr8g013560
+MtrunA17_Chr8g0341581;MtrunA17_Chr8g0341591	XP_013444258.2	dentin sialophosphoprotein	Medtr8g015620
+MtrunA17_Chr8g0342291;MtrunA17_Chr8g0342301	XP_013444353.1	mixed-amyrin synthase	Medtr8g016975
+MtrunA17_Chr8g0342731;MtrunA17_Chr8g0342741	XP_003627154.1	disease resistance-like protein DSC1	Medtr8g018260
+MtrunA17_Chr8g0343461;MtrunA17_Chr8g0343481	XP_013444426.1,XP_013444427.1,XP_024629092.1	polyadenylate-binding protein-interacting protein 3, transcript variant X1	Medtr8g019560
+MtrunA17_Chr8g0343701;MtrunA17_Chr8g0343721	XP_024629108.2	developmentally-regulated G-protein 2	Medtr8g020210
+MtrunA17_Chr8g0345801;MtrunA17_Chr8g0345811	XP_013444532.1	serine/threonine-protein kinase ATG1a	Medtr8g024100
+MtrunA17_Chr8g0350111;MtrunA17_Chr8g0350121	XP_024628480.1,XP_024628482.1	disease resistance protein RUN1, transcript variant X1	Medtr8g032420,Medtr8g433020
+MtrunA17_Chr8g0351731;MtrunA17_Chr8g0351741	XP_013445019.2	uncharacterized protein	Medtr8g036115
+MtrunA17_Chr8g0351891;MtrunA17_Chr8g0351901	XP_039684869.1,XP_039684870.1,XP_039684871.1,XP_039684872.1,XP_039684873.1,XP_039684874.1,XP_039684875.1,XP_039684876.1,XP_039684877.1	SURP and G-patch domain-containing protein 1-like protein, transcript variant X5	Medtr8g036260
+MtrunA17_Chr8g0352681;MtrunA17_Chr8g0352691	XP_024628656.1	aspartic proteinase CDR1	Medtr8g038310
+MtrunA17_Chr8g0353931;MtrunA17_Chr8g0353941	XP_039684951.1	uncharacterized protein	Medtr8g040850
+MtrunA17_Chr8g0354731;MtrunA17_Chr8g0354741	XP_013445176.3	CO(2)-response secreted protease	Medtr8g042670
+MtrunA17_Chr8g0358781;MtrunA17_Chr8g0358791	XP_013445225.2,XP_024627492.1	probable LRR receptor-like serine/threonine-protein kinase At1g56130, transcript variant X1	Medtr8g445800
+MtrunA17_Chr8g0364751;MtrunA17_Chr8g0364761	XP_003628697.1,XP_039685342.1	protein DETOXIFICATION 41, transcript variant X2	Medtr8g063590
+MtrunA17_Chr8g0365031;MtrunA17_Chr8g0365041	XP_024627397.2	potassium transporter 5	Medtr8g063900
+MtrunA17_Chr8g0368651;MtrunA17_Chr8g0368661	XP_024628127.1	S-adenosylmethionine decarboxylase proenzyme	Medtr8g069905
+MtrunA17_Chr8g0369861;MtrunA17_Chr8g0369871	XP_003629034.1	N-acylphosphatidylethanolamine synthase	Medtr8g072400
+MtrunA17_Chr8g0370141;MtrunA17_Chr8g0370151	XP_039685075.1	monosaccharide-sensing protein 2	Medtr8g073100
+MtrunA17_Chr8g0371691;MtrunA17_Chr8g0371701	XP_003629290.1,XP_024628576.1	multisite-specific tRNA:(cytosine-C(5))-methyltransferase trm4b, transcript variant X1	Medtr8g075430
+MtrunA17_Chr8g0373481;MtrunA17_Chr8g0373491	XP_003629469.1,XP_024629519.1	U1 small nuclear ribonucleoprotein 70 kDa, transcript variant X2	Medtr8g077840
+MtrunA17_Chr8g0374321;MtrunA17_Chr8g0374331	XP_003629540.2	probable copper-transporting ATPase HMA5	Medtr8g079250
+MtrunA17_Chr8g0374721;MtrunA17_Chr8g0374731	XP_003629591.3	uncharacterized protein	Medtr8g079820
+MtrunA17_Chr8g0377021;MtrunA17_Chr8g0377031	XP_039685114.1	polynucleotide 5'-hydroxyl-kinase NOL9	Medtr8g080150
+MtrunA17_Chr8g0379501;MtrunA17_Chr8g0379511	XP_003629826.2,XP_003629827.1	protein HIGH CHLOROPHYLL FLUORESCENCE PHENOTYPE 173, chloroplastic, transcript variant X1	Medtr8g087310
+MtrunA17_Chr8g0380071;MtrunA17_Chr8g0380081	XP_013446674.1,XP_024627669.1	exonuclease 1, transcript variant X2	Medtr8g087940
+MtrunA17_Chr8g0381381;MtrunA17_Chr8g0381391	XP_024628984.1	uncharacterized protein	Medtr8g089715
+MtrunA17_Chr8g0384361;MtrunA17_Chr8g0384371	XP_003630282.1	histone deacetylase 14	Medtr8g093800
+MtrunA17_Chr8g0386891;MtrunA17_Chr8g0386901	XP_013447035.1	kinesin-like protein KIN-14J	Medtr8g098230
+MtrunA17_Chr8g0387071;MtrunA17_Chr8g0387081	XP_024627736.1,XP_024627737.1,XP_024627738.1,XP_024627739.1	puromycin-sensitive aminopeptidase, transcript variant X2	Medtr8g098525
+MtrunA17_Chr8g0388311;MtrunA17_Chr8g0388321	XP_024627553.1	calcineurin B-like protein 7	Medtr8g099570
+MtrunA17_Chr8g0390181;MtrunA17_Chr8g0390201	XP_003630750.2	probable xyloglucan endotransglucosylase/hydrolase protein 26	Medtr8g102910
+MtrunA17_Chr8g0390981;MtrunA17_Chr8g0390991	XP_024629143.1,XP_024629144.1,XP_024629145.1,XP_024629146.1,XP_024629147.1,XP_024629148.1,XP_039684887.1	kinesin-like protein KIN-14C, transcript variant X2	Medtr8g104200
+MtrunA17_Chr0c19g0493781;MtrunA17_Chr0c19g0493791	XP_039685714.1,XP_039685715.1	sterol 3-beta-glucosyltransferase UGT80A2, transcript variant X2	Medtr7g079430
+MtrunA17_Chr0c27g0493891;MtrunA17_Chr0c27g0493901	XP_039685719.1	uncharacterized protein	Medtr4g125330
+MtrunA17_CPg0492431;MtrunA17_CPg0492451	YP_001381686.1		Medtr0002s0310,Medtr1g088510,Medtr3g035660
+MtrunA17_CPg0492721;MtrunA17_CPg0492731	YP_001381704.1		Medtr4g034690

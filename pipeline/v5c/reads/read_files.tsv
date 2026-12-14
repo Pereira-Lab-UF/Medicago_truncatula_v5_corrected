@@ -1,0 +1,33 @@
+# Public Illumina reads of genomic DNA of Medicago truncatula A17 used in the read test of release 2 (ENA FASTQ files).
+# max_bytes: how much of the compressed file was read (0 = the whole file). max_reads: how many reads of that part were
+# counted (0 = all of them). Reads are used as single reads (no pairing).
+# kind (optional, default wgs): wgs = whole-genome shotgun reads; hic = reads of a Hi-C library in one interleaved file
+#         (records /1 and /2). A Hi-C library is amplified and its coverage is uneven, so duplicate read pairs are counted
+#         once (probecount -U) and the set is never used to conclude that a haplotype is absent (read_evidence.py).
+# tandem_control_bytes (optional): how much of the file was read to count the control tandem repeats, from which the
+#         slippage rates of the read set are measured (build_controls_tandem.py); empty = max_bytes, the same reads.
+# HM101 = SRR1028837, US Medicago HapMap, 'Jemalong_A17_Varma_Texas_1998' (HM101), GAIIx 2x151
+# EMS   = SRR8468999, A17 EMS mutant line 'api', INRA Toulouse (PRJNA516327; the institute that built v5), HiSeq 2x100
+# IBRC  = DRR030129, Mt-A17, Japan (PRJDB3509), HiSeq 2x100
+# JCVI  = SRR965430, 'Medicago-A17-PE-200', JCVI (PRJNA10791; the institute that built Mt4.0), HiSeq 2x101
+# EPISYM = SRR6687522, SRR6687532, SRR6687534, SRR6687523: input DNA (not immunoprecipitated) of the ChIP-seq experiments
+#         'MEDTR-EPISYM' on A17 nodules and roots, LIPM INRA-CNRS Toulouse, in the BioProject of the v5 assembly itself
+#         (PRJNA431767), NextSeq 500 1x76. Whole-genome reads of the A17 stock of the laboratory that built v5.
+# LZU   = SRR20307482, 'HiC of A17', Lanzhou University (PRJNA771923), NovaSeq 2x150, 563.7 million read pairs. The file
+#         is registered as PacBio 'subreads' in the archive; it holds interleaved Illumina read pairs. It is one gzip
+#         stream of 61 GB that cannot be resumed; the first 905 million reads (452.5 million pairs, 80 % of the file)
+#         were counted, which is where the stream of this build ended.
+read_set	label	url	max_bytes	max_reads	kind	tandem_control_bytes
+HM101	HM101_R1	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR102/007/SRR1028837/SRR1028837_1.fastq.gz	0	0
+HM101	HM101_R2	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR102/007/SRR1028837/SRR1028837_2.fastq.gz	0	0
+EMS	EMS_R1	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR846/009/SRR8468999/SRR8468999_1.fastq.gz	6000000000	0
+EMS	EMS_R2	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR846/009/SRR8468999/SRR8468999_2.fastq.gz	3500000000	0
+IBRC	IBRC_R1	https://ftp.sra.ebi.ac.uk/vol1/fastq/DRR030/DRR030129/DRR030129_1.fastq.gz	0	0
+IBRC	IBRC_R2	https://ftp.sra.ebi.ac.uk/vol1/fastq/DRR030/DRR030129/DRR030129_2.fastq.gz	0	0
+JCVI	JCVI_R1	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR965/SRR965430/SRR965430_1.fastq.gz	3000000000	0
+JCVI	JCVI_R2	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR965/SRR965430/SRR965430_2.fastq.gz	4000000000	0
+EPISYM	EPISYM_N1	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR668/002/SRR6687522/SRR6687522.fastq.gz	2500000000	15000000
+EPISYM	EPISYM_N2	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR668/002/SRR6687532/SRR6687532.fastq.gz	2500000000	20000000
+EPISYM	EPISYM_R1	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR668/004/SRR6687534/SRR6687534.fastq.gz	2500000000	15000000
+EPISYM	EPISYM_R2	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR668/003/SRR6687523/SRR6687523.fastq.gz	2500000000	25000000
+LZU	LZU_HiC	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR203/082/SRR20307482/SRR20307482_subreads.fastq.gz	0	905000000	hic	20000000000

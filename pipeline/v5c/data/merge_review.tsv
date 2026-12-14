@@ -1,0 +1,1418 @@
+pieces	release1_gene_id	audit_verdict	manual_verdict	evidence_tier	independent_supports	reason
+MtrunA17_Chr0c01g0489391;MtrunA17_Chr0c01g0489401	MtrunA17_Chr0c01g0489391			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr0c09g0493531;MtrunA17_Chr0c09g0493541	MtrunA17_Chr0c09g0493541			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0146211;MtrunA17_Chr1g0146221	MtrunA17_Chr1g0146221			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0146611;MtrunA17_Chr1g0146621	MtrunA17_Chr1g0146611			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0146941;MtrunA17_Chr1g0146951;MtrunA17_Chr1g0146961;MtrunA17_Chr1g0146971;MtrunA17_Chr1g0146981;MtrunA17_Chr1g0146991	MtrunA17_Chr1g0146941		TRUE	A1: 1 independent support, no contra	1	SMC-hinge/DMS3-like, 6 pieces (5 labelled En/Spm) end-to-end and complementary; RefSeq, BRAKER3 agree
+MtrunA17_Chr1g0147281;MtrunA17_Chr1g0147291	MtrunA17_Chr1g0147281			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0147721;MtrunA17_Chr1g0147731	MtrunA17_Chr1g0147721			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0147741;MtrunA17_Chr1g0147751	MtrunA17_Chr1g0147751			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0147771;MtrunA17_Chr1g0147781;MtrunA17_Chr1g0147791;MtrunA17_Chr1g0147801;MtrunA17_Chr1g0147811	MtrunA17_Chr1g0147811		PLAUSIBLE	A0: no independent support, no contra	0	TOP1 type IA, 5 pieces; only RefSeq (template); homology partial
+MtrunA17_Chr1g0148291;MtrunA17_Chr1g0148301	MtrunA17_Chr1g0148301			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0149251;MtrunA17_Chr1g0149261	MtrunA17_Chr1g0149261			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0149531;MtrunA17_Chr1g0149541	MtrunA17_Chr1g0149531			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0149861;MtrunA17_Chr1g0149871	MtrunA17_Chr1g0149871			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0150031;MtrunA17_Chr1g0150041	MtrunA17_Chr1g0150041			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0150091;MtrunA17_Chr1g0150101	MtrunA17_Chr1g0150101			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0150341;MtrunA17_Chr1g0150351	MtrunA17_Chr1g0150351			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0150641;MtrunA17_Chr1g0150651	MtrunA17_Chr1g0150641			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0151861;MtrunA17_Chr1g0151871	MtrunA17_Chr1g0151861			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0152321;MtrunA17_Chr1g0152331	MtrunA17_Chr1g0152331			B1: 1 contradicting line	1	
+MtrunA17_Chr1g0152351;MtrunA17_Chr1g0152361	MtrunA17_Chr1g0152351			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0152691;MtrunA17_Chr1g0152701	MtrunA17_Chr1g0152701			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0152961;MtrunA17_Chr1g0152971	MtrunA17_Chr1g0152971			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0153921;MtrunA17_Chr1g0153931	MtrunA17_Chr1g0153931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0154161;MtrunA17_Chr1g0154171;MtrunA17_Chr1g0154191;MtrunA17_Chr1g0154211	MtrunA17_Chr1g0154161	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	four curated VRN1 genes (MtVRN1.7-1.10) -> 369-aa chimera, two pieces 0 % covered; 0 bridge reads vs internal 12, 117-209 unique reads per piece
+MtrunA17_Chr1g0154281;MtrunA17_Chr1g0154291	MtrunA17_Chr1g0154281			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0154331;MtrunA17_Chr1g0154341	MtrunA17_Chr1g0154341			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0154441;MtrunA17_Chr1g0154451	MtrunA17_Chr1g0154451			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0154971;MtrunA17_Chr1g0154981	MtrunA17_Chr1g0154981			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0154991;MtrunA17_Chr1g0155001	MtrunA17_Chr1g0155001			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0155451;MtrunA17_Chr1g0155461	MtrunA17_Chr1g0155461			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0155471;MtrunA17_Chr1g0155481;MtrunA17_Chr1g0155491	MtrunA17_Chr1g0155491			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0155941;MtrunA17_Chr1g0155951	MtrunA17_Chr1g0155951			B1: 1 contradicting line	1	
+MtrunA17_Chr1g0157221;MtrunA17_Chr1g0157231;MtrunA17_Chr1g0157241	MtrunA17_Chr1g0157241			B1: 1 contradicting line	0	
+MtrunA17_Chr1g0157411;MtrunA17_Chr1g0157421	MtrunA17_Chr1g0157411			B1: 1 contradicting line	2	
+MtrunA17_Chr1g0157561;MtrunA17_Chr1g0157571	MtrunA17_Chr1g0157571			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0157841;MtrunA17_Chr1g0157851	MtrunA17_Chr1g0157841			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0157891;MtrunA17_Chr1g0157901	MtrunA17_Chr1g0157891			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0157951;MtrunA17_Chr1g0157961	MtrunA17_Chr1g0157961			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0158001;MtrunA17_Chr1g0158011	MtrunA17_Chr1g0158001			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0158161;MtrunA17_Chr1g0158171	MtrunA17_Chr1g0158161			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0158211;MtrunA17_Chr1g0158221	MtrunA17_Chr1g0158221			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0158231;MtrunA17_Chr1g0158241	MtrunA17_Chr1g0158241			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0158331;MtrunA17_Chr1g0158341	MtrunA17_Chr1g0158331			B2: >=2 contradicting lines	1	
+MtrunA17_Chr1g0158441;MtrunA17_Chr1g0158461	MtrunA17_Chr1g0158461			B1: 1 contradicting line	1	
+MtrunA17_Chr1g0158611;MtrunA17_Chr1g0158621	MtrunA17_Chr1g0158621			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr1g0159211;MtrunA17_Chr1g0159221	MtrunA17_Chr1g0159211	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 89.3%/1.0 identical) fused: merged 222 aa vs pieces 223;223 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr1g0159491;MtrunA17_Chr1g0159501	MtrunA17_Chr1g0159491			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0159631;MtrunA17_Chr1g0159641	MtrunA17_Chr1g0159641			B1: 1 contradicting line	2	
+MtrunA17_Chr1g0159811;MtrunA17_Chr1g0159821	MtrunA17_Chr1g0159821			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0159851;MtrunA17_Chr1g0159861	MtrunA17_Chr1g0159861			B1: 1 contradicting line	2	
+MtrunA17_Chr1g0160631;MtrunA17_Chr1g0160661	MtrunA17_Chr1g0160661			B1: 1 contradicting line	0	
+MtrunA17_Chr1g0160671;MtrunA17_Chr1g0160681	MtrunA17_Chr1g0160671			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0160991;MtrunA17_Chr1g0161001	MtrunA17_Chr1g0160991			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0161391;MtrunA17_Chr1g0161401;MtrunA17_Chr1g0161411	MtrunA17_Chr1g0161391			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0161641;MtrunA17_Chr1g0161651	MtrunA17_Chr1g0161651			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0161991;MtrunA17_Chr1g0162001	MtrunA17_Chr1g0162001			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0162041;MtrunA17_Chr1g0162051	MtrunA17_Chr1g0162041			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0162151;MtrunA17_Chr1g0162161	MtrunA17_Chr1g0162161			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0162581;MtrunA17_Chr1g0162591	MtrunA17_Chr1g0162581			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0163361;MtrunA17_Chr1g0163371	MtrunA17_Chr1g0163361		TRUE	B1: 1 contradicting line	1	MtCYP96J9 287+224 (gap 24 bp) -> 481, end-to-end (1.00/1.00); RefSeq, Mt4.0 agree
+MtrunA17_Chr1g0163471;MtrunA17_Chr1g0163481	MtrunA17_Chr1g0163481			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0163981;MtrunA17_Chr1g0163991	MtrunA17_Chr1g0163981			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0164091;MtrunA17_Chr1g0164101;MtrunA17_Chr1g0164111;MtrunA17_Chr1g0164121	MtrunA17_Chr1g0164091		UNCERTAIN	A1: 1 independent support, no contra	1	2062-aa model with two NB-ARC pieces (762 and 313 aa); RefSeq (uncharacterized, template) and BRAKER3; homology 2.9x
+MtrunA17_Chr1g0164241;MtrunA17_Chr1g0164251	MtrunA17_Chr1g0164251			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0164341;MtrunA17_Chr1g0164351	MtrunA17_Chr1g0164351			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0164431;MtrunA17_Chr1g0164461	MtrunA17_Chr1g0164461			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0164501;MtrunA17_Chr1g0164511;MtrunA17_Chr1g0164521	MtrunA17_Chr1g0164521	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 99.5%/1.0 identical) fused: merged 364 aa vs pieces 64;284;219 aa; RefSeq contra, Mt4.0 uninformative, BRAKER3 uninformative, RNA partial support
+MtrunA17_Chr1g0164961;MtrunA17_Chr1g0164971	MtrunA17_Chr1g0164971			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0165051;MtrunA17_Chr1g0165061	MtrunA17_Chr1g0165051			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0165811;MtrunA17_Chr1g0165821	MtrunA17_Chr1g0165811			B1: 1 contradicting line	1	
+MtrunA17_Chr1g0165861;MtrunA17_Chr1g0165871	MtrunA17_Chr1g0165871			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0165881;MtrunA17_Chr1g0165891	MtrunA17_Chr1g0165881			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0166721;MtrunA17_Chr1g0166731	MtrunA17_Chr1g0166721			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0167471;MtrunA17_Chr1g0167481	MtrunA17_Chr1g0167471			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0167791;MtrunA17_Chr1g0167801	MtrunA17_Chr1g0167791			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0168371;MtrunA17_Chr1g0168381	MtrunA17_Chr1g0168371			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0169381;MtrunA17_Chr1g0169401	MtrunA17_Chr1g0169381			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr1g0170631;MtrunA17_Chr1g0170641	MtrunA17_Chr1g0170641			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0171011;MtrunA17_Chr1g0171021	MtrunA17_Chr1g0171021			B2: >=2 contradicting lines	1	
+MtrunA17_Chr1g0171201;MtrunA17_Chr1g0171211	MtrunA17_Chr1g0171211			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0171511;MtrunA17_Chr1g0171521	MtrunA17_Chr1g0171521			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0173141;MtrunA17_Chr1g0173151	MtrunA17_Chr1g0173151			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0173501;MtrunA17_Chr1g0173511	MtrunA17_Chr1g0173501			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0173881;MtrunA17_Chr1g0173891	MtrunA17_Chr1g0173881		TRUE	B1: 1 contradicting line	3	CTPA3 + 157-aa N-terminal piece; 26 unique bridge reads; RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr1g0174141;MtrunA17_Chr1g0174151	MtrunA17_Chr1g0174151			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0174421;MtrunA17_Chr1g0174431	MtrunA17_Chr1g0174421			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0174841;MtrunA17_Chr1g0174851	MtrunA17_Chr1g0174851			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0175021;MtrunA17_Chr1g0175031	MtrunA17_Chr1g0175031			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0175351;MtrunA17_Chr1g0175361	MtrunA17_Chr1g0175361			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0176111;MtrunA17_Chr1g0176121	MtrunA17_Chr1g0176121			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0176141;MtrunA17_Chr1g0176151	MtrunA17_Chr1g0176151		UNCERTAIN	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	PPR repeats make the pieces look paralogous; RefSeq one gene, BRAKER3 separate
+MtrunA17_Chr1g0176281;MtrunA17_Chr1g0176291;MtrunA17_Chr1g0176301	MtrunA17_Chr1g0176281		UNCERTAIN	C: tandem-duplicate signature only	0	two 100%-identical 220-aa LRR pieces + 745-aa RLP -> 1282 aa; only RefSeq (template)
+MtrunA17_Chr1g0177221;MtrunA17_Chr1g0177231	MtrunA17_Chr1g0177221			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0177271;MtrunA17_Chr1g0177281	MtrunA17_Chr1g0177271	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 98.4%/1.0 identical) fused: merged 437 aa vs pieces 437;437 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA contra
+MtrunA17_Chr1g0177601;MtrunA17_Chr1g0177611	MtrunA17_Chr1g0177601			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0177621;MtrunA17_Chr1g0177631	MtrunA17_Chr1g0177621			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0177781;MtrunA17_Chr1g0177791	MtrunA17_Chr1g0177781			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0177841;MtrunA17_Chr1g0177851	MtrunA17_Chr1g0177851			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0178261;MtrunA17_Chr1g0178281	MtrunA17_Chr1g0178261			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0178421;MtrunA17_Chr1g0178431	MtrunA17_Chr1g0178421			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0178511;MtrunA17_Chr1g0178521	MtrunA17_Chr1g0178521			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0178721;MtrunA17_Chr1g0178741	MtrunA17_Chr1g0178741	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 90.2%/1.0 identical) fused: merged 401 aa vs pieces 401;376 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA contra
+MtrunA17_Chr1g0178951;MtrunA17_Chr1g0178961	MtrunA17_Chr1g0178951		TRUE	A1: 1 independent support, no contra	1	GDSL lipase end-to-end, complementary; gap 6 bp; Mt4.0 agrees
+MtrunA17_Chr1g0179311;MtrunA17_Chr1g0179321	MtrunA17_Chr1g0179321			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0179391;MtrunA17_Chr1g0179401	MtrunA17_Chr1g0179401			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0179581;MtrunA17_Chr1g0179591	MtrunA17_Chr1g0179581			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0179971;MtrunA17_Chr1g0179981	MtrunA17_Chr1g0179981			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0180071;MtrunA17_Chr1g0180081	MtrunA17_Chr1g0180081			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0180131;MtrunA17_Chr1g0180151	MtrunA17_Chr1g0180131			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0180241;MtrunA17_Chr1g0180251	MtrunA17_Chr1g0180241		TRUE	A2: >=2 independent supports, no contra	3	MtN6 (rebuilt): RefSeq, Mt4.0, BRAKER3; 11 model-consistent read pairs
+MtrunA17_Chr1g0180541;MtrunA17_Chr1g0180551	MtrunA17_Chr1g0180541	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	read-through of two tandem CoA ligases (77 % identical): complete 551-aa enzyme + 34 % of the 624-aa downstream paralog; Mt4.0 and BRAKER3 separate; downstream gene lost (8 unique read-through junction reads exist)
+MtrunA17_Chr1g0181491;MtrunA17_Chr1g0181501	MtrunA17_Chr1g0181491			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0182071;MtrunA17_Chr1g0182091	MtrunA17_Chr1g0182071			B1: 1 contradicting line	3	
+MtrunA17_Chr1g0182201;MtrunA17_Chr1g0182211	MtrunA17_Chr1g0182211		UNCERTAIN	B2: >=2 contradicting lines	0	end-to-end homology and RefSeq vs Mt4.0 and BRAKER3 separate; 1 bridge read vs internal 10
+MtrunA17_Chr1g0182301;MtrunA17_Chr1g0182321	MtrunA17_Chr1g0182321	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 99.5%/1.0 identical) fused: merged 216 aa vs pieces 216;216 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr1g0182581;MtrunA17_Chr1g0182591	MtrunA17_Chr1g0182591		TRUE	A2: >=2 independent supports, no contra	3	NUP214: end-to-end; 7 unique contiguous bridge reads; all annotations agree
+MtrunA17_Chr1g0183501;MtrunA17_Chr1g0183511	MtrunA17_Chr1g0183501			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0184861;MtrunA17_Chr1g0184871	MtrunA17_Chr1g0184871			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0186901;MtrunA17_Chr1g0186911	MtrunA17_Chr1g0186901			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0187181;MtrunA17_Chr1g0187191	MtrunA17_Chr1g0187191			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0188411;MtrunA17_Chr1g0188421	MtrunA17_Chr1g0188411			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0188561;MtrunA17_Chr1g0188571	MtrunA17_Chr1g0188561			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0188591;MtrunA17_Chr1g0188601	MtrunA17_Chr1g0188591			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0188961;MtrunA17_Chr1g0188971	MtrunA17_Chr1g0188971			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0189181;MtrunA17_Chr1g0189201	MtrunA17_Chr1g0189201			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0189321;MtrunA17_Chr1g0189331;MtrunA17_Chr1g0189341	MtrunA17_Chr1g0189321		PLAUSIBLE	A1: 1 independent support, no contra	1	NLR fragments joined (Mt4.0 one gene); homology weak
+MtrunA17_Chr1g0189501;MtrunA17_Chr1g0189511	MtrunA17_Chr1g0189501			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0189851;MtrunA17_Chr1g0189861	MtrunA17_Chr1g0189861			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0189911;MtrunA17_Chr1g0189921	MtrunA17_Chr1g0189921			B1: 1 contradicting line	1	
+MtrunA17_Chr1g0190381;MtrunA17_Chr1g0190391	MtrunA17_Chr1g0190391			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0191371;MtrunA17_Chr1g0191381	MtrunA17_Chr1g0191381			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0191941;MtrunA17_Chr1g0191951	MtrunA17_Chr1g0191951			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0192031;MtrunA17_Chr1g0192051	MtrunA17_Chr1g0192031			B1: 1 contradicting line	1	
+MtrunA17_Chr1g0192181;MtrunA17_Chr1g0192191	MtrunA17_Chr1g0192181			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0192501;MtrunA17_Chr1g0192511	MtrunA17_Chr1g0192511			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr1g0192631;MtrunA17_Chr1g0192641	MtrunA17_Chr1g0192641			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0193021;MtrunA17_Chr1g0193031;MtrunA17_Chr1g0193041	MtrunA17_Chr1g0193021			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0193781;MtrunA17_Chr1g0193791	MtrunA17_Chr1g0193781		UNCERTAIN	B1: 1 contradicting line	1	GPI8: merged covers less of the homolog than the r1.9 piece (0.57 vs 0.69)
+MtrunA17_Chr1g0194001;MtrunA17_Chr1g0194031	MtrunA17_Chr1g0194031		TRUE	B1: 1 contradicting line	1	ABCB (MtABAB4) 893+374 -> 1266, end-to-end; RefSeq and the Mt4.0 protein MTR_1g086150 identical
+MtrunA17_Chr1g0194731;MtrunA17_Chr1g0194741	MtrunA17_Chr1g0194741		TRUE	A2: >=2 independent supports, no contra	3	MtHK4: CKI1-like end-to-end; RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr1g0195231;MtrunA17_Chr1g0195241	MtrunA17_Chr1g0195231			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0195401;MtrunA17_Chr1g0195411	MtrunA17_Chr1g0195401	NOT_A_SPLIT	NOT_A_SPLIT	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	PARP2 605 aa complete; merged 581 aa swaps in part of an 86 %-identical 207-aa duplicate; RNA contra
+MtrunA17_Chr1g0195641;MtrunA17_Chr1g0195651	MtrunA17_Chr1g0195641			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0195861;MtrunA17_Chr1g0195871	MtrunA17_Chr1g0195871			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0195891;MtrunA17_Chr1g0195901	MtrunA17_Chr1g0195891			B2: >=2 contradicting lines	0	
+MtrunA17_Chr1g0196111;MtrunA17_Chr1g0196121	MtrunA17_Chr1g0196121			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0196151;MtrunA17_Chr1g0196161	MtrunA17_Chr1g0196151			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0196211;MtrunA17_Chr1g0196221	MtrunA17_Chr1g0196221			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0196871	MtrunA17_Chr1g0196871			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0197211;MtrunA17_Chr1g0197221	MtrunA17_Chr1g0197221			B1: 1 contradicting line	1	
+MtrunA17_Chr1g0197301;MtrunA17_Chr1g0197311	MtrunA17_Chr1g0197311			B1: 1 contradicting line	2	
+MtrunA17_Chr1g0198401;MtrunA17_Chr1g0198411	MtrunA17_Chr1g0198411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0199251;MtrunA17_Chr1g0199261	MtrunA17_Chr1g0199251			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0199431;MtrunA17_Chr1g0199441	MtrunA17_Chr1g0199431			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0199631;MtrunA17_Chr1g0199641	MtrunA17_Chr1g0199641		TRUE	A2: >=2 independent supports, no contra	2	NPH3/BTB: small N-terminal piece; Mt4.0 and BRAKER3 agree
+MtrunA17_Chr1g0199841;MtrunA17_Chr1g0199851	MtrunA17_Chr1g0199841			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0200741;MtrunA17_Chr1g0200751	MtrunA17_Chr1g0200751		TRUE	B1: 1 contradicting line	2	polyA polymerase end-to-end, complementary; RefSeq, Mt4.0 agree
+MtrunA17_Chr1g0201371;MtrunA17_Chr1g0201381;MtrunA17_Chr1g0201391	MtrunA17_Chr1g0201371	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 100.0%/1.0 identical) fused: merged 389 aa vs pieces 389;389;461 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA uninformative
+MtrunA17_Chr1g0202071;MtrunA17_Chr1g0202081	MtrunA17_Chr1g0202081			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0203421;MtrunA17_Chr1g0203431	MtrunA17_Chr1g0203421			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0203491;MtrunA17_Chr1g0203501	MtrunA17_Chr1g0203491			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0203651;MtrunA17_Chr1g0203661	MtrunA17_Chr1g0203661			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0203801;MtrunA17_Chr1g0203811	MtrunA17_Chr1g0203811			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0204221;MtrunA17_Chr1g0204231	MtrunA17_Chr1g0204231			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0204381;MtrunA17_Chr1g0204391	MtrunA17_Chr1g0204391			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0205051;MtrunA17_Chr1g0205061	MtrunA17_Chr1g0205061			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0206201;MtrunA17_Chr1g0206211;MtrunA17_Chr1g0206221	MtrunA17_Chr1g0206201		TRUE	B1: 1 contradicting line	1	CRK end-to-end (0.91/0.91), 3 complementary pieces; Mt4.0 agrees
+MtrunA17_Chr1g0206381;MtrunA17_Chr1g0206391	MtrunA17_Chr1g0206381			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0206741;MtrunA17_Chr1g0206751	MtrunA17_Chr1g0206741		TRUE	B1: 1 contradicting line	3	MAP2B: 52 unique bridge reads; RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr1g0206831;MtrunA17_Chr1g0206841	MtrunA17_Chr1g0206841			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0206851;MtrunA17_Chr1g0206861	MtrunA17_Chr1g0206861			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0207671;MtrunA17_Chr1g0207681	MtrunA17_Chr1g0207671			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0208651;MtrunA17_Chr1g0208671;MtrunA17_Chr1g0208681	MtrunA17_Chr1g0208681			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0209101;MtrunA17_Chr1g0209111	MtrunA17_Chr1g0209111			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0209301;MtrunA17_Chr1g0209311	MtrunA17_Chr1g0209311			A0: no independent support, no contra	0	
+MtrunA17_Chr1g0209921;MtrunA17_Chr1g0209931	MtrunA17_Chr1g0209921			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0210001;MtrunA17_Chr1g0210011	MtrunA17_Chr1g0210001			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0210051;MtrunA17_Chr1g0210061	MtrunA17_Chr1g0210051			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0210531;MtrunA17_Chr1g0210551	MtrunA17_Chr1g0210551	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	coatomer delta: r1.9 model already complete (530 aa = merged); merge swaps in part of a 91.5 %-identical 59-aa duplicate 6 kb away; 0 bridge reads vs 50/522 unique reads, internal introns median 32
+MtrunA17_Chr1g0211301;MtrunA17_Chr1g0211311	MtrunA17_Chr1g0211311			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0211661;MtrunA17_Chr1g0211671	MtrunA17_Chr1g0211661		PLAUSIBLE	A2: >=2 independent supports, no contra	2	MtJMJ10: RefSeq, Mt4.0, BRAKER3; homology gain small
+MtrunA17_Chr1g0211691;MtrunA17_Chr1g0211701	MtrunA17_Chr1g0211691		PLAUSIBLE	A2: >=2 independent supports, no contra	2	MtJMJ11: RefSeq, Mt4.0, BRAKER3; homology gain small
+MtrunA17_Chr1g0211801;MtrunA17_Chr1g0211811	MtrunA17_Chr1g0211801			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr1g0212121;MtrunA17_Chr1g0212131	MtrunA17_Chr1g0212121	NOT_A_SPLIT	NOT_A_SPLIT	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	GEM-like 218 aa complete; exon swap with an 82 %-identical 66-aa duplicate; RNA contra
+MtrunA17_Chr1g0212401;MtrunA17_Chr1g0212411	MtrunA17_Chr1g0212411			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0212621;MtrunA17_Chr1g0212631	MtrunA17_Chr1g0212631			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0212811;MtrunA17_Chr1g0212821	MtrunA17_Chr1g0212811			A1: 1 independent support, no contra	1	
+MtrunA17_Chr1g0213021;MtrunA17_Chr1g0213031	MtrunA17_Chr1g0213021	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 90.6%/1.0 identical) fused: merged 223 aa vs pieces 225;223 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr1g0213071;MtrunA17_Chr1g0213081	MtrunA17_Chr1g0213081			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0213131;MtrunA17_Chr1g0213141	MtrunA17_Chr1g0213131			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr1g0213511;MtrunA17_Chr1g0213521	MtrunA17_Chr1g0213511			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr1g0213631;MtrunA17_Chr1g0213641	MtrunA17_Chr1g0213641		TRUE	A2: >=2 independent supports, no contra	2	INT1: adds missing N-terminus (homolog 0.89 -> 0.98); RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr1g0213831;MtrunA17_Chr1g0213841;MtrunA17_Chr1g0213851	MtrunA17_Chr1g0213831			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0276891;MtrunA17_Chr2g0276901	MtrunA17_Chr2g0276891			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0277231;MtrunA17_Chr2g0277241;MtrunA17_Chr2g0277251	MtrunA17_Chr2g0277231			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0277301;MtrunA17_Chr2g0277311	MtrunA17_Chr2g0277311			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0277741;MtrunA17_Chr2g0277751	MtrunA17_Chr2g0277741			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0278001;MtrunA17_Chr2g0278011	MtrunA17_Chr2g0278001			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0278021;MtrunA17_Chr2g0278031	MtrunA17_Chr2g0278031			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0278361;MtrunA17_Chr2g0278371	MtrunA17_Chr2g0278361			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0278401;MtrunA17_Chr2g0278421;MtrunA17_Chr2g0278431;MtrunA17_Chr2g0278441	MtrunA17_Chr2g0278401		TRUE	A2: >=2 independent supports, no contra	2	CSN8 in 4 pieces: end-to-end, complementary; 78-95 unique reads on each of 3 bridges
+MtrunA17_Chr2g0279371;MtrunA17_Chr2g0279381	MtrunA17_Chr2g0279371			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0279461;MtrunA17_Chr2g0279471	MtrunA17_Chr2g0279461			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0280001;MtrunA17_Chr2g0280011	MtrunA17_Chr2g0280001			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0280761;MtrunA17_Chr2g0280771	MtrunA17_Chr2g0280771			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0280831;MtrunA17_Chr2g0280841	MtrunA17_Chr2g0280841			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0280861;MtrunA17_Chr2g0280871	MtrunA17_Chr2g0280871			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0281141;MtrunA17_Chr2g0281151	MtrunA17_Chr2g0281151			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0281631;MtrunA17_Chr2g0281641	MtrunA17_Chr2g0281631			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0281651;MtrunA17_Chr2g0281661;MtrunA17_Chr2g0281681	MtrunA17_Chr2g0281681			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0281711;MtrunA17_Chr2g0281721;MtrunA17_Chr2g0281731	MtrunA17_Chr2g0281731			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0283021;MtrunA17_Chr2g0283031	MtrunA17_Chr2g0283021			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0283741;MtrunA17_Chr2g0283751	MtrunA17_Chr2g0283741	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 72.6%/0.97 identical) fused: merged 529 aa vs pieces 374;293 aa; RefSeq support, Mt4.0 contra, BRAKER3 contra, RNA uninformative
+MtrunA17_Chr2g0283981;MtrunA17_Chr2g0283991	MtrunA17_Chr2g0283981			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0284161;MtrunA17_Chr2g0284171;MtrunA17_Chr2g0284191	MtrunA17_Chr2g0284161		UNCERTAIN	A0: no independent support, no contra	0	LRR-RLK: only RefSeq (EviAnn template); homology weak
+MtrunA17_Chr2g0284511;MtrunA17_Chr2g0284521	MtrunA17_Chr2g0284521			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0284791;MtrunA17_Chr2g0284801;MtrunA17_Chr2g0284811	MtrunA17_Chr2g0284791			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0285031;MtrunA17_Chr2g0285041;MtrunA17_Chr2g0285051	MtrunA17_Chr2g0285051			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0285681;MtrunA17_Chr2g0285691	MtrunA17_Chr2g0285681			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0286031;MtrunA17_Chr2g0286041	MtrunA17_Chr2g0286041			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0286071;MtrunA17_Chr2g0286081	MtrunA17_Chr2g0286071			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0286471;MtrunA17_Chr2g0286481	MtrunA17_Chr2g0286471	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 96.4%/1.0 identical) fused: merged 139 aa vs pieces 139;139 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr2g0287191;MtrunA17_Chr2g0287201	MtrunA17_Chr2g0287201			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0287231;MtrunA17_Chr2g0287241	MtrunA17_Chr2g0287231			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0288151	MtrunA17_Chr2g0288151			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0288281;MtrunA17_Chr2g0288291	MtrunA17_Chr2g0288291			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0288421;MtrunA17_Chr2g0288431;MtrunA17_Chr2g0288441	MtrunA17_Chr2g0288421		PLAUSIBLE	A0: no independent support, no contra	0	1299-aa DUO3-like (end-to-end to At1g64570 TrEMBL 1239 aa); only RefSeq (template) otherwise; pieces mislabelled ATP synthase gamma
+MtrunA17_Chr2g0289761;MtrunA17_Chr2g0289771;MtrunA17_Chr2g0289781	MtrunA17_Chr2g0289781		TRUE	A1: 1 independent support, no contra	1	TFIIF alpha: end-to-end, complementary; Mt4.0 agrees
+MtrunA17_Chr2g0289871;MtrunA17_Chr2g0289881;MtrunA17_Chr2g0289891	MtrunA17_Chr2g0289891			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0289901;MtrunA17_Chr2g0289911	MtrunA17_Chr2g0289911			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0289921;MtrunA17_Chr2g0289931;MtrunA17_Chr2g0289941	MtrunA17_Chr2g0289941			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0289951;MtrunA17_Chr2g0289961	MtrunA17_Chr2g0289961			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0291231;MtrunA17_Chr2g0291241;MtrunA17_Chr2g0291251	MtrunA17_Chr2g0291251			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0291981;MtrunA17_Chr2g0291991;MtrunA17_Chr2g0292001	MtrunA17_Chr2g0291981			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0292211;MtrunA17_Chr2g0292241	MtrunA17_Chr2g0292211	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 89.0%/0.99 identical) fused: merged 366 aa vs pieces 363;355 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr2g0292951;MtrunA17_Chr2g0292961	MtrunA17_Chr2g0292951			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0293061;MtrunA17_Chr2g0293071	MtrunA17_Chr2g0293061			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0293101;MtrunA17_Chr2g0293111	MtrunA17_Chr2g0293111	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 95.4%/1.0 identical) fused: merged 912 aa vs pieces 925;912 aa; RefSeq contra, Mt4.0 uninformative, BRAKER3 contra, RNA contra
+MtrunA17_Chr2g0293861;MtrunA17_Chr2g0293871	MtrunA17_Chr2g0293871			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0293931;MtrunA17_Chr2g0293941	MtrunA17_Chr2g0293941			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0294811;MtrunA17_Chr2g0294821	MtrunA17_Chr2g0294811		PLAUSIBLE	A1: 1 independent support, no contra	1	MtMYB038: RefSeq and Mt4.0 one gene; MYB C-termini unconserved
+MtrunA17_Chr2g0294971;MtrunA17_Chr2g0294981	MtrunA17_Chr2g0294971			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0295001;MtrunA17_Chr2g0295021;MtrunA17_Chr2g0295051	MtrunA17_Chr2g0295001	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	three curated PR-10 genes (MtPR10-1/-2/-3, identical 157 aa) -> one 157-aa chimera (38 %+56 %+6 %); RefSeq and BRAKER3 separate; 9190/7623/2938 unique reads, 0 bridge
+MtrunA17_Chr2g0295104;MtrunA17_Chr2g0295124;MtrunA17_Chr2g0295141	MtrunA17_Chr2g0295104	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	three PR-10/ABR17 copies (incl. curated MtPR10-4) -> 157-aa chimera; third copy 0 % covered; RefSeq, BRAKER3 separate; 0 bridge vs 548/2230/23982 unique reads
+MtrunA17_Chr2g0295441;MtrunA17_Chr2g0295451	MtrunA17_Chr2g0295451			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0296451;MtrunA17_Chr2g0296461	MtrunA17_Chr2g0296461			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0296551;MtrunA17_Chr2g0296561	MtrunA17_Chr2g0296561			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0297311;MtrunA17_Chr2g0297321	MtrunA17_Chr2g0297311			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0297491;MtrunA17_Chr2g0297501;MtrunA17_Chr2g0297511	MtrunA17_Chr2g0297511		PLAUSIBLE	B1: 1 contradicting line	3	ankyrin: Mt4.0 and BRAKER3 agree; RefSeq separates the 80-aa piece
+MtrunA17_Chr2g0297861;MtrunA17_Chr2g0297871	MtrunA17_Chr2g0297861			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0298391;MtrunA17_Chr2g0298401;MtrunA17_Chr2g0298411	MtrunA17_Chr2g0298391			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0299781;MtrunA17_Chr2g0299801	MtrunA17_Chr2g0299781			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0300161;MtrunA17_Chr2g0300171	MtrunA17_Chr2g0300161			B1: 1 contradicting line	1	
+MtrunA17_Chr2g0300681;MtrunA17_Chr2g0300691	MtrunA17_Chr2g0300691			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0301061;MtrunA17_Chr2g0301071	MtrunA17_Chr2g0301071			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0301221;MtrunA17_Chr2g0301231	MtrunA17_Chr2g0301221			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0301931;MtrunA17_Chr2g0301941	MtrunA17_Chr2g0301941			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0302211;MtrunA17_Chr2g0302221	MtrunA17_Chr2g0302211			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0302741;MtrunA17_Chr2g0302751	MtrunA17_Chr2g0302741			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0302771;MtrunA17_Chr2g0302781	MtrunA17_Chr2g0302771			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0303611;MtrunA17_Chr2g0303621	MtrunA17_Chr2g0303611			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0304271;MtrunA17_Chr2g0304281	MtrunA17_Chr2g0304281			B1: 1 contradicting line	0	
+MtrunA17_Chr2g0304991;MtrunA17_Chr2g0305001	MtrunA17_Chr2g0305001			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0305431;MtrunA17_Chr2g0305441;MtrunA17_Chr2g0305451	MtrunA17_Chr2g0305431			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0305541;MtrunA17_Chr2g0305551	MtrunA17_Chr2g0305551		UNCERTAIN	C: tandem-duplicate signature only	2	MtGlb1-3 + leghaemoglobin-like (84 % identical globins) -> 349-aa two-globin protein; RefSeq, Mt4.0 and BRAKER3 all model one gene; piece 2 unexpressed
+MtrunA17_Chr2g0305821;MtrunA17_Chr2g0305831	MtrunA17_Chr2g0305821			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0305861;MtrunA17_Chr2g0305871;MtrunA17_Chr2g0305881	MtrunA17_Chr2g0305881			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0307311;MtrunA17_Chr2g0307321	MtrunA17_Chr2g0307311			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0307641;MtrunA17_Chr2g0307651	MtrunA17_Chr2g0307651			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0308061;MtrunA17_Chr2g0308071	MtrunA17_Chr2g0308061		PLAUSIBLE	A1: 1 independent support, no contra	1	two fragments (109+77 aa) of one Mt4.0 gene; merged protein still a fragment (11 % of RDR5)
+MtrunA17_Chr2g0308201;MtrunA17_Chr2g0308211	MtrunA17_Chr2g0308201			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0308251;MtrunA17_Chr2g0308271	MtrunA17_Chr2g0308251			B1: 1 contradicting line	1	
+MtrunA17_Chr2g0308481;MtrunA17_Chr2g0308491	MtrunA17_Chr2g0308491			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0308651;MtrunA17_Chr2g0308661	MtrunA17_Chr2g0308661			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0308781;MtrunA17_Chr2g0308791	MtrunA17_Chr2g0308781			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0309761;MtrunA17_Chr2g0309771	MtrunA17_Chr2g0309761			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0309831;MtrunA17_Chr2g0309841;MtrunA17_Chr2g0309851	MtrunA17_Chr2g0309851			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0310401;MtrunA17_Chr2g0310411	MtrunA17_Chr2g0310411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0310451;MtrunA17_Chr2g0310461	MtrunA17_Chr2g0310451			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0310941;MtrunA17_Chr2g0310951	MtrunA17_Chr2g0310951			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0311401;MtrunA17_Chr2g0311411	MtrunA17_Chr2g0311411			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0311501;MtrunA17_Chr2g0311511	MtrunA17_Chr2g0311501			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0311531;MtrunA17_Chr2g0311541	MtrunA17_Chr2g0311531			B2: >=2 contradicting lines	0	
+MtrunA17_Chr2g0312091;MtrunA17_Chr2g0312101	MtrunA17_Chr2g0312101			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0312351;MtrunA17_Chr2g0312361;MtrunA17_Chr2g0312371	MtrunA17_Chr2g0312371			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0312381;MtrunA17_Chr2g0312391	MtrunA17_Chr2g0312391			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0312541;MtrunA17_Chr2g0312551	MtrunA17_Chr2g0312551			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0313421;MtrunA17_Chr2g0313431	MtrunA17_Chr2g0313431			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0313461;MtrunA17_Chr2g0313471	MtrunA17_Chr2g0313461			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0313511;MtrunA17_Chr2g0313521;MtrunA17_Chr2g0313531	MtrunA17_Chr2g0313531			B1: 1 contradicting line	0	
+MtrunA17_Chr2g0313641;MtrunA17_Chr2g0313651	MtrunA17_Chr2g0313641			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr2g0313691;MtrunA17_Chr2g0313701	MtrunA17_Chr2g0313691			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0314181;MtrunA17_Chr2g0314191	MtrunA17_Chr2g0314181			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0314331;MtrunA17_Chr2g0314351	MtrunA17_Chr2g0314351			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0314691;MtrunA17_Chr2g0314701	MtrunA17_Chr2g0314701			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0314771;MtrunA17_Chr2g0314781	MtrunA17_Chr2g0314771			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0314841;MtrunA17_Chr2g0314861;MtrunA17_Chr2g0314871	MtrunA17_Chr2g0314871	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 89.4%/0.96 identical) fused: merged 1013 aa vs pieces 779;271;1012 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA uninformative
+MtrunA17_Chr2g0314881;MtrunA17_Chr2g0314891	MtrunA17_Chr2g0314891			B1: 1 contradicting line	1	
+MtrunA17_Chr2g0315171;MtrunA17_Chr2g0315181	MtrunA17_Chr2g0315181			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0315681;MtrunA17_Chr2g0315691	MtrunA17_Chr2g0315691		UNCERTAIN	A0: no independent support, no contra	0	only RefSeq (which is also the EviAnn template); merged protein covers 18 % of its homolog
+MtrunA17_Chr2g0316201;MtrunA17_Chr2g0316211	MtrunA17_Chr2g0316201	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 97.4%/1.0 identical) fused: merged 153 aa vs pieces 153;153 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr2g0316411;MtrunA17_Chr2g0316421	MtrunA17_Chr2g0316411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0317031;MtrunA17_Chr2g0317041	MtrunA17_Chr2g0317041		PLAUSIBLE	A1: 1 independent support, no contra	1	MtSPL5A: RefSeq (template) and BRAKER3
+MtrunA17_Chr2g0317211;MtrunA17_Chr2g0317221	MtrunA17_Chr2g0317211			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0317281;MtrunA17_Chr2g0317291	MtrunA17_Chr2g0317281			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0317631;MtrunA17_Chr2g0317641	MtrunA17_Chr2g0317631		UNCERTAIN	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	UBC 645+192 -> 522: merged shorter than piece 1; unclear
+MtrunA17_Chr2g0317981;MtrunA17_Chr2g0317991;MtrunA17_Chr2g0318001	MtrunA17_Chr2g0318001			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0318061;MtrunA17_Chr2g0318071	MtrunA17_Chr2g0318061			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0318461;MtrunA17_Chr2g0318471	MtrunA17_Chr2g0318471			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0318551;MtrunA17_Chr2g0318561	MtrunA17_Chr2g0318551			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0319051;MtrunA17_Chr2g0319061	MtrunA17_Chr2g0319061			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0319181;MtrunA17_Chr2g0319191	MtrunA17_Chr2g0319181	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 93.2%/1.0 identical) fused: merged 132 aa vs pieces 131;132 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr2g0319341;MtrunA17_Chr2g0319351	MtrunA17_Chr2g0319351			B1: 1 contradicting line	1	
+MtrunA17_Chr2g0319511;MtrunA17_Chr2g0319521;MtrunA17_Chr2g0319531	MtrunA17_Chr2g0319531			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0319671;MtrunA17_Chr2g0319681	MtrunA17_Chr2g0319671			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0319691;MtrunA17_Chr2g0319701	MtrunA17_Chr2g0319691			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0321151;MtrunA17_Chr2g0321161	MtrunA17_Chr2g0321151			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0322331;MtrunA17_Chr2g0322341	MtrunA17_Chr2g0322341			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0322801;MtrunA17_Chr2g0322811	MtrunA17_Chr2g0322801	NOT_A_SPLIT	NOT_A_SPLIT	A1: 1 independent support, no contra	1	MtSYP132: r1.9 307-aa model complete (0.99 of SYP132); merged 306-aa alternative-3'-end isoform; its bridging intron has 0 reads vs median 144 (1106/4 unique reads); neighbouring 176-aa model removed
+MtrunA17_Chr2g0322941;MtrunA17_Chr2g0322951	MtrunA17_Chr2g0322941			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0323231;MtrunA17_Chr2g0323241	MtrunA17_Chr2g0323241			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0323321;MtrunA17_Chr2g0323331	MtrunA17_Chr2g0323321			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0323861;MtrunA17_Chr2g0323871	MtrunA17_Chr2g0323861			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0323921;MtrunA17_Chr2g0323931	MtrunA17_Chr2g0323931			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0324181;MtrunA17_Chr2g0324191	MtrunA17_Chr2g0324191			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0324521;MtrunA17_Chr2g0324531	MtrunA17_Chr2g0324521			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0324731;MtrunA17_Chr2g0324741	MtrunA17_Chr2g0324741			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0324981;MtrunA17_Chr2g0324991	MtrunA17_Chr2g0324991			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0325051;MtrunA17_Chr2g0325061	MtrunA17_Chr2g0325051			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0325311;MtrunA17_Chr2g0325321	MtrunA17_Chr2g0325321			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0325541;MtrunA17_Chr2g0325551	MtrunA17_Chr2g0325541			B1: 1 contradicting line	1	
+MtrunA17_Chr2g0325631;MtrunA17_Chr2g0325641;MtrunA17_Chr2g0325651	MtrunA17_Chr2g0325651			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0325681;MtrunA17_Chr2g0325691	MtrunA17_Chr2g0325691			B1: 1 contradicting line	1	
+MtrunA17_Chr2g0326041;MtrunA17_Chr2g0326051	MtrunA17_Chr2g0326041			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0326441;MtrunA17_Chr2g0326451	MtrunA17_Chr2g0326441			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0326491;MtrunA17_Chr2g0326521	MtrunA17_Chr2g0326491			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0326991;MtrunA17_Chr2g0327001	MtrunA17_Chr2g0327001			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0327481;MtrunA17_Chr2g0327511	MtrunA17_Chr2g0327481			A0: no independent support, no contra	0	
+MtrunA17_Chr2g0327681;MtrunA17_Chr2g0327701	MtrunA17_Chr2g0327681			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0327841;MtrunA17_Chr2g0327851	MtrunA17_Chr2g0327841			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0327861;MtrunA17_Chr2g0327871	MtrunA17_Chr2g0327871			A1: 1 independent support, no contra	1	
+MtrunA17_Chr2g0328471;MtrunA17_Chr2g0328481	MtrunA17_Chr2g0328471			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0328581;MtrunA17_Chr2g0328591	MtrunA17_Chr2g0328581			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0329861;MtrunA17_Chr2g0329871	MtrunA17_Chr2g0329861			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0330121;MtrunA17_Chr2g0330131	MtrunA17_Chr2g0330131			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0331331;MtrunA17_Chr2g0331341	MtrunA17_Chr2g0331331			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0331321;MtrunA17_Chr2g0331351	MtrunA17_Chr2g0331351			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0331831;MtrunA17_Chr2g0331841	MtrunA17_Chr2g0331841			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0332601;MtrunA17_Chr2g0332611	MtrunA17_Chr2g0332601			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0333911;MtrunA17_Chr2g0333921	MtrunA17_Chr2g0333921			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr2g0334121;MtrunA17_Chr2g0334131	MtrunA17_Chr2g0334121			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr2g0334201;MtrunA17_Chr2g0334221;MtrunA17_Chr2g0334231	MtrunA17_Chr2g0334231			B1: 1 contradicting line	0	
+MtrunA17_Chr3g0077431;MtrunA17_Chr3g0077441	MtrunA17_Chr3g0077441		UNCERTAIN	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	two 83 %-identical B3 proteins -> 460 aa (multi-B3 REM proteins exist); RefSeq and BRAKER3 one gene, Mt4.0 separate
+MtrunA17_Chr3g0077451;MtrunA17_Chr3g0077461	MtrunA17_Chr3g0077461			B1: 1 contradicting line	1	
+MtrunA17_Chr3g0077591;MtrunA17_Chr3g0077601	MtrunA17_Chr3g0077601			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0077801;MtrunA17_Chr3g0077811	MtrunA17_Chr3g0077811			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0078351;MtrunA17_Chr3g0078361	MtrunA17_Chr3g0078361			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0078501;MtrunA17_Chr3g0078511	MtrunA17_Chr3g0078501			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0078811;MtrunA17_Chr3g0078821	MtrunA17_Chr3g0078811			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0078941;MtrunA17_Chr3g0078951	MtrunA17_Chr3g0078951			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0079161;MtrunA17_Chr3g0079171	MtrunA17_Chr3g0079171			B1: 1 contradicting line	1	
+MtrunA17_Chr3g0079501;MtrunA17_Chr3g0079511	MtrunA17_Chr3g0079501			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0079551;MtrunA17_Chr3g0079561	MtrunA17_Chr3g0079551			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0080321;MtrunA17_Chr3g0080331	MtrunA17_Chr3g0080321			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0081051;MtrunA17_Chr3g0081061;MtrunA17_Chr3g0081071	MtrunA17_Chr3g0081051			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0081101;MtrunA17_Chr3g0081111	MtrunA17_Chr3g0081111			A0: no independent support, no contra	0	
+MtrunA17_Chr3g0082081;MtrunA17_Chr3g0082091	MtrunA17_Chr3g0082081			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0082151;MtrunA17_Chr3g0082161	MtrunA17_Chr3g0082151			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0082331;MtrunA17_Chr3g0082341	MtrunA17_Chr3g0082341			B1: 1 contradicting line	0	
+MtrunA17_Chr3g0082621;MtrunA17_Chr3g0082631	MtrunA17_Chr3g0082621			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0082941;MtrunA17_Chr3g0082951	MtrunA17_Chr3g0082951		TRUE	B1: 1 contradicting line	1	CRK end-to-end (0.80/0.89); RefSeq and BRAKER3 agree
+MtrunA17_Chr3g0083811;MtrunA17_Chr3g0083821	MtrunA17_Chr3g0083821			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0084091;MtrunA17_Chr3g0084101	MtrunA17_Chr3g0084101			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0084121;MtrunA17_Chr3g0084131;MtrunA17_Chr3g0084141	MtrunA17_Chr3g0084141			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0084621;MtrunA17_Chr3g0084631	MtrunA17_Chr3g0084621			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0084651;MtrunA17_Chr3g0084661	MtrunA17_Chr3g0084651			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0084831;MtrunA17_Chr3g0084841	MtrunA17_Chr3g0084841			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0085531;MtrunA17_Chr3g0085541	MtrunA17_Chr3g0085541			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0085711;MtrunA17_Chr3g0085721	MtrunA17_Chr3g0085721			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0086411;MtrunA17_Chr3g0086421	MtrunA17_Chr3g0086421		TRUE	A2: >=2 independent supports, no contra	2	CDC48C end-to-end, complementary; RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr3g0087191;MtrunA17_Chr3g0087201	MtrunA17_Chr3g0087191			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0088321;MtrunA17_Chr3g0088331	MtrunA17_Chr3g0088331			B1: 1 contradicting line	1	
+MtrunA17_Chr3g0088681;MtrunA17_Chr3g0088691	MtrunA17_Chr3g0088691			B1: 1 contradicting line	1	
+MtrunA17_Chr3g0089111;MtrunA17_Chr3g0089121;MtrunA17_Chr3g0089131	MtrunA17_Chr3g0089111			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0089341;MtrunA17_Chr3g0089351	MtrunA17_Chr3g0089341			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0089431;MtrunA17_Chr3g0089441	MtrunA17_Chr3g0089431			B1: 1 contradicting line	2	
+MtrunA17_Chr3g0089601;MtrunA17_Chr3g0089611	MtrunA17_Chr3g0089601			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0089911;MtrunA17_Chr3g0089921	MtrunA17_Chr3g0089911			B2: >=2 contradicting lines	1	
+MtrunA17_Chr3g0090651;MtrunA17_Chr3g0090661;MtrunA17_Chr3g0090671	MtrunA17_Chr3g0090651			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0091351;MtrunA17_Chr3g0091361	MtrunA17_Chr3g0091361			A0: no independent support, no contra	0	
+MtrunA17_Chr3g0091651;MtrunA17_Chr3g0091661	MtrunA17_Chr3g0091661			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0091811;MtrunA17_Chr3g0091821	MtrunA17_Chr3g0091811			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0092241;MtrunA17_Chr3g0092251	MtrunA17_Chr3g0092241			B1: 1 contradicting line	2	
+MtrunA17_Chr3g0092571;MtrunA17_Chr3g0092581	MtrunA17_Chr3g0092571			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0092591;MtrunA17_Chr3g0092601	MtrunA17_Chr3g0092591			B1: 1 contradicting line	2	
+MtrunA17_Chr3g0093011;MtrunA17_Chr3g0093021	MtrunA17_Chr3g0093021			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0093041;MtrunA17_Chr3g0093051	MtrunA17_Chr3g0093051			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0093341;MtrunA17_Chr3g0093351	MtrunA17_Chr3g0093351			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0093651;MtrunA17_Chr3g0093661	MtrunA17_Chr3g0093661			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0093921;MtrunA17_Chr3g0093941	MtrunA17_Chr3g0093921			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0094211;MtrunA17_Chr3g0094221	MtrunA17_Chr3g0094211			B1: 1 contradicting line	2	
+MtrunA17_Chr3g0094431;MtrunA17_Chr3g0094441	MtrunA17_Chr3g0094441			B2: >=2 contradicting lines	0	
+MtrunA17_Chr3g0094771;MtrunA17_Chr3g0094781	MtrunA17_Chr3g0094781			B1: 1 contradicting line	1	
+MtrunA17_Chr3g0095391;MtrunA17_Chr3g0095411	MtrunA17_Chr3g0095391			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0095631;MtrunA17_Chr3g0095641	MtrunA17_Chr3g0095641			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0095811;MtrunA17_Chr3g0095821	MtrunA17_Chr3g0095811			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0096421;MtrunA17_Chr3g0096431	MtrunA17_Chr3g0096431			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0096531;MtrunA17_Chr3g0096541	MtrunA17_Chr3g0096541			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0096581;MtrunA17_Chr3g0096591	MtrunA17_Chr3g0096581			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0096881;MtrunA17_Chr3g0096891	MtrunA17_Chr3g0096881		UNCERTAIN	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	multicystatin: adds a 64-aa cystatin domain to a 256-aa multi-domain cystatin; BRAKER3 separate, Mt4.0 one gene
+MtrunA17_Chr3g0097011;MtrunA17_Chr3g0097021;MtrunA17_Chr3g0097031	MtrunA17_Chr3g0097031		UNCERTAIN	A1: 1 independent support, no contra	1	1891-aa NLR, 34 % new CDS; RefSeq (template) and BRAKER3 agree; homology covers 53 % at 2x length
+MtrunA17_Chr3g0097051;MtrunA17_Chr3g0097061	MtrunA17_Chr3g0097061			B1: 1 contradicting line	1	
+MtrunA17_Chr3g0097271;MtrunA17_Chr3g0097281;MtrunA17_Chr3g0097291	MtrunA17_Chr3g0097271		UNCERTAIN	C: tandem-duplicate signature only	0	LRR-RLP 329+316+379 -> 988 (internal LRR similarity); RefSeq only
+MtrunA17_Chr3g0097371;MtrunA17_Chr3g0097381	MtrunA17_Chr3g0097371			A0: no independent support, no contra	0	
+MtrunA17_Chr3g0098151;MtrunA17_Chr3g0098161	MtrunA17_Chr3g0098151			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0098391;MtrunA17_Chr3g0098401	MtrunA17_Chr3g0098401			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0098481;MtrunA17_Chr3g0098491	MtrunA17_Chr3g0098491			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0098531;MtrunA17_Chr3g0098541	MtrunA17_Chr3g0098541			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0098781;MtrunA17_Chr3g0098791	MtrunA17_Chr3g0098791			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0100921;MtrunA17_Chr3g0100931;MtrunA17_Chr3g0100941	MtrunA17_Chr3g0100941		UNCERTAIN	A0: no independent support, no contra	0	ankyrin: only RefSeq (template); merged 1.7x homolog
+MtrunA17_Chr3g0101401;MtrunA17_Chr3g0101411	MtrunA17_Chr3g0101411			B1: 1 contradicting line	1	
+MtrunA17_Chr3g0102731;MtrunA17_Chr3g0102741	MtrunA17_Chr3g0102731			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0102801;MtrunA17_Chr3g0102811	MtrunA17_Chr3g0102811			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0103001;MtrunA17_Chr3g0103011	MtrunA17_Chr3g0103001		PLAUSIBLE	A2: >=2 independent supports, no contra	2	RefSeq, Mt4.0 and BRAKER3 agree on one gene; no informative homolog or RNA
+MtrunA17_Chr3g0103151;MtrunA17_Chr3g0103161	MtrunA17_Chr3g0103151			B1: 1 contradicting line	1	
+MtrunA17_Chr3g0103251;MtrunA17_Chr3g0103261	MtrunA17_Chr3g0103261			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0103631;MtrunA17_Chr3g0103641	MtrunA17_Chr3g0103631			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0104181;MtrunA17_Chr3g0104191;MtrunA17_Chr3g0104201	MtrunA17_Chr3g0104201			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0104491;MtrunA17_Chr3g0104501	MtrunA17_Chr3g0104501			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0104621;MtrunA17_Chr3g0104631	MtrunA17_Chr3g0104631			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0104691;MtrunA17_Chr3g0104701	MtrunA17_Chr3g0104691			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr3g0104731;MtrunA17_Chr3g0104741	MtrunA17_Chr3g0104731			B2: >=2 contradicting lines	0	
+MtrunA17_Chr3g0104781;MtrunA17_Chr3g0104791	MtrunA17_Chr3g0104781			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0105451;MtrunA17_Chr3g0105461	MtrunA17_Chr3g0105461			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0105471;MtrunA17_Chr3g0105481	MtrunA17_Chr3g0105481			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0105751;MtrunA17_Chr3g0105761	MtrunA17_Chr3g0105751			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0105821;MtrunA17_Chr3g0105831	MtrunA17_Chr3g0105831			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0106241;MtrunA17_Chr3g0106251	MtrunA17_Chr3g0106241			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0106451;MtrunA17_Chr3g0106461	MtrunA17_Chr3g0106461			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0106571;MtrunA17_Chr3g0106581	MtrunA17_Chr3g0106581			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0106621;MtrunA17_Chr3g0106631;MtrunA17_Chr3g0106641	MtrunA17_Chr3g0106641		TRUE	A1: 1 independent support, no contra	1	BAHD acyltransferase: end-to-end, complementary; Mt4.0 agrees; 9 bridge reads on one junction
+MtrunA17_Chr3g0106701;MtrunA17_Chr3g0106711	MtrunA17_Chr3g0106711			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0106741;MtrunA17_Chr3g0106751	MtrunA17_Chr3g0106751			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0106761;MtrunA17_Chr3g0106771	MtrunA17_Chr3g0106771			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0106821;MtrunA17_Chr3g0106831	MtrunA17_Chr3g0106821			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0107061;MtrunA17_Chr3g0107071	MtrunA17_Chr3g0107061			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0107621;MtrunA17_Chr3g0107631;MtrunA17_Chr3g0107641	MtrunA17_Chr3g0107621			A0: no independent support, no contra	0	
+MtrunA17_Chr3g0107651;MtrunA17_Chr3g0107661	MtrunA17_Chr3g0107661			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0107731;MtrunA17_Chr3g0107741	MtrunA17_Chr3g0107731	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 89.7%/1.0 identical) fused: merged 224 aa vs pieces 224;224 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr3g0108211;MtrunA17_Chr3g0108221	MtrunA17_Chr3g0108211			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0108311;MtrunA17_Chr3g0108321	MtrunA17_Chr3g0108321			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0108781;MtrunA17_Chr3g0108791	MtrunA17_Chr3g0108791			A0: no independent support, no contra	0	
+MtrunA17_Chr3g0109571;MtrunA17_Chr3g0109581;MtrunA17_Chr3g0109591	MtrunA17_Chr3g0109591			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0109621;MtrunA17_Chr3g0109631	MtrunA17_Chr3g0109631			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0109761;MtrunA17_Chr3g0109771	MtrunA17_Chr3g0109771			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0110011;MtrunA17_Chr3g0110021	MtrunA17_Chr3g0110021			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0110071;MtrunA17_Chr3g0110081	MtrunA17_Chr3g0110081			B1: 1 contradicting line	0	
+MtrunA17_Chr3g0110401;MtrunA17_Chr3g0110431	MtrunA17_Chr3g0110431			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr3g0110501;MtrunA17_Chr3g0110511	MtrunA17_Chr3g0110501			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0110901;MtrunA17_Chr3g0110911	MtrunA17_Chr3g0110901			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0111601;MtrunA17_Chr3g0111611	MtrunA17_Chr3g0111601			B1: 1 contradicting line	2	
+MtrunA17_Chr3g0112351;MtrunA17_Chr3g0112361	MtrunA17_Chr3g0112351			A0: no independent support, no contra	0	
+MtrunA17_Chr3g0112371;MtrunA17_Chr3g0112381	MtrunA17_Chr3g0112371			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0112481;MtrunA17_Chr3g0112491	MtrunA17_Chr3g0112491			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0112631;MtrunA17_Chr3g0112651;MtrunA17_Chr3g0112661	MtrunA17_Chr3g0112661			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0113001;MtrunA17_Chr3g0113011	MtrunA17_Chr3g0113011			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0114381;MtrunA17_Chr3g0114401	MtrunA17_Chr3g0114401		UNCERTAIN	B2: >=2 contradicting lines	1	TNL 523+292: Mt4.0 one gene; RefSeq and BRAKER3 separate; homology weak
+MtrunA17_Chr3g0114461;MtrunA17_Chr3g0114491	MtrunA17_Chr3g0114491			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0114871;MtrunA17_Chr3g0114881	MtrunA17_Chr3g0114871			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0114971;MtrunA17_Chr3g0114981	MtrunA17_Chr3g0114971			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0116751;MtrunA17_Chr3g0116761	MtrunA17_Chr3g0116761			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0117104;MtrunA17_Chr3g0117107	MtrunA17_Chr3g0117104	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 90.2%/0.8 identical) fused: merged 476 aa vs pieces 244;476 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA uninformative
+MtrunA17_Chr3g0117151;MtrunA17_Chr3g0117161	MtrunA17_Chr3g0117151			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr3g0117181;MtrunA17_Chr3g0117201	MtrunA17_Chr3g0117181			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0117241;MtrunA17_Chr3g0117251	MtrunA17_Chr3g0117241			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0118341;MtrunA17_Chr3g0118351	MtrunA17_Chr3g0118341			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0118721;MtrunA17_Chr3g0118731;MtrunA17_Chr3g0118741	MtrunA17_Chr3g0118741			A0: no independent support, no contra	0	
+MtrunA17_Chr3g0118911;MtrunA17_Chr3g0118921	MtrunA17_Chr3g0118911			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0119151;MtrunA17_Chr3g0119161	MtrunA17_Chr3g0119151			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0119721;MtrunA17_Chr3g0119731	MtrunA17_Chr3g0119731			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0119931;MtrunA17_Chr3g0119941	MtrunA17_Chr3g0119931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0120031;MtrunA17_Chr3g0120041	MtrunA17_Chr3g0120041			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0120181;MtrunA17_Chr3g0120191;MtrunA17_Chr3g0120201	MtrunA17_Chr3g0120181		TRUE	A0: no independent support, no contra	0	ADA2: end-to-end (0.85/0.98), complementary; RefSeq agrees
+MtrunA17_Chr3g0120571;MtrunA17_Chr3g0120581	MtrunA17_Chr3g0120571			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0121411;MtrunA17_Chr3g0121431	MtrunA17_Chr3g0121431	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 95.1%/0.94 identical) fused: merged 598 aa vs pieces 596;543 aa; RefSeq contra, Mt4.0 contra, BRAKER3 support, RNA contra
+MtrunA17_Chr3g0121471;MtrunA17_Chr3g0121481	MtrunA17_Chr3g0121471			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0121561;MtrunA17_Chr3g0121571	MtrunA17_Chr3g0121571			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0122021;MtrunA17_Chr3g0122031	MtrunA17_Chr3g0122031	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 98.9%/1.0 identical) fused: merged 282 aa vs pieces 282;282 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA uninformative
+MtrunA17_Chr3g0122521;MtrunA17_Chr3g0122531;MtrunA17_Chr3g0122541	MtrunA17_Chr3g0122541	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 87.0%/0.94 identical) fused: merged 470 aa vs pieces 470;224;209 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr3g0122951;MtrunA17_Chr3g0122961	MtrunA17_Chr3g0122961			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0123371;MtrunA17_Chr3g0123381	MtrunA17_Chr3g0123371			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0123401;MtrunA17_Chr3g0123411	MtrunA17_Chr3g0123401			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0123421;MtrunA17_Chr3g0123441	MtrunA17_Chr3g0123421			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0124131;MtrunA17_Chr3g0124151	MtrunA17_Chr3g0124131			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0124821;MtrunA17_Chr3g0124831	MtrunA17_Chr3g0124821			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0125181;MtrunA17_Chr3g0125191	MtrunA17_Chr3g0125181	FALSE	FALSE	B2: >=2 contradicting lines	0	rebuilt SECA2 (1810 aa) = SECA2 + neighbouring zinc-ion-binding/WD gene; Swiss-Prot SECA2_ARATH is 1058 aa, the matching 1805-aa Arabidopsis TrEMBL F4HY36 is the same read-through; Mt4.0 and BRAKER3 separate; 0 unique bridge reads vs 527/200 reads and 33 introns (median 8)
+MtrunA17_Chr3g0125481;MtrunA17_Chr3g0125491	MtrunA17_Chr3g0125481			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0125621;MtrunA17_Chr3g0125631	MtrunA17_Chr3g0125621			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0126361;MtrunA17_Chr3g0126381	MtrunA17_Chr3g0126361			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0126751;MtrunA17_Chr3g0126761	MtrunA17_Chr3g0126751			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0126801;MtrunA17_Chr3g0126811	MtrunA17_Chr3g0126811			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0128111;MtrunA17_Chr3g0128121	MtrunA17_Chr3g0128121			A0: no independent support, no contra	0	
+MtrunA17_Chr3g0128161;MtrunA17_Chr3g0128171	MtrunA17_Chr3g0128161			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0128381;MtrunA17_Chr3g0128391;MtrunA17_Chr3g0128401	MtrunA17_Chr3g0128401			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0129471;MtrunA17_Chr3g0129481	MtrunA17_Chr3g0129471	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 90.4%/0.93 identical) fused: merged 237 aa vs pieces 217;210 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr3g0130661;MtrunA17_Chr3g0130671	MtrunA17_Chr3g0130671			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0130871;MtrunA17_Chr3g0130881	MtrunA17_Chr3g0130881			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0131831;MtrunA17_Chr3g0131841	MtrunA17_Chr3g0131841			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0132711;MtrunA17_Chr3g0132721	MtrunA17_Chr3g0132721			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0132911;MtrunA17_Chr3g0132921	MtrunA17_Chr3g0132921			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0133121;MtrunA17_Chr3g0133141	MtrunA17_Chr3g0133141			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0133351;MtrunA17_Chr3g0133371	MtrunA17_Chr3g0133351			B1: 1 contradicting line	0	
+MtrunA17_Chr3g0133861;MtrunA17_Chr3g0133871	MtrunA17_Chr3g0133871			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0134471;MtrunA17_Chr3g0134481	MtrunA17_Chr3g0134481		TRUE	A2: >=2 independent supports, no contra	2	MtRRB1: 39 unique bridge reads; RefSeq, Mt4.0 agree
+MtrunA17_Chr3g0135401;MtrunA17_Chr3g0135411	MtrunA17_Chr3g0135411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0135441;MtrunA17_Chr3g0135451	MtrunA17_Chr3g0135451			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0135471;MtrunA17_Chr3g0135481	MtrunA17_Chr3g0135481			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0135631;MtrunA17_Chr3g0135641	MtrunA17_Chr3g0135641			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0135921;MtrunA17_Chr3g0135931	MtrunA17_Chr3g0135931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0136051;MtrunA17_Chr3g0136071	MtrunA17_Chr3g0136071			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0136341;MtrunA17_Chr3g0136351	MtrunA17_Chr3g0136341			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0136371;MtrunA17_Chr3g0136381	MtrunA17_Chr3g0136381			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0136921;MtrunA17_Chr3g0136931	MtrunA17_Chr3g0136931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0137261;MtrunA17_Chr3g0137271	MtrunA17_Chr3g0137271	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 88.7%/1.0 identical) fused: merged 478 aa vs pieces 475;480 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA uninformative
+MtrunA17_Chr3g0137481;MtrunA17_Chr3g0137491	MtrunA17_Chr3g0137481			B1: 1 contradicting line	2	
+MtrunA17_Chr3g0137581;MtrunA17_Chr3g0137591	MtrunA17_Chr3g0137591			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0137681;MtrunA17_Chr3g0137691	MtrunA17_Chr3g0137691			B1: 1 contradicting line	0	
+MtrunA17_Chr3g0137881;MtrunA17_Chr3g0137891;MtrunA17_Chr3g0137901	MtrunA17_Chr3g0137881			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0138101;MtrunA17_Chr3g0138111;MtrunA17_Chr3g0138121	MtrunA17_Chr3g0138111	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 99.1%/1.0 identical) fused: merged 221 aa vs pieces 221;221;221 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr3g0138131;MtrunA17_Chr3g0138141	MtrunA17_Chr3g0138131			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0138851;MtrunA17_Chr3g0138861	MtrunA17_Chr3g0138851			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0139571;MtrunA17_Chr3g0139591;MtrunA17_Chr3g0139601	MtrunA17_Chr3g0139601			B2: >=2 contradicting lines	1	
+MtrunA17_Chr3g0139781;MtrunA17_Chr3g0139791	MtrunA17_Chr3g0139791			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0139941;MtrunA17_Chr3g0139951	MtrunA17_Chr3g0139951			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0140201;MtrunA17_Chr3g0140211	MtrunA17_Chr3g0140211			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0140771;MtrunA17_Chr3g0140781;MtrunA17_Chr3g0140791	MtrunA17_Chr3g0140771			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0141441;MtrunA17_Chr3g0141451	MtrunA17_Chr3g0141451			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0141511;MtrunA17_Chr3g0141521	MtrunA17_Chr3g0141521			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0142031;MtrunA17_Chr3g0142041	MtrunA17_Chr3g0142041		UNCERTAIN	B1: 1 contradicting line	1	thioredoxin-h fragment + 31 % of an uncharacterized ORF; Mt4.0 one gene; 0 bridge reads vs internal intron 10
+MtrunA17_Chr3g0142111;MtrunA17_Chr3g0142121	MtrunA17_Chr3g0142111			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0142151;MtrunA17_Chr3g0142161	MtrunA17_Chr3g0142161			A0: no independent support, no contra	0	
+MtrunA17_Chr3g0142311;MtrunA17_Chr3g0142321	MtrunA17_Chr3g0142321			B1: 1 contradicting line	1	
+MtrunA17_Chr3g0142991;MtrunA17_Chr3g0143001	MtrunA17_Chr3g0142991			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0143031;MtrunA17_Chr3g0143041	MtrunA17_Chr3g0143031	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 100.0%/1.0 identical) fused: merged 162 aa vs pieces 162;162 aa; RefSeq support, Mt4.0 uninformative, BRAKER3 contra, RNA uninformative
+MtrunA17_Chr3g0143181;MtrunA17_Chr3g0143191;MtrunA17_Chr3g0143201	MtrunA17_Chr3g0143181		TRUE	A1: 1 independent support, no contra	1	TOP1: 3 pieces of one enzyme (homolog 0.63/0.60); BRAKER3 agrees
+MtrunA17_Chr3g0143231;MtrunA17_Chr3g0143241	MtrunA17_Chr3g0143241			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0143451;MtrunA17_Chr3g0143461	MtrunA17_Chr3g0143451			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0143531;MtrunA17_Chr3g0143541;MtrunA17_Chr3g0143551	MtrunA17_Chr3g0143551			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0143571;MtrunA17_Chr3g0143581	MtrunA17_Chr3g0143581			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0144111;MtrunA17_Chr3g0144131	MtrunA17_Chr3g0144131			A1: 1 independent support, no contra	1	
+MtrunA17_Chr3g0144711;MtrunA17_Chr3g0144721	MtrunA17_Chr3g0144721			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr3g0144731;MtrunA17_Chr3g0144741	MtrunA17_Chr3g0144741			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0144901;MtrunA17_Chr3g0144911	MtrunA17_Chr3g0144911			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0145731;MtrunA17_Chr3g0145741	MtrunA17_Chr3g0145741			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr3g0146031;MtrunA17_Chr3g0146051	MtrunA17_Chr3g0146031			B1: 1 contradicting line	2	
+MtrunA17_Chr4g0000181;MtrunA17_Chr4g0000191	MtrunA17_Chr4g0000181			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0000371;MtrunA17_Chr4g0000381	MtrunA17_Chr4g0000381		TRUE	B1: 1 contradicting line	0	DWF5/7-DHCR end-to-end (0.98/1.00, 83 % id) across a 20-kb gap; RefSeq agrees, Mt4.0 separate
+MtrunA17_Chr4g0000441;MtrunA17_Chr4g0000451	MtrunA17_Chr4g0000441			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0000491;MtrunA17_Chr4g0000501	MtrunA17_Chr4g0000491			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0000691;MtrunA17_Chr4g0000701	MtrunA17_Chr4g0000691			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0000881;MtrunA17_Chr4g0000891	MtrunA17_Chr4g0000891			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0001111;MtrunA17_Chr4g0001121	MtrunA17_Chr4g0001111			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0001491;MtrunA17_Chr4g0001501	MtrunA17_Chr4g0001491			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0002921;MtrunA17_Chr4g0002931	MtrunA17_Chr4g0002921			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0003301;MtrunA17_Chr4g0003311	MtrunA17_Chr4g0003311			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0003611;MtrunA17_Chr4g0003621	MtrunA17_Chr4g0003621			B1: 1 contradicting line	1	
+MtrunA17_Chr4g0004001;MtrunA17_Chr4g0004021	MtrunA17_Chr4g0004021			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0004091;MtrunA17_Chr4g0004101	MtrunA17_Chr4g0004091			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0004831;MtrunA17_Chr4g0004841	MtrunA17_Chr4g0004831			B1: 1 contradicting line	3	
+MtrunA17_Chr4g0004881;MtrunA17_Chr4g0004891	MtrunA17_Chr4g0004881			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0006831;MtrunA17_Chr4g0006841	MtrunA17_Chr4g0006831			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0006911;MtrunA17_Chr4g0006921	MtrunA17_Chr4g0006911			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0007131;MtrunA17_Chr4g0007141	MtrunA17_Chr4g0007131			B1: 1 contradicting line	1	
+MtrunA17_Chr4g0007171;MtrunA17_Chr4g0007191	MtrunA17_Chr4g0007171			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0007311;MtrunA17_Chr4g0007321	MtrunA17_Chr4g0007311			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0007411;MtrunA17_Chr4g0007421	MtrunA17_Chr4g0007421			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0007611;MtrunA17_Chr4g0007621	MtrunA17_Chr4g0007621			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0008181;MtrunA17_Chr4g0008191	MtrunA17_Chr4g0008181			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0008271;MtrunA17_Chr4g0008281	MtrunA17_Chr4g0008271			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0008621;MtrunA17_Chr4g0008631	MtrunA17_Chr4g0008621			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0008911;MtrunA17_Chr4g0008931	MtrunA17_Chr4g0008911			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0009611;MtrunA17_Chr4g0009621	MtrunA17_Chr4g0009611			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0009741;MtrunA17_Chr4g0009751	MtrunA17_Chr4g0009751		TRUE	A2: >=2 independent supports, no contra	2	MtARF11: adds a 41-aa piece; 105 unique bridge reads
+MtrunA17_Chr4g0009991;MtrunA17_Chr4g0010001	MtrunA17_Chr4g0010001		TRUE	A2: >=2 independent supports, no contra	2	MtRRB14: RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr4g0010071;MtrunA17_Chr4g0010081	MtrunA17_Chr4g0010071			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0010411;MtrunA17_Chr4g0010421	MtrunA17_Chr4g0010421			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0010801;MtrunA17_Chr4g0010811	MtrunA17_Chr4g0010801			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0010931;MtrunA17_Chr4g0010941	MtrunA17_Chr4g0010931			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0011191;MtrunA17_Chr4g0011201	MtrunA17_Chr4g0011191			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0011621;MtrunA17_Chr4g0011631	MtrunA17_Chr4g0011621			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0011661;MtrunA17_Chr4g0011671	MtrunA17_Chr4g0011671			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0011851;MtrunA17_Chr4g0011861	MtrunA17_Chr4g0011861			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0011931;MtrunA17_Chr4g0011941	MtrunA17_Chr4g0011931			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0012101;MtrunA17_Chr4g0012111	MtrunA17_Chr4g0012111		PLAUSIBLE	B1: 1 contradicting line	2	Agenet + F-box/FBD: Mt4.0 and BRAKER3 agree
+MtrunA17_Chr4g0012581;MtrunA17_Chr4g0012611	MtrunA17_Chr4g0012611	FALSE	FALSE	C: tandem-duplicate signature only	1	two 92 %-identical kinase pieces 54 kb apart (Mt4.0 Medtr4g027305 / Medtr4g027215) -> 320-aa chimera (= length of piece 1)
+MtrunA17_Chr4g0013171;MtrunA17_Chr4g0013181	MtrunA17_Chr4g0013181	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 88.5%/1.0 identical) fused: merged 353 aa vs pieces 353;321 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA contra
+MtrunA17_Chr4g0013491;MtrunA17_Chr4g0013511	MtrunA17_Chr4g0013511			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0013781;MtrunA17_Chr4g0013791	MtrunA17_Chr4g0013791			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0013971;MtrunA17_Chr4g0013981	MtrunA17_Chr4g0013981			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0014361;MtrunA17_Chr4g0014371	MtrunA17_Chr4g0014371			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0014441;MtrunA17_Chr4g0014451	MtrunA17_Chr4g0014451			B2: >=2 contradicting lines	2	
+MtrunA17_Chr4g0014601;MtrunA17_Chr4g0014611	MtrunA17_Chr4g0014601			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0014661;MtrunA17_Chr4g0014671	MtrunA17_Chr4g0014661	NOT_A_SPLIT	NOT_A_SPLIT	C: tandem-duplicate signature only	1	r1.9 I4'OMT (357 aa) already complete; merged swaps an exon with a 92 %-identical 134-aa duplicate
+MtrunA17_Chr4g0014851;MtrunA17_Chr4g0014861	MtrunA17_Chr4g0014851			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0015351;MtrunA17_Chr4g0015361;MtrunA17_Chr4g0015371	MtrunA17_Chr4g0015351			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0017861;MtrunA17_Chr4g0017871	MtrunA17_Chr4g0017861			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0017971;MtrunA17_Chr4g0017981	MtrunA17_Chr4g0017971			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0017991;MtrunA17_Chr4g0018001	MtrunA17_Chr4g0017991			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0018341;MtrunA17_Chr4g0018351	MtrunA17_Chr4g0018351			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0018861;MtrunA17_Chr4g0018871	MtrunA17_Chr4g0018861			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0019071;MtrunA17_Chr4g0019081	MtrunA17_Chr4g0019081			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0019401;MtrunA17_Chr4g0019411	MtrunA17_Chr4g0019411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0019831;MtrunA17_Chr4g0019841	MtrunA17_Chr4g0019841			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0019981;MtrunA17_Chr4g0019991	MtrunA17_Chr4g0019991			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0020541;MtrunA17_Chr4g0020551;MtrunA17_Chr4g0020561	MtrunA17_Chr4g0020541			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0022041;MtrunA17_Chr4g0022051	MtrunA17_Chr4g0022041			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0022391;MtrunA17_Chr4g0022401	MtrunA17_Chr4g0022401			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0022801;MtrunA17_Chr4g0022811	MtrunA17_Chr4g0022811			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0023201;MtrunA17_Chr4g0023211	MtrunA17_Chr4g0023211			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0023291;MtrunA17_Chr4g0023301	MtrunA17_Chr4g0023291			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0023321;MtrunA17_Chr4g0023331	MtrunA17_Chr4g0023321			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0024391;MtrunA17_Chr4g0024401	MtrunA17_Chr4g0024401			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0024641;MtrunA17_Chr4g0024651	MtrunA17_Chr4g0024651			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0024971;MtrunA17_Chr4g0024981	MtrunA17_Chr4g0024981			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0025001;MtrunA17_Chr4g0025011;MtrunA17_Chr4g0025021	MtrunA17_Chr4g0025021			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0025641;MtrunA17_Chr4g0025651	MtrunA17_Chr4g0025641			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0025691;MtrunA17_Chr4g0025701	MtrunA17_Chr4g0025701			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr4g0025731;MtrunA17_Chr4g0025741	MtrunA17_Chr4g0025741			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0026011;MtrunA17_Chr4g0026021	MtrunA17_Chr4g0026011			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0026651;MtrunA17_Chr4g0026661	MtrunA17_Chr4g0026651			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0026731;MtrunA17_Chr4g0026741	MtrunA17_Chr4g0026741			B1: 1 contradicting line	0	
+MtrunA17_Chr4g0026861;MtrunA17_Chr4g0026871	MtrunA17_Chr4g0026861			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0026891;MtrunA17_Chr4g0026901;MtrunA17_Chr4g0026911	MtrunA17_Chr4g0026891			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0027301;MtrunA17_Chr4g0027311	MtrunA17_Chr4g0027311			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0027331;MtrunA17_Chr4g0027341	MtrunA17_Chr4g0027341			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0027351;MtrunA17_Chr4g0027361	MtrunA17_Chr4g0027361			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0027371;MtrunA17_Chr4g0027381	MtrunA17_Chr4g0027381			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0027451;MtrunA17_Chr4g0027461	MtrunA17_Chr4g0027461			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr4g0027561;MtrunA17_Chr4g0027571	MtrunA17_Chr4g0027561			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0028441;MtrunA17_Chr4g0028451	MtrunA17_Chr4g0028441			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0028911;MtrunA17_Chr4g0028921	MtrunA17_Chr4g0028911	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 95.6%/1.0 identical) fused: merged 273 aa vs pieces 273;273 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA uninformative
+MtrunA17_Chr4g0030341;MtrunA17_Chr4g0030351;MtrunA17_Chr4g0030361	MtrunA17_Chr4g0030341		TRUE	A2: >=2 independent supports, no contra	3	rebuilt PHOT1: end-to-end, complementary; all annotations agree; 14 and 7 bridge reads
+MtrunA17_Chr4g0030411;MtrunA17_Chr4g0030421	MtrunA17_Chr4g0030411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0031551;MtrunA17_Chr4g0031561	MtrunA17_Chr4g0031551			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0032171;MtrunA17_Chr4g0032181	MtrunA17_Chr4g0032171			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0033171;MtrunA17_Chr4g0033181	MtrunA17_Chr4g0033181		TRUE	A2: >=2 independent supports, no contra	3	MtLOX5+MtLOX1 are one gene (Mt4.0 Medtr4g066170): 153 unique bridge reads
+MtrunA17_Chr4g0034161;MtrunA17_Chr4g0034171	MtrunA17_Chr4g0034161	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 91.5%/1.0 identical) fused: merged 198 aa vs pieces 198;199 aa; RefSeq uninformative, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr4g0034361;MtrunA17_Chr4g0034371	MtrunA17_Chr4g0034371			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0034461;MtrunA17_Chr4g0034471	MtrunA17_Chr4g0034461			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0035681;MtrunA17_Chr4g0035691	MtrunA17_Chr4g0035681			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0035971;MtrunA17_Chr4g0035981	MtrunA17_Chr4g0035971			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0036251;MtrunA17_Chr4g0036261	MtrunA17_Chr4g0036251			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0036291;MtrunA17_Chr4g0036301;MtrunA17_Chr4g0036311;MtrunA17_Chr4g0036321	MtrunA17_Chr4g0036291	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	two tandem aldo-keto reductase copies, each split in 2: first junction real (39 bridge reads) but the second copy (pieces 3-4, 0 % covered) is swallowed
+MtrunA17_Chr4g0037051;MtrunA17_Chr4g0037061	MtrunA17_Chr4g0037051			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0037111;MtrunA17_Chr4g0037121	MtrunA17_Chr4g0037111			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0037581;MtrunA17_Chr4g0037591	MtrunA17_Chr4g0037581			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0037601;MtrunA17_Chr4g0037611	MtrunA17_Chr4g0037601			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0037851;MtrunA17_Chr4g0037861	MtrunA17_Chr4g0037851			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0037931;MtrunA17_Chr4g0037941	MtrunA17_Chr4g0037931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0038041;MtrunA17_Chr4g0038051	MtrunA17_Chr4g0038041			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0038341;MtrunA17_Chr4g0038351	MtrunA17_Chr4g0038341			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0039161;MtrunA17_Chr4g0039171	MtrunA17_Chr4g0039161			B1: 1 contradicting line	1	
+MtrunA17_Chr4g0039221;MtrunA17_Chr4g0039231	MtrunA17_Chr4g0039221			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0039441;MtrunA17_Chr4g0039451	MtrunA17_Chr4g0039441			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0039631;MtrunA17_Chr4g0039641	MtrunA17_Chr4g0039631	NOT_A_SPLIT	NOT_A_SPLIT	C: tandem-duplicate signature only	1	r1.9 HRD1A (522 aa) complete; merged (495 aa) swaps the 3' exon with a 51-aa duplicate 3.2 kb away; 0 bridge reads vs 515/2 unique reads, internal introns median 36.5
+MtrunA17_Chr4g0039861;MtrunA17_Chr4g0039871	MtrunA17_Chr4g0039861			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0041351;MtrunA17_Chr4g0041361	MtrunA17_Chr4g0041361			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0041561;MtrunA17_Chr4g0041571	MtrunA17_Chr4g0041571			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0041641;MtrunA17_Chr4g0041701;MtrunA17_Chr4g0041751	MtrunA17_Chr4g0041701	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 99.8%/0.99 identical) fused: merged 533 aa vs pieces 231;533;461 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA partial support
+MtrunA17_Chr4g0042121;MtrunA17_Chr4g0042131	MtrunA17_Chr4g0042121			B1: 1 contradicting line	1	
+MtrunA17_Chr4g0042311;MtrunA17_Chr4g0042321	MtrunA17_Chr4g0042321			B1: 1 contradicting line	2	
+MtrunA17_Chr4g0042611;MtrunA17_Chr4g0042621	MtrunA17_Chr4g0042611		TRUE	A2: >=2 independent supports, no contra	2	MtMYB043: RefSeq, Mt4.0, BRAKER3 one gene
+MtrunA17_Chr4g0043121;MtrunA17_Chr4g0043131	MtrunA17_Chr4g0043121			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0043951;MtrunA17_Chr4g0043961	MtrunA17_Chr4g0043951			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0044071;MtrunA17_Chr4g0044081	MtrunA17_Chr4g0044071			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0044931;MtrunA17_Chr4g0044941	MtrunA17_Chr4g0044931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0045691;MtrunA17_Chr4g0045711	MtrunA17_Chr4g0045711			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0046171;MtrunA17_Chr4g0046181	MtrunA17_Chr4g0046181			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0046211;MtrunA17_Chr4g0046221	MtrunA17_Chr4g0046211		TRUE	A2: >=2 independent supports, no contra	3	RAC13: end-to-end, complementary; all annotations agree; 37 unique bridge reads
+MtrunA17_Chr4g0046321;MtrunA17_Chr4g0046331	MtrunA17_Chr4g0046331	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	two curated P450s MtCYP93C19 + MtCYP93C27 (91.6 % identical, 523/522 aa) -> 522-aa chimera; RefSeq separate; 0 bridge reads vs 458/2507 unique reads
+MtrunA17_Chr4g0046671;MtrunA17_Chr4g0046681	MtrunA17_Chr4g0046671			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0046941;MtrunA17_Chr4g0046951;MtrunA17_Chr4g0046961	MtrunA17_Chr4g0046941		TRUE	A1: 1 independent support, no contra	1	serpin: end-to-end, best piece 0.31; Mt4.0 agrees
+MtrunA17_Chr4g0048251;MtrunA17_Chr4g0048261	MtrunA17_Chr4g0048251			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0048721;MtrunA17_Chr4g0048731	MtrunA17_Chr4g0048721			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0048761;MtrunA17_Chr4g0048781	MtrunA17_Chr4g0048761			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0049681;MtrunA17_Chr4g0049691	MtrunA17_Chr4g0049691			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0050161;MtrunA17_Chr4g0050171	MtrunA17_Chr4g0050171			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0050191;MtrunA17_Chr4g0050201	MtrunA17_Chr4g0050191			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0050751;MtrunA17_Chr4g0050761	MtrunA17_Chr4g0050761			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0051001;MtrunA17_Chr4g0051011	MtrunA17_Chr4g0051001			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0051571;MtrunA17_Chr4g0051581	MtrunA17_Chr4g0051581			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0051791;MtrunA17_Chr4g0051801	MtrunA17_Chr4g0051801			B2: >=2 contradicting lines	1	
+MtrunA17_Chr4g0052451;MtrunA17_Chr4g0052461	MtrunA17_Chr4g0052461			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0053461;MtrunA17_Chr4g0053471	MtrunA17_Chr4g0053461	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 100.0%/1.0 identical) fused: merged 224 aa vs pieces 224;224 aa; RefSeq contra, Mt4.0 uninformative, BRAKER3 uninformative, RNA uninformative
+MtrunA17_Chr4g0053591;MtrunA17_Chr4g0053601	MtrunA17_Chr4g0053601			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0054021;MtrunA17_Chr4g0054031	MtrunA17_Chr4g0054031			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0054111;MtrunA17_Chr4g0054121	MtrunA17_Chr4g0054111			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0054761;MtrunA17_Chr4g0054771	MtrunA17_Chr4g0054761			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0055871;MtrunA17_Chr4g0055911	MtrunA17_Chr4g0055871	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 86.8%/1.0 identical) fused: merged 321 aa vs pieces 313;322 aa; RefSeq contra, Mt4.0 contra, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr4g0056151;MtrunA17_Chr4g0056161	MtrunA17_Chr4g0056161			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0056281;MtrunA17_Chr4g0056291	MtrunA17_Chr4g0056281			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr4g0056571;MtrunA17_Chr4g0056581	MtrunA17_Chr4g0056581			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0057491;MtrunA17_Chr4g0057501	MtrunA17_Chr4g0057501			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0058591;MtrunA17_Chr4g0058601	MtrunA17_Chr4g0058591			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0058871;MtrunA17_Chr4g0058881	MtrunA17_Chr4g0058881			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0060221;MtrunA17_Chr4g0060231	MtrunA17_Chr4g0060231			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0060281;MtrunA17_Chr4g0060301	MtrunA17_Chr4g0060301			B1: 1 contradicting line	3	
+MtrunA17_Chr4g0060411;MtrunA17_Chr4g0060421	MtrunA17_Chr4g0060411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0061531;MtrunA17_Chr4g0061541	MtrunA17_Chr4g0061541			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0061671;MtrunA17_Chr4g0061681	MtrunA17_Chr4g0061671			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0061721;MtrunA17_Chr4g0061731	MtrunA17_Chr4g0061731	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 92.6%/1.0 identical) fused: merged 325 aa vs pieces 325;324 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr4g0062321;MtrunA17_Chr4g0062331	MtrunA17_Chr4g0062321			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0062881;MtrunA17_Chr4g0062891	MtrunA17_Chr4g0062891			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0062991;MtrunA17_Chr4g0063001	MtrunA17_Chr4g0063001			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0063401;MtrunA17_Chr4g0063411	MtrunA17_Chr4g0063401		TRUE	B1: 1 contradicting line	1	C3H39 end-to-end (0.87/0.82); RefSeq, BRAKER3 agree
+MtrunA17_Chr4g0063761;MtrunA17_Chr4g0063771	MtrunA17_Chr4g0063761			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0064671;MtrunA17_Chr4g0064681	MtrunA17_Chr4g0064681			B1: 1 contradicting line	2	
+MtrunA17_Chr4g0064881;MtrunA17_Chr4g0064891	MtrunA17_Chr4g0064891			B1: 1 contradicting line	2	
+MtrunA17_Chr4g0065021;MtrunA17_Chr4g0065031	MtrunA17_Chr4g0065031			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0065341;MtrunA17_Chr4g0065351	MtrunA17_Chr4g0065341			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0065521;MtrunA17_Chr4g0065531	MtrunA17_Chr4g0065531			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0065801;MtrunA17_Chr4g0065811	MtrunA17_Chr4g0065801			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0065931;MtrunA17_Chr4g0065941	MtrunA17_Chr4g0065941			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0066391;MtrunA17_Chr4g0066401	MtrunA17_Chr4g0066391			B1: 1 contradicting line	2	
+MtrunA17_Chr4g0066591;MtrunA17_Chr4g0066601	MtrunA17_Chr4g0066591		TRUE	A2: >=2 independent supports, no contra	3	SR protein: RefSeq, Mt4.0, BRAKER3 one gene; 38 unique bridge junction reads
+MtrunA17_Chr4g0068561;MtrunA17_Chr4g0068571;MtrunA17_Chr4g0068581	MtrunA17_Chr4g0068581			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0068601;MtrunA17_Chr4g0068611	MtrunA17_Chr4g0068601			B1: 1 contradicting line	1	
+MtrunA17_Chr4g0068841;MtrunA17_Chr4g0068851;MtrunA17_Chr4g0068861	MtrunA17_Chr4g0068861	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 84.1%/0.9 identical) fused: merged 528 aa vs pieces 477;67;484 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA contra
+MtrunA17_Chr4g0069211;MtrunA17_Chr4g0069221	MtrunA17_Chr4g0069211			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0069911;MtrunA17_Chr4g0069921	MtrunA17_Chr4g0069911			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr4g0070111;MtrunA17_Chr4g0070121	MtrunA17_Chr4g0070121			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0070521;MtrunA17_Chr4g0070531	MtrunA17_Chr4g0070531			B1: 1 contradicting line	1	
+MtrunA17_Chr4g0071011;MtrunA17_Chr4g0071021	MtrunA17_Chr4g0071021			B1: 1 contradicting line	1	
+MtrunA17_Chr4g0071201;MtrunA17_Chr4g0071211	MtrunA17_Chr4g0071201			B1: 1 contradicting line	2	
+MtrunA17_Chr4g0071721;MtrunA17_Chr4g0071731	MtrunA17_Chr4g0071731			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0072051;MtrunA17_Chr4g0072061;MtrunA17_Chr4g0072071	MtrunA17_Chr4g0072051			A1: 1 independent support, no contra	1	
+MtrunA17_Chr4g0072811;MtrunA17_Chr4g0072821	MtrunA17_Chr4g0072821			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0073591;MtrunA17_Chr4g0073601	MtrunA17_Chr4g0073591			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0073951;MtrunA17_Chr4g0073961	MtrunA17_Chr4g0073961			B1: 1 contradicting line	2	
+MtrunA17_Chr4g0074211;MtrunA17_Chr4g0074221;MtrunA17_Chr4g0074231	MtrunA17_Chr4g0074231	FALSE	FALSE	C: tandem-duplicate signature only	1	PUS1-like + two TruA paralogs (89 %; Mt4.0 three genes) -> 530 aa = piece 1; one paralog 0 % covered
+MtrunA17_Chr4g0074421;MtrunA17_Chr4g0074431	MtrunA17_Chr4g0074431			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr4g0075001;MtrunA17_Chr4g0075021	MtrunA17_Chr4g0075021	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 96.8%/0.94 identical) fused: merged 281 aa vs pieces 282;265 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr4g0075431;MtrunA17_Chr4g0075471	MtrunA17_Chr4g0075431			A0: no independent support, no contra	0	
+MtrunA17_Chr4g0076861;MtrunA17_Chr4g0076871	MtrunA17_Chr4g0076861			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0393521;MtrunA17_Chr5g0393531	MtrunA17_Chr5g0393531			B1: 1 contradicting line	1	
+MtrunA17_Chr5g0394041;MtrunA17_Chr5g0394051	MtrunA17_Chr5g0394051			B1: 1 contradicting line	1	
+MtrunA17_Chr5g0394071;MtrunA17_Chr5g0394081	MtrunA17_Chr5g0394081			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0394091;MtrunA17_Chr5g0394101	MtrunA17_Chr5g0394091			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0394971;MtrunA17_Chr5g0394981	MtrunA17_Chr5g0394971			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0395111;MtrunA17_Chr5g0395121;MtrunA17_Chr5g0395131	MtrunA17_Chr5g0395111		UNCERTAIN	B2: >=2 contradicting lines	0	three F-box/FBD/LRR models each partly used (50-71 %) -> 463 aa; only RefSeq (template); Mt4.0 and BRAKER3 separate; likely chimera
+MtrunA17_Chr5g0395141;MtrunA17_Chr5g0395151	MtrunA17_Chr5g0395141			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0395221;MtrunA17_Chr5g0395231	MtrunA17_Chr5g0395221			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0395321;MtrunA17_Chr5g0395331	MtrunA17_Chr5g0395321	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 88.3%/0.94 identical) fused: merged 500 aa vs pieces 539;507 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr5g0395501;MtrunA17_Chr5g0395521	MtrunA17_Chr5g0395501	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 98.7%/1.0 identical) fused: merged 389 aa vs pieces 438;389 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr5g0395571;MtrunA17_Chr5g0395581	MtrunA17_Chr5g0395571			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0395761;MtrunA17_Chr5g0395771	MtrunA17_Chr5g0395761			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0395981;MtrunA17_Chr5g0395991	MtrunA17_Chr5g0395981			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr5g0396101;MtrunA17_Chr5g0396111	MtrunA17_Chr5g0396111			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0397171;MtrunA17_Chr5g0397181	MtrunA17_Chr5g0397171			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0397301;MtrunA17_Chr5g0397311	MtrunA17_Chr5g0397301			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0397421;MtrunA17_Chr5g0397431	MtrunA17_Chr5g0397421			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0397501;MtrunA17_Chr5g0397511	MtrunA17_Chr5g0397501		PLAUSIBLE	B1: 1 contradicting line	3	MtJMJ24: JmjC piece already 0.91 of homolog; +507-aa PHD/CFP1 piece; RefSeq, Mt4.0, BRAKER3 agree; 7 model-consistent pairs
+MtrunA17_Chr5g0397951;MtrunA17_Chr5g0397961	MtrunA17_Chr5g0397951			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0398131;MtrunA17_Chr5g0398141	MtrunA17_Chr5g0398131			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0398481;MtrunA17_Chr5g0398491	MtrunA17_Chr5g0398481			B2: >=2 contradicting lines	0	
+MtrunA17_Chr5g0398551;MtrunA17_Chr5g0398571	MtrunA17_Chr5g0398551			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0398681;MtrunA17_Chr5g0398691	MtrunA17_Chr5g0398681			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0399421;MtrunA17_Chr5g0399431	MtrunA17_Chr5g0399421			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0399781;MtrunA17_Chr5g0399791	MtrunA17_Chr5g0399781			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0399921;MtrunA17_Chr5g0399931	MtrunA17_Chr5g0399921			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0400471;MtrunA17_Chr5g0400481	MtrunA17_Chr5g0400481			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0400531;MtrunA17_Chr5g0400541	MtrunA17_Chr5g0400531			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0400601;MtrunA17_Chr5g0400611	MtrunA17_Chr5g0400601			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0401041;MtrunA17_Chr5g0401051	MtrunA17_Chr5g0401041			B1: 1 contradicting line	2	
+MtrunA17_Chr5g0402041;MtrunA17_Chr5g0402051	MtrunA17_Chr5g0402041			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0402571;MtrunA17_Chr5g0402581	MtrunA17_Chr5g0402581	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 92.6%/1.0 identical) fused: merged 314 aa vs pieces 326;326 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA contra
+MtrunA17_Chr5g0402971;MtrunA17_Chr5g0402981	MtrunA17_Chr5g0402971			B1: 1 contradicting line	0	
+MtrunA17_Chr5g0403261;MtrunA17_Chr5g0403271	MtrunA17_Chr5g0403261			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0403291;MtrunA17_Chr5g0403301	MtrunA17_Chr5g0403291		UNCERTAIN	B1: 1 contradicting line	0	rebuilt NB-ARC-LIM + DA1 fusion (DA1-related with integrated domains exist); BRAKER3 separate; homology partial; piece 2 not expressed
+MtrunA17_Chr5g0403441;MtrunA17_Chr5g0403451	MtrunA17_Chr5g0403441			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0403541;MtrunA17_Chr5g0403551	MtrunA17_Chr5g0403551			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0403711;MtrunA17_Chr5g0403721	MtrunA17_Chr5g0403711			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0404081;MtrunA17_Chr5g0404091	MtrunA17_Chr5g0404091			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0404161;MtrunA17_Chr5g0404171	MtrunA17_Chr5g0404161			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0404181;MtrunA17_Chr5g0404191	MtrunA17_Chr5g0404191			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0404411;MtrunA17_Chr5g0404431	MtrunA17_Chr5g0404431			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0404521;MtrunA17_Chr5g0404541	MtrunA17_Chr5g0404521			B1: 1 contradicting line	2	
+MtrunA17_Chr5g0404761;MtrunA17_Chr5g0404771	MtrunA17_Chr5g0404771			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0404801;MtrunA17_Chr5g0404811	MtrunA17_Chr5g0404801			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0404861;MtrunA17_Chr5g0404871;MtrunA17_Chr5g0404881	MtrunA17_Chr5g0404881			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0405061;MtrunA17_Chr5g0405071	MtrunA17_Chr5g0405071			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0405641;MtrunA17_Chr5g0405651	MtrunA17_Chr5g0405641			B1: 1 contradicting line	3	
+MtrunA17_Chr5g0407031;MtrunA17_Chr5g0407041;MtrunA17_Chr5g0407051	MtrunA17_Chr5g0407051			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0407281;MtrunA17_Chr5g0407291	MtrunA17_Chr5g0407291			B1: 1 contradicting line	0	
+MtrunA17_Chr5g0407481;MtrunA17_Chr5g0407491	MtrunA17_Chr5g0407491		PLAUSIBLE	B1: 1 contradicting line	1	Tic20: Mt4.0 one gene; small homology gain
+MtrunA17_Chr5g0407501;MtrunA17_Chr5g0407511	MtrunA17_Chr5g0407511			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0408031;MtrunA17_Chr5g0408041	MtrunA17_Chr5g0408031	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 91.1%/1.0 identical) fused: merged 389 aa vs pieces 381;390 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA uninformative
+MtrunA17_Chr5g0408491;MtrunA17_Chr5g0408501	MtrunA17_Chr5g0408491			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0408641;MtrunA17_Chr5g0408651	MtrunA17_Chr5g0408651			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0409151;MtrunA17_Chr5g0409171	MtrunA17_Chr5g0409171			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0409281;MtrunA17_Chr5g0409291	MtrunA17_Chr5g0409291			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0409521;MtrunA17_Chr5g0409531	MtrunA17_Chr5g0409521			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0409611;MtrunA17_Chr5g0409621;MtrunA17_Chr5g0409631	MtrunA17_Chr5g0409611			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0409681;MtrunA17_Chr5g0409691	MtrunA17_Chr5g0409681			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0409941;MtrunA17_Chr5g0409951	MtrunA17_Chr5g0409941			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0410111;MtrunA17_Chr5g0410121	MtrunA17_Chr5g0410121			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0410271;MtrunA17_Chr5g0410291	MtrunA17_Chr5g0410291			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0410371;MtrunA17_Chr5g0410381	MtrunA17_Chr5g0410381			B1: 1 contradicting line	1	
+MtrunA17_Chr5g0410411;MtrunA17_Chr5g0410421;MtrunA17_Chr5g0410441;MtrunA17_Chr5g0410451	MtrunA17_Chr5g0410411		TRUE	A1: 1 independent support, no contra	1	ankyrin, 4 pieces: 11/4/5 unique bridge reads; end-to-end
+MtrunA17_Chr5g0410501;MtrunA17_Chr5g0410511	MtrunA17_Chr5g0410501			B1: 1 contradicting line	1	
+MtrunA17_Chr5g0410541;MtrunA17_Chr5g0410551;MtrunA17_Chr5g0410561	MtrunA17_Chr5g0410561		PLAUSIBLE	A1: 1 independent support, no contra	1	ankyrin: end-to-end to an Arabidopsis TrEMBL protein (31 % id); BRAKER3 agrees
+MtrunA17_Chr5g0411851;MtrunA17_Chr5g0411861	MtrunA17_Chr5g0411851			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr5g0412561;MtrunA17_Chr5g0412571	MtrunA17_Chr5g0412561			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0413181;MtrunA17_Chr5g0413191	MtrunA17_Chr5g0413191			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0413441;MtrunA17_Chr5g0413451	MtrunA17_Chr5g0413441	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 100.0%/1.0 identical) fused: merged 181 aa vs pieces 181;181 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr5g0413481;MtrunA17_Chr5g0413491	MtrunA17_Chr5g0413491			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0413661;MtrunA17_Chr5g0413671	MtrunA17_Chr5g0413661			B1: 1 contradicting line	3	
+MtrunA17_Chr5g0413771;MtrunA17_Chr5g0413781	MtrunA17_Chr5g0413781			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0414221;MtrunA17_Chr5g0414231	MtrunA17_Chr5g0414231			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0414321;MtrunA17_Chr5g0414331	MtrunA17_Chr5g0414331	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 93.2%/0.99 identical) fused: merged 466 aa vs pieces 466;464 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA uninformative
+MtrunA17_Chr5g0414681;MtrunA17_Chr5g0414761	MtrunA17_Chr5g0414681			B1: 1 contradicting line	2	
+MtrunA17_Chr5g0414841;MtrunA17_Chr5g0414851;MtrunA17_Chr5g0414861;MtrunA17_Chr5g0414871;MtrunA17_Chr5g0414881	MtrunA17_Chr5g0414881		TRUE	A1: 1 independent support, no contra	1	SMC5, 5 pieces end-to-end (0.99/0.99)
+MtrunA17_Chr5g0415731;MtrunA17_Chr5g0415751	MtrunA17_Chr5g0415731			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0415821;MtrunA17_Chr5g0415831	MtrunA17_Chr5g0415821			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0415841;MtrunA17_Chr5g0415851	MtrunA17_Chr5g0415851			B1: 1 contradicting line	2	
+MtrunA17_Chr5g0415881;MtrunA17_Chr5g0415891	MtrunA17_Chr5g0415891			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0416141;MtrunA17_Chr5g0416151	MtrunA17_Chr5g0416151			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0416721;MtrunA17_Chr5g0416731	MtrunA17_Chr5g0416721			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0417151;MtrunA17_Chr5g0417161	MtrunA17_Chr5g0417161			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0417171;MtrunA17_Chr5g0417181;MtrunA17_Chr5g0417191	MtrunA17_Chr5g0417191		TRUE	A1: 1 independent support, no contra	1	MS1 PHD: end-to-end, complementary; RefSeq and Mt4.0 agree
+MtrunA17_Chr5g0417581;MtrunA17_Chr5g0417591	MtrunA17_Chr5g0417591			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0417661;MtrunA17_Chr5g0417671	MtrunA17_Chr5g0417661			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0418861;MtrunA17_Chr5g0418871	MtrunA17_Chr5g0418871			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0419131;MtrunA17_Chr5g0419141	MtrunA17_Chr5g0419141			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0419271;MtrunA17_Chr5g0419281	MtrunA17_Chr5g0419281			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0419951;MtrunA17_Chr5g0419961	MtrunA17_Chr5g0419951		PLAUSIBLE	B1: 1 contradicting line	1	rebuilt RLP 397+664 -> 1071; Mt4.0 one gene
+MtrunA17_Chr5g0420571;MtrunA17_Chr5g0420581	MtrunA17_Chr5g0420571			B1: 1 contradicting line	1	
+MtrunA17_Chr5g0420721;MtrunA17_Chr5g0420731	MtrunA17_Chr5g0420731			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0421241;MtrunA17_Chr5g0421251	MtrunA17_Chr5g0421251			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0423001;MtrunA17_Chr5g0423021	MtrunA17_Chr5g0423021			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0423401;MtrunA17_Chr5g0423421	MtrunA17_Chr5g0423401			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0423881;MtrunA17_Chr5g0423891	MtrunA17_Chr5g0423881			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0424531;MtrunA17_Chr5g0424551	MtrunA17_Chr5g0424551			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0424991;MtrunA17_Chr5g0425001	MtrunA17_Chr5g0424991			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0425171;MtrunA17_Chr5g0425181;MtrunA17_Chr5g0425191	MtrunA17_Chr5g0425191			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0425321;MtrunA17_Chr5g0425331	MtrunA17_Chr5g0425331			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0425491;MtrunA17_Chr5g0425501	MtrunA17_Chr5g0425491	FALSE	FALSE	B1: 1 contradicting line	0	two curated NCR genes (MtNCR439, MtNCR210; Mt4.0 Medtr5g062610/062630) 8.4 kb apart fused into a 60-aa chimera (38 % + 51 % of their CDS); EviAnn model is a projection of the RefSeq protein that accepted it
+MtrunA17_Chr5g0425651;MtrunA17_Chr5g0425661	MtrunA17_Chr5g0425661			B1: 1 contradicting line	0	
+MtrunA17_Chr5g0426001;MtrunA17_Chr5g0426011;MtrunA17_Chr5g0426021	MtrunA17_Chr5g0426021			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0426381;MtrunA17_Chr5g0426391	MtrunA17_Chr5g0426391			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0426401;MtrunA17_Chr5g0426411	MtrunA17_Chr5g0426411			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0427511;MtrunA17_Chr5g0427521;MtrunA17_Chr5g0427531	MtrunA17_Chr5g0427531			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0427681;MtrunA17_Chr5g0427691	MtrunA17_Chr5g0427691			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0427801;MtrunA17_Chr5g0427811	MtrunA17_Chr5g0427811			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0427921;MtrunA17_Chr5g0427961	MtrunA17_Chr5g0427921			B1: 1 contradicting line	2	
+MtrunA17_Chr5g0428101;MtrunA17_Chr5g0428111	MtrunA17_Chr5g0428101	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 82.7%/1.0 identical) fused: merged 1706 aa vs pieces 812;820 aa; RefSeq support, Mt4.0 uninformative, BRAKER3 contra, RNA uninformative
+MtrunA17_Chr5g0428511;MtrunA17_Chr5g0428521;MtrunA17_Chr5g0428531	MtrunA17_Chr5g0428531			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0428551;MtrunA17_Chr5g0428571	MtrunA17_Chr5g0428571		PLAUSIBLE	B2: >=2 contradicting lines	0	CRK 537+160 across 10 kb -> 674, end-to-end; RefSeq agrees; Mt4.0, BRAKER3 separate
+MtrunA17_Chr5g0428581;MtrunA17_Chr5g0428591	MtrunA17_Chr5g0428591			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0429001;MtrunA17_Chr5g0429011	MtrunA17_Chr5g0429011			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0429251;MtrunA17_Chr5g0429261	MtrunA17_Chr5g0429251			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0429781;MtrunA17_Chr5g0429791	MtrunA17_Chr5g0429791			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0429811;MtrunA17_Chr5g0429821	MtrunA17_Chr5g0429821			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0429861;MtrunA17_Chr5g0429871	MtrunA17_Chr5g0429861			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0430051;MtrunA17_Chr5g0430071	MtrunA17_Chr5g0430051			B1: 1 contradicting line	0	
+MtrunA17_Chr5g0430531;MtrunA17_Chr5g0430541	MtrunA17_Chr5g0430531			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0430761;MtrunA17_Chr5g0430771	MtrunA17_Chr5g0430761			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0431241;MtrunA17_Chr5g0431251;MtrunA17_Chr5g0431261	MtrunA17_Chr5g0431241		TRUE	A0: no independent support, no contra	0	FAR4: end-to-end, best piece 0.27; RefSeq agrees
+MtrunA17_Chr5g0431271;MtrunA17_Chr5g0431281	MtrunA17_Chr5g0431271			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0431711;MtrunA17_Chr5g0431721	MtrunA17_Chr5g0431711			B1: 1 contradicting line	0	
+MtrunA17_Chr5g0431941;MtrunA17_Chr5g0431951	MtrunA17_Chr5g0431951			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0432341;MtrunA17_Chr5g0432351	MtrunA17_Chr5g0432351	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 96.3%/1.0 identical) fused: merged 323 aa vs pieces 323;323 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr5g0432651;MtrunA17_Chr5g0432661	MtrunA17_Chr5g0432651			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0432731;MtrunA17_Chr5g0432741	MtrunA17_Chr5g0432741			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0433921;MtrunA17_Chr5g0433931	MtrunA17_Chr5g0433921			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0433961;MtrunA17_Chr5g0433971;MtrunA17_Chr5g0433981	MtrunA17_Chr5g0433981			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0434181;MtrunA17_Chr5g0434191	MtrunA17_Chr5g0434181			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0434271;MtrunA17_Chr5g0434281	MtrunA17_Chr5g0434271			B1: 1 contradicting line	1	
+MtrunA17_Chr5g0435231;MtrunA17_Chr5g0435241	MtrunA17_Chr5g0435231			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0436891;MtrunA17_Chr5g0436901	MtrunA17_Chr5g0436891		UNCERTAIN	B1: 1 contradicting line	1	LRR-RLP: Mt4.0 one gene, RefSeq two genes; no homology or RNA
+MtrunA17_Chr5g0436921;MtrunA17_Chr5g0436931	MtrunA17_Chr5g0436921			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0437051;MtrunA17_Chr5g0437061	MtrunA17_Chr5g0437051			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0437481;MtrunA17_Chr5g0437491	MtrunA17_Chr5g0437491			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0437541;MtrunA17_Chr5g0437551	MtrunA17_Chr5g0437551			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0437901;MtrunA17_Chr5g0437911	MtrunA17_Chr5g0437901	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 91.1%/1.0 identical) fused: merged 326 aa vs pieces 326;326 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr5g0437921;MtrunA17_Chr5g0437931	MtrunA17_Chr5g0437931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0438271;MtrunA17_Chr5g0438281	MtrunA17_Chr5g0438281			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0439021;MtrunA17_Chr5g0439031;MtrunA17_Chr5g0439041;MtrunA17_Chr5g0439051	MtrunA17_Chr5g0439021		PLAUSIBLE	A2: >=2 independent supports, no contra	2	ankyrin, 4 pieces; RefSeq, Mt4.0; partial homology
+MtrunA17_Chr5g0439071;MtrunA17_Chr5g0439081	MtrunA17_Chr5g0439071			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0439271;MtrunA17_Chr5g0439281	MtrunA17_Chr5g0439281			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0439361;MtrunA17_Chr5g0439371	MtrunA17_Chr5g0439371			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0439411;MtrunA17_Chr5g0439421	MtrunA17_Chr5g0439421			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0439661;MtrunA17_Chr5g0439681	MtrunA17_Chr5g0439661			B1: 1 contradicting line	1	
+MtrunA17_Chr5g0439951;MtrunA17_Chr5g0439961	MtrunA17_Chr5g0439951			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0440491;MtrunA17_Chr5g0440501	MtrunA17_Chr5g0440491			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0440741;MtrunA17_Chr5g0440751	MtrunA17_Chr5g0440751			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0440881;MtrunA17_Chr5g0440891	MtrunA17_Chr5g0440891			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0440901;MtrunA17_Chr5g0440911	MtrunA17_Chr5g0440911			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0441071;MtrunA17_Chr5g0441081	MtrunA17_Chr5g0441071			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0442031;MtrunA17_Chr5g0442041	MtrunA17_Chr5g0442031			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0443151;MtrunA17_Chr5g0443161	MtrunA17_Chr5g0443161			B1: 1 contradicting line	2	
+MtrunA17_Chr5g0443291;MtrunA17_Chr5g0443301	MtrunA17_Chr5g0443291			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0444001;MtrunA17_Chr5g0444011	MtrunA17_Chr5g0444001			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0444421;MtrunA17_Chr5g0444431;MtrunA17_Chr5g0444441;MtrunA17_Chr5g0444451;MtrunA17_Chr5g0444461	MtrunA17_Chr5g0444461		TRUE	A2: >=2 independent supports, no contra	2	MSH5 in 5 pieces: end-to-end 73 % id; all annotations agree
+MtrunA17_Chr5g0444681;MtrunA17_Chr5g0444691	MtrunA17_Chr5g0444681			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0444901;MtrunA17_Chr5g0444911	MtrunA17_Chr5g0444901			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0444951;MtrunA17_Chr5g0444961	MtrunA17_Chr5g0444961			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0445251;MtrunA17_Chr5g0445261	MtrunA17_Chr5g0445261			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0445711;MtrunA17_Chr5g0445731	MtrunA17_Chr5g0445731			A0: no independent support, no contra	0	
+MtrunA17_Chr5g0445751;MtrunA17_Chr5g0445761	MtrunA17_Chr5g0445751			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0445851;MtrunA17_Chr5g0445861	MtrunA17_Chr5g0445861			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0446001;MtrunA17_Chr5g0446011	MtrunA17_Chr5g0446001			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0446041;MtrunA17_Chr5g0446051	MtrunA17_Chr5g0446041			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0446571;MtrunA17_Chr5g0446581;MtrunA17_Chr5g0446591	MtrunA17_Chr5g0446571		TRUE	A1: 1 independent support, no contra	1	MtDML2: RefSeq, BRAKER3; homology partial (0.68/0.62)
+MtrunA17_Chr5g0446801;MtrunA17_Chr5g0446811	MtrunA17_Chr5g0446801			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0446901;MtrunA17_Chr5g0446911	MtrunA17_Chr5g0446901			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr5g0447151;MtrunA17_Chr5g0447161;MtrunA17_Chr5g0447171	MtrunA17_Chr5g0447151		TRUE	A1: 1 independent support, no contra	1	subtilisin AIR3-like: end-to-end, complementary; Mt4.0 agrees
+MtrunA17_Chr5g0447301;MtrunA17_Chr5g0447311	MtrunA17_Chr5g0447301			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr5g0447371;MtrunA17_Chr5g0447381	MtrunA17_Chr5g0447371			A1: 1 independent support, no contra	1	
+MtrunA17_Chr5g0448411;MtrunA17_Chr5g0448421	MtrunA17_Chr5g0448421	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 96.4%/1.0 identical) fused: merged 277 aa vs pieces 277;275 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr6g0448821;MtrunA17_Chr6g0448831	MtrunA17_Chr6g0448831			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0449751;MtrunA17_Chr6g0449761	MtrunA17_Chr6g0449761	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 97.2%/0.98 identical) fused: merged 220 aa vs pieces 245;220 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr6g0450881;MtrunA17_Chr6g0450891	MtrunA17_Chr6g0450891			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0450901;MtrunA17_Chr6g0450911	MtrunA17_Chr6g0450911			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0451181;MtrunA17_Chr6g0451191	MtrunA17_Chr6g0451181			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0451221;MtrunA17_Chr6g0451231;MtrunA17_Chr6g0451241	MtrunA17_Chr6g0451221			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0451391;MtrunA17_Chr6g0451401	MtrunA17_Chr6g0451391			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0451794;MtrunA17_Chr6g0451811	MtrunA17_Chr6g0451794		OK_REDUNDANT	C: tandem-duplicate signature only	1	MtCYP82A12 model kept; a 99 %-identical overlapping 212-aa r1.9 model removed
+MtrunA17_Chr6g0452921;MtrunA17_Chr6g0452931	MtrunA17_Chr6g0452931			B2: >=2 contradicting lines	0	
+MtrunA17_Chr6g0453371;MtrunA17_Chr6g0453381;MtrunA17_Chr6g0453391	MtrunA17_Chr6g0453391			B1: 1 contradicting line	1	
+MtrunA17_Chr6g0453561;MtrunA17_Chr6g0453571;MtrunA17_Chr6g0453581	MtrunA17_Chr6g0453581			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0454221;MtrunA17_Chr6g0454231	MtrunA17_Chr6g0454231			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0454271;MtrunA17_Chr6g0454281	MtrunA17_Chr6g0454281			B2: >=2 contradicting lines	0	
+MtrunA17_Chr6g0454371;MtrunA17_Chr6g0454381	MtrunA17_Chr6g0454381			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0454681;MtrunA17_Chr6g0454711	MtrunA17_Chr6g0454711		UNCERTAIN	C: tandem-duplicate signature only	2	not a split: piece 1 already 1203 aa = merged length; merged swaps in an exon from a 100%-identical 161-aa duplicate 6.4 kb away; 0 bridge reads
+MtrunA17_Chr6g0454861;MtrunA17_Chr6g0454871	MtrunA17_Chr6g0454871			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0455711;MtrunA17_Chr6g0455721	MtrunA17_Chr6g0455711			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0455871;MtrunA17_Chr6g0455881	MtrunA17_Chr6g0455881			B2: >=2 contradicting lines	1	
+MtrunA17_Chr6g0456141;MtrunA17_Chr6g0456151	MtrunA17_Chr6g0456151			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0456251;MtrunA17_Chr6g0456261	MtrunA17_Chr6g0456261			B1: 1 contradicting line	0	
+MtrunA17_Chr6g0456721;MtrunA17_Chr6g0456741	MtrunA17_Chr6g0456721			B1: 1 contradicting line	0	
+MtrunA17_Chr6g0456811;MtrunA17_Chr6g0456821	MtrunA17_Chr6g0456821			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0457111;MtrunA17_Chr6g0457121	MtrunA17_Chr6g0457121			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0457281;MtrunA17_Chr6g0457291	MtrunA17_Chr6g0457281			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0457461;MtrunA17_Chr6g0457471	MtrunA17_Chr6g0457461	FALSE	FALSE	C: tandem-duplicate signature only	1	two RBCS copies (95.6 %) -> 177-aa chimera; Mt4.0 separate; 1 bridge read vs 2482 on the internal intron (42736/14751 unique reads)
+MtrunA17_Chr6g0457661;MtrunA17_Chr6g0457671	MtrunA17_Chr6g0457671			B1: 1 contradicting line	2	
+MtrunA17_Chr6g0457811;MtrunA17_Chr6g0457821	MtrunA17_Chr6g0457811	NOT_A_SPLIT	NOT_A_SPLIT	C: tandem-duplicate signature only	1	sterol C5-desaturase (278 aa, 0.99 of homolog) complete; exon swap with an 85 %-identical fragment
+MtrunA17_Chr6g0458091;MtrunA17_Chr6g0458111	MtrunA17_Chr6g0458091	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	MtEF1: two full-length 447-aa EF1-alpha copies (Medtr6g021800/021805) -> 447-aa chimera (44 %+56 %); 0 bridge reads vs 18267/32760 unique reads
+MtrunA17_Chr6g0458351;MtrunA17_Chr6g0458361	MtrunA17_Chr6g0458351			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0458371;MtrunA17_Chr6g0458381	MtrunA17_Chr6g0458371			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0459361;MtrunA17_Chr6g0459371	MtrunA17_Chr6g0459361			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0459381;MtrunA17_Chr6g0459391	MtrunA17_Chr6g0459381			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0459781;MtrunA17_Chr6g0459791	MtrunA17_Chr6g0459781			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0460121;MtrunA17_Chr6g0460131	MtrunA17_Chr6g0460131			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0460521;MtrunA17_Chr6g0460531	MtrunA17_Chr6g0460531			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0460541;MtrunA17_Chr6g0460551	MtrunA17_Chr6g0460551			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0460931;MtrunA17_Chr6g0460941	MtrunA17_Chr6g0460941			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0461191;MtrunA17_Chr6g0461211;MtrunA17_Chr6g0461221	MtrunA17_Chr6g0461191	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 93.0%/1.0 identical) fused: merged 684 aa vs pieces 622;631;685 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr6g0461621;MtrunA17_Chr6g0461631	MtrunA17_Chr6g0461621			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0461771;MtrunA17_Chr6g0461781	MtrunA17_Chr6g0461771			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0462611;MtrunA17_Chr6g0462621	MtrunA17_Chr6g0462621			B1: 1 contradicting line	2	
+MtrunA17_Chr6g0462821;MtrunA17_Chr6g0462831	MtrunA17_Chr6g0462821			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0463081;MtrunA17_Chr6g0463091	MtrunA17_Chr6g0463091			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0463391;MtrunA17_Chr6g0463401	MtrunA17_Chr6g0463401			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0463581;MtrunA17_Chr6g0463591;MtrunA17_Chr6g0463601	MtrunA17_Chr6g0463601			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0463611;MtrunA17_Chr6g0463621	MtrunA17_Chr6g0463611			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0463651;MtrunA17_Chr6g0463661;MtrunA17_Chr6g0463671	MtrunA17_Chr6g0463671			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0463691;MtrunA17_Chr6g0463701;MtrunA17_Chr6g0463711;MtrunA17_Chr6g0463721	MtrunA17_Chr6g0463721		TRUE	B1: 1 contradicting line	0	rebuilt lupeol synthase, 4 pieces end-to-end (76 % id)
+MtrunA17_Chr6g0463741;MtrunA17_Chr6g0463751;MtrunA17_Chr6g0463761;MtrunA17_Chr6g0463771;MtrunA17_Chr6g0463781	MtrunA17_Chr6g0463741		TRUE	A1: 1 independent support, no contra	1	rebuilt squalene monooxygenase, 5 pieces end-to-end
+MtrunA17_Chr6g0463821;MtrunA17_Chr6g0463831	MtrunA17_Chr6g0463821			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0464421;MtrunA17_Chr6g0464441	MtrunA17_Chr6g0464421			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0464521;MtrunA17_Chr6g0464531	MtrunA17_Chr6g0464521			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0464821;MtrunA17_Chr6g0464831	MtrunA17_Chr6g0464831			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0465311;MtrunA17_Chr6g0465321	MtrunA17_Chr6g0465311			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0465601;MtrunA17_Chr6g0465611	MtrunA17_Chr6g0465611			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0465621;MtrunA17_Chr6g0465631	MtrunA17_Chr6g0465621			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0465691;MtrunA17_Chr6g0465701	MtrunA17_Chr6g0465701			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0465871;MtrunA17_Chr6g0465881	MtrunA17_Chr6g0465871			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0465931;MtrunA17_Chr6g0465941	MtrunA17_Chr6g0465931			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0465981;MtrunA17_Chr6g0465991	MtrunA17_Chr6g0465981			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0466081;MtrunA17_Chr6g0466091	MtrunA17_Chr6g0466081			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0466111;MtrunA17_Chr6g0466121	MtrunA17_Chr6g0466111			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0466441;MtrunA17_Chr6g0466451	MtrunA17_Chr6g0466441			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0467351;MtrunA17_Chr6g0467361	MtrunA17_Chr6g0467351			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0468131;MtrunA17_Chr6g0468141	MtrunA17_Chr6g0468141			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0469431;MtrunA17_Chr6g0469441	MtrunA17_Chr6g0469431			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0469601;MtrunA17_Chr6g0469611;MtrunA17_Chr6g0469621	MtrunA17_Chr6g0469621			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0469761;MtrunA17_Chr6g0469771	MtrunA17_Chr6g0469771			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0470151;MtrunA17_Chr6g0470161	MtrunA17_Chr6g0470151			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0470341;MtrunA17_Chr6g0470361;MtrunA17_Chr6g0470371	MtrunA17_Chr6g0470371			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0470381;MtrunA17_Chr6g0470391;MtrunA17_Chr6g0470401;MtrunA17_Chr6g0470411;MtrunA17_Chr6g0470431	MtrunA17_Chr6g0470381	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	five 100 %-identical RPC9 pieces -> 170-aa model; three pieces 0-2 % covered
+MtrunA17_Chr6g0470831;MtrunA17_Chr6g0470841	MtrunA17_Chr6g0470841			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0471011;MtrunA17_Chr6g0471021	MtrunA17_Chr6g0471021			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0471371;MtrunA17_Chr6g0471381	MtrunA17_Chr6g0471371			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0471971;MtrunA17_Chr6g0471981	MtrunA17_Chr6g0471981			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0472161;MtrunA17_Chr6g0472171	MtrunA17_Chr6g0472161			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0472481	MtrunA17_Chr6g0472481			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0472511;MtrunA17_Chr6g0472521	MtrunA17_Chr6g0472511			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0473241;MtrunA17_Chr6g0473251	MtrunA17_Chr6g0473241			B1: 1 contradicting line	0	
+MtrunA17_Chr6g0474061;MtrunA17_Chr6g0474071	MtrunA17_Chr6g0474061			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0474701;MtrunA17_Chr6g0474711	MtrunA17_Chr6g0474711			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0474961;MtrunA17_Chr6g0474971	MtrunA17_Chr6g0474971			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0475121;MtrunA17_Chr6g0475131	MtrunA17_Chr6g0475121			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0475991;MtrunA17_Chr6g0476001	MtrunA17_Chr6g0476001			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0476071;MtrunA17_Chr6g0476081	MtrunA17_Chr6g0476071			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0476171;MtrunA17_Chr6g0476181	MtrunA17_Chr6g0476181		PLAUSIBLE	A2: >=2 independent supports, no contra	2	B3 VRN1-like; Mt4.0 and BRAKER3 agree; homology uninformative (multi-B3)
+MtrunA17_Chr6g0476621;MtrunA17_Chr6g0476631	MtrunA17_Chr6g0476621			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0477171;MtrunA17_Chr6g0477181	MtrunA17_Chr6g0477181			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0478141;MtrunA17_Chr6g0478151	MtrunA17_Chr6g0478151			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0478591;MtrunA17_Chr6g0478601	MtrunA17_Chr6g0478591			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0478711;MtrunA17_Chr6g0478721	MtrunA17_Chr6g0478711			B1: 1 contradicting line	1	
+MtrunA17_Chr6g0479351;MtrunA17_Chr6g0479361	MtrunA17_Chr6g0479351			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0480051;MtrunA17_Chr6g0480061	MtrunA17_Chr6g0480061			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0480141;MtrunA17_Chr6g0480151	MtrunA17_Chr6g0480151			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0480401;MtrunA17_Chr6g0480411	MtrunA17_Chr6g0480411			B1: 1 contradicting line	2	
+MtrunA17_Chr6g0480601;MtrunA17_Chr6g0480611	MtrunA17_Chr6g0480611		TRUE	B1: 1 contradicting line	2	rebuilt DPB2 end-to-end; 8 unique bridge reads; RefSeq, Mt4.0 agree
+MtrunA17_Chr6g0480791;MtrunA17_Chr6g0480801	MtrunA17_Chr6g0480791			B1: 1 contradicting line	0	
+MtrunA17_Chr6g0480831;MtrunA17_Chr6g0480841	MtrunA17_Chr6g0480831			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0480861;MtrunA17_Chr6g0480871	MtrunA17_Chr6g0480871			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0481221;MtrunA17_Chr6g0481231	MtrunA17_Chr6g0481221			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0481921;MtrunA17_Chr6g0481931	MtrunA17_Chr6g0481931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0482281;MtrunA17_Chr6g0482291	MtrunA17_Chr6g0482281			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0482401;MtrunA17_Chr6g0482411	MtrunA17_Chr6g0482411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0482631;MtrunA17_Chr6g0482641	MtrunA17_Chr6g0482641			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0482861;MtrunA17_Chr6g0482881	MtrunA17_Chr6g0482861			B1: 1 contradicting line	0	
+MtrunA17_Chr6g0483051;MtrunA17_Chr6g0483061;MtrunA17_Chr6g0483071	MtrunA17_Chr6g0483071			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0483161;MtrunA17_Chr6g0483171	MtrunA17_Chr6g0483171			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0483221;MtrunA17_Chr6g0483231;MtrunA17_Chr6g0483241;MtrunA17_Chr6g0483251	MtrunA17_Chr6g0483251		TRUE	A1: 1 independent support, no contra	1	DTX16 MATE, 4 pieces end-to-end
+MtrunA17_Chr6g0483771;MtrunA17_Chr6g0483781	MtrunA17_Chr6g0483781			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0483831;MtrunA17_Chr6g0483841	MtrunA17_Chr6g0483841			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0484061;MtrunA17_Chr6g0484071	MtrunA17_Chr6g0484061			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0484351;MtrunA17_Chr6g0484361	MtrunA17_Chr6g0484361			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0484421;MtrunA17_Chr6g0484431	MtrunA17_Chr6g0484431			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0484451;MtrunA17_Chr6g0484461	MtrunA17_Chr6g0484451			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0484501;MtrunA17_Chr6g0484511;MtrunA17_Chr6g0484521	MtrunA17_Chr6g0484521			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0485531;MtrunA17_Chr6g0485541	MtrunA17_Chr6g0485541			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0485791;MtrunA17_Chr6g0485801	MtrunA17_Chr6g0485791			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0486061;MtrunA17_Chr6g0486071	MtrunA17_Chr6g0486061	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 85.1%/1.0 identical) fused: merged 208 aa vs pieces 208;208 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA uninformative
+MtrunA17_Chr6g0486281;MtrunA17_Chr6g0486291	MtrunA17_Chr6g0486291			A0: no independent support, no contra	0	
+MtrunA17_Chr6g0486381;MtrunA17_Chr6g0486391;MtrunA17_Chr6g0486401;MtrunA17_Chr6g0486411	MtrunA17_Chr6g0486381		TRUE	A1: 1 independent support, no contra	1	CAS1, 4 pieces end-to-end; RefSeq, Mt4.0 agree
+MtrunA17_Chr6g0486491;MtrunA17_Chr6g0486511	MtrunA17_Chr6g0486511			B1: 1 contradicting line	0	
+MtrunA17_Chr6g0486551;MtrunA17_Chr6g0486561	MtrunA17_Chr6g0486551			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0486971;MtrunA17_Chr6g0486981	MtrunA17_Chr6g0486981			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0487111;MtrunA17_Chr6g0487141;MtrunA17_Chr6g0487151	MtrunA17_Chr6g0487111			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0487561;MtrunA17_Chr6g0487571	MtrunA17_Chr6g0487561	NOT_A_SPLIT	NOT_A_SPLIT	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	LRR-RLK 897 aa near complete; merged 906 aa swaps in part of an 87 %-identical 387-aa paralog; RNA contra
+MtrunA17_Chr6g0488121;MtrunA17_Chr6g0488131	MtrunA17_Chr6g0488131			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0488191;MtrunA17_Chr6g0488201	MtrunA17_Chr6g0488201			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr6g0488661;MtrunA17_Chr6g0488671	MtrunA17_Chr6g0488671			A1: 1 independent support, no contra	1	
+MtrunA17_Chr6g0488771;MtrunA17_Chr6g0488781	MtrunA17_Chr6g0488781			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr6g0488871;MtrunA17_Chr6g0488881	MtrunA17_Chr6g0488881			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0214491;MtrunA17_Chr7g0214501	MtrunA17_Chr7g0214491			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0214921;MtrunA17_Chr7g0214931	MtrunA17_Chr7g0214931			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0215071;MtrunA17_Chr7g0215081	MtrunA17_Chr7g0215081			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0215101;MtrunA17_Chr7g0215111	MtrunA17_Chr7g0215111			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0215351;MtrunA17_Chr7g0215361	MtrunA17_Chr7g0215351	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 97.8%/1.0 identical) fused: merged 181 aa vs pieces 181;181 aa; RefSeq contra, Mt4.0 uninformative, BRAKER3 support, RNA contra
+MtrunA17_Chr7g0215421;MtrunA17_Chr7g0215431	MtrunA17_Chr7g0215421	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 96.7%/1.0 identical) fused: merged 181 aa vs pieces 181;181 aa; RefSeq contra, Mt4.0 contra, BRAKER3 uninformative, RNA support
+MtrunA17_Chr7g0215611;MtrunA17_Chr7g0215621	MtrunA17_Chr7g0215611			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0216761;MtrunA17_Chr7g0216771	MtrunA17_Chr7g0216771			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0216851;MtrunA17_Chr7g0216861;MtrunA17_Chr7g0216871	MtrunA17_Chr7g0216851			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0217351;MtrunA17_Chr7g0217361	MtrunA17_Chr7g0217351			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0217381;MtrunA17_Chr7g0217391	MtrunA17_Chr7g0217391			B2: >=2 contradicting lines	1	
+MtrunA17_Chr7g0217411;MtrunA17_Chr7g0217421;MtrunA17_Chr7g0217431	MtrunA17_Chr7g0217431			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0217521;MtrunA17_Chr7g0217531	MtrunA17_Chr7g0217521			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0217781;MtrunA17_Chr7g0217791	MtrunA17_Chr7g0217791			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0217821;MtrunA17_Chr7g0217831	MtrunA17_Chr7g0217831			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0217901;MtrunA17_Chr7g0217911	MtrunA17_Chr7g0217901			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0218031;MtrunA17_Chr7g0218041	MtrunA17_Chr7g0218031			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0218111;MtrunA17_Chr7g0218121	MtrunA17_Chr7g0218111			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0218441;MtrunA17_Chr7g0218451;MtrunA17_Chr7g0218461	MtrunA17_Chr7g0218461			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0218541;MtrunA17_Chr7g0218551	MtrunA17_Chr7g0218551			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0218871;MtrunA17_Chr7g0218881	MtrunA17_Chr7g0218871			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0219511;MtrunA17_Chr7g0219521	MtrunA17_Chr7g0219521			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0219581;MtrunA17_Chr7g0219591	MtrunA17_Chr7g0219591			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0220181;MtrunA17_Chr7g0220201;MtrunA17_Chr7g0220211	MtrunA17_Chr7g0220181	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 99.0%/1.0 identical) fused: merged 389 aa vs pieces 389;389;389 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr7g0221071;MtrunA17_Chr7g0221081	MtrunA17_Chr7g0221081			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0221141;MtrunA17_Chr7g0221151	MtrunA17_Chr7g0221151			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0221891;MtrunA17_Chr7g0221901;MtrunA17_Chr7g0221911	MtrunA17_Chr7g0221891			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0222701;MtrunA17_Chr7g0222711;MtrunA17_Chr7g0222721	MtrunA17_Chr7g0222701		TRUE	A2: >=2 independent supports, no contra	2	separase: end-to-end; RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr7g0223051;MtrunA17_Chr7g0223061	MtrunA17_Chr7g0223051			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0223071;MtrunA17_Chr7g0223081	MtrunA17_Chr7g0223081			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0223344;MtrunA17_Chr7g0223351	MtrunA17_Chr7g0223344	FALSE	FALSE	C: tandem-duplicate signature only	2	curated MtHAG39 + 95.5 %-identical GNAT paralog (Mt4.0 two genes) -> one 176-aa model
+MtrunA17_Chr7g0223551;MtrunA17_Chr7g0223561	MtrunA17_Chr7g0223561			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0223581;MtrunA17_Chr7g0223591;MtrunA17_Chr7g0223601	MtrunA17_Chr7g0223601			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0223681;MtrunA17_Chr7g0223691	MtrunA17_Chr7g0223691			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0224181;MtrunA17_Chr7g0224191	MtrunA17_Chr7g0224181			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0224451;MtrunA17_Chr7g0224461	MtrunA17_Chr7g0224451			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0224481;MtrunA17_Chr7g0224491	MtrunA17_Chr7g0224481		UNCERTAIN	B1: 1 contradicting line	2	HD-ZIP IV 340+297 -> 435 (shorter than the pieces' sum; 'incomplete model')
+MtrunA17_Chr7g0225571;MtrunA17_Chr7g0225581	MtrunA17_Chr7g0225581	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 80.9%/1.0 identical) fused: merged 309 aa vs pieces 272;271 aa; RefSeq support, Mt4.0 contra, BRAKER3 contra, RNA uninformative
+MtrunA17_Chr7g0225631;MtrunA17_Chr7g0225641	MtrunA17_Chr7g0225631			B1: 1 contradicting line	2	
+MtrunA17_Chr7g0226421;MtrunA17_Chr7g0226431;MtrunA17_Chr7g0226441	MtrunA17_Chr7g0226421			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0226651;MtrunA17_Chr7g0226661	MtrunA17_Chr7g0226651			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0226821;MtrunA17_Chr7g0226881	MtrunA17_Chr7g0226821			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0226891;MtrunA17_Chr7g0226901	MtrunA17_Chr7g0226901			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0226991;MtrunA17_Chr7g0227011;MtrunA17_Chr7g0227021	MtrunA17_Chr7g0227021			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0227141;MtrunA17_Chr7g0227151	MtrunA17_Chr7g0227141			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0227171;MtrunA17_Chr7g0227181;MtrunA17_Chr7g0227191	MtrunA17_Chr7g0227191		UNCERTAIN	C: tandem-duplicate signature only	0	uncharacterized 265+90+116 (99 % paralogous) -> 465; no homolog
+MtrunA17_Chr7g0227561;MtrunA17_Chr7g0227581;MtrunA17_Chr7g0227591	MtrunA17_Chr7g0227561			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0228131;MtrunA17_Chr7g0228141	MtrunA17_Chr7g0228131			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0228951;MtrunA17_Chr7g0228961	MtrunA17_Chr7g0228951			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0230331;MtrunA17_Chr7g0230341	MtrunA17_Chr7g0230331			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0231531;MtrunA17_Chr7g0231541	MtrunA17_Chr7g0231531			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0231701;MtrunA17_Chr7g0231711	MtrunA17_Chr7g0231711			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0231891;MtrunA17_Chr7g0231901	MtrunA17_Chr7g0231901			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0231951;MtrunA17_Chr7g0231961;MtrunA17_Chr7g0231971	MtrunA17_Chr7g0231971			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0232521;MtrunA17_Chr7g0232531	MtrunA17_Chr7g0232531			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0233151;MtrunA17_Chr7g0233161	MtrunA17_Chr7g0233161			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0233661;MtrunA17_Chr7g0233671	MtrunA17_Chr7g0233671			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0233681;MtrunA17_Chr7g0233691	MtrunA17_Chr7g0233681			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0233711;MtrunA17_Chr7g0233721	MtrunA17_Chr7g0233711			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0234171;MtrunA17_Chr7g0234181	MtrunA17_Chr7g0234171			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0234211;MtrunA17_Chr7g0234221	MtrunA17_Chr7g0234221			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0234491;MtrunA17_Chr7g0234501	MtrunA17_Chr7g0234501			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0234531;MtrunA17_Chr7g0234541	MtrunA17_Chr7g0234541			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0234561;MtrunA17_Chr7g0234571	MtrunA17_Chr7g0234571			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0234711;MtrunA17_Chr7g0234731	MtrunA17_Chr7g0234731			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0234841;MtrunA17_Chr7g0234851	MtrunA17_Chr7g0234841			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0235081;MtrunA17_Chr7g0235091	MtrunA17_Chr7g0235091			B1: 1 contradicting line	2	
+MtrunA17_Chr7g0235511;MtrunA17_Chr7g0235521	MtrunA17_Chr7g0235511			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0236521;MtrunA17_Chr7g0236531	MtrunA17_Chr7g0236521			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0236871;MtrunA17_Chr7g0236881	MtrunA17_Chr7g0236881			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0236941;MtrunA17_Chr7g0236951	MtrunA17_Chr7g0236951			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0236971;MtrunA17_Chr7g0236981	MtrunA17_Chr7g0236981			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0237721;MtrunA17_Chr7g0237731	MtrunA17_Chr7g0237731			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0238261;MtrunA17_Chr7g0238271	MtrunA17_Chr7g0238271			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0238281;MtrunA17_Chr7g0238291	MtrunA17_Chr7g0238291			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0238831;MtrunA17_Chr7g0238841	MtrunA17_Chr7g0238831			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0239071;MtrunA17_Chr7g0239081	MtrunA17_Chr7g0239081			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0239581;MtrunA17_Chr7g0239591;MtrunA17_Chr7g0239601	MtrunA17_Chr7g0239581			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0239741;MtrunA17_Chr7g0239751	MtrunA17_Chr7g0239751			B1: 1 contradicting line	3	
+MtrunA17_Chr7g0239801;MtrunA17_Chr7g0239811	MtrunA17_Chr7g0239801			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0240131;MtrunA17_Chr7g0240141	MtrunA17_Chr7g0240141			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0240151;MtrunA17_Chr7g0240161	MtrunA17_Chr7g0240161			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0240181;MtrunA17_Chr7g0240191	MtrunA17_Chr7g0240191			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0240211;MtrunA17_Chr7g0240221	MtrunA17_Chr7g0240221			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0240631;MtrunA17_Chr7g0240641	MtrunA17_Chr7g0240641	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 92.9%/1.0 identical) fused: merged 225 aa vs pieces 225;225 aa; RefSeq contra, Mt4.0 contra, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr7g0241311;MtrunA17_Chr7g0241321	MtrunA17_Chr7g0241311		TRUE	A2: >=2 independent supports, no contra	2	homolog end-to-end (0.99/0.96) with complementary pieces; Mt4.0 and BRAKER3 agree
+MtrunA17_Chr7g0241561;MtrunA17_Chr7g0241581	MtrunA17_Chr7g0241581			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0242481;MtrunA17_Chr7g0242491;MtrunA17_Chr7g0242501	MtrunA17_Chr7g0242481		TRUE	A2: >=2 independent supports, no contra	2	APD2: end-to-end, complementary; all agree
+MtrunA17_Chr7g0242631;MtrunA17_Chr7g0242641	MtrunA17_Chr7g0242631			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0242921;MtrunA17_Chr7g0242931	MtrunA17_Chr7g0242921			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0243021;MtrunA17_Chr7g0243031	MtrunA17_Chr7g0243021			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0243111;MtrunA17_Chr7g0243131	MtrunA17_Chr7g0243111			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr7g0243411;MtrunA17_Chr7g0243421	MtrunA17_Chr7g0243411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0243481;MtrunA17_Chr7g0243491	MtrunA17_Chr7g0243491			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0245461;MtrunA17_Chr7g0245471	MtrunA17_Chr7g0245461			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0245481;MtrunA17_Chr7g0245491	MtrunA17_Chr7g0245481			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0245701;MtrunA17_Chr7g0245711	MtrunA17_Chr7g0245701			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0245771;MtrunA17_Chr7g0245781	MtrunA17_Chr7g0245781			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0246051;MtrunA17_Chr7g0246061	MtrunA17_Chr7g0246051			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0246411;MtrunA17_Chr7g0246421	MtrunA17_Chr7g0246411			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0246871;MtrunA17_Chr7g0246881	MtrunA17_Chr7g0246871			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0247131;MtrunA17_Chr7g0247141	MtrunA17_Chr7g0247141			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0247681;MtrunA17_Chr7g0247691	MtrunA17_Chr7g0247681			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0248231;MtrunA17_Chr7g0248241	MtrunA17_Chr7g0248241			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0248431;MtrunA17_Chr7g0248441	MtrunA17_Chr7g0248431			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0248981;MtrunA17_Chr7g0248991;MtrunA17_Chr7g0249001	MtrunA17_Chr7g0249001			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0249311;MtrunA17_Chr7g0249321	MtrunA17_Chr7g0249321			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0249381;MtrunA17_Chr7g0249391	MtrunA17_Chr7g0249381			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0249721;MtrunA17_Chr7g0249731	MtrunA17_Chr7g0249721			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0249881;MtrunA17_Chr7g0249911	MtrunA17_Chr7g0249881			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0249961;MtrunA17_Chr7g0249971	MtrunA17_Chr7g0249971			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0250151;MtrunA17_Chr7g0250161;MtrunA17_Chr7g0250171	MtrunA17_Chr7g0250151			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0250441;MtrunA17_Chr7g0250461	MtrunA17_Chr7g0250461			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0251001;MtrunA17_Chr7g0251011	MtrunA17_Chr7g0251011			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0251211;MtrunA17_Chr7g0251221	MtrunA17_Chr7g0251221			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0251881;MtrunA17_Chr7g0251891	MtrunA17_Chr7g0251881			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0252341;MtrunA17_Chr7g0252351	MtrunA17_Chr7g0252341			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0252621;MtrunA17_Chr7g0252631	MtrunA17_Chr7g0252621	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	two XTH1 copies (98 % identical, 293 aa each) -> 293-aa chimera; RefSeq separate; 0 bridge reads vs 502/2370 unique reads
+MtrunA17_Chr7g0252761;MtrunA17_Chr7g0252771	MtrunA17_Chr7g0252761			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0252931;MtrunA17_Chr7g0252941	MtrunA17_Chr7g0252931			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0253481;MtrunA17_Chr7g0253491	MtrunA17_Chr7g0253491			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0255161;MtrunA17_Chr7g0255171	MtrunA17_Chr7g0255171			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0255211;MtrunA17_Chr7g0255221	MtrunA17_Chr7g0255211			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0255391;MtrunA17_Chr7g0255401	MtrunA17_Chr7g0255401			B2: >=2 contradicting lines	1	
+MtrunA17_Chr7g0255861;MtrunA17_Chr7g0255871;MtrunA17_Chr7g0255881	MtrunA17_Chr7g0255861			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0256241;MtrunA17_Chr7g0256251	MtrunA17_Chr7g0256251			B1: 1 contradicting line	2	
+MtrunA17_Chr7g0257241;MtrunA17_Chr7g0257251;MtrunA17_Chr7g0257261	MtrunA17_Chr7g0257261			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0257711;MtrunA17_Chr7g0257721	MtrunA17_Chr7g0257721			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0257731;MtrunA17_Chr7g0257741	MtrunA17_Chr7g0257741			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0257871;MtrunA17_Chr7g0257891	MtrunA17_Chr7g0257871			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0258231;MtrunA17_Chr7g0258241	MtrunA17_Chr7g0258241		PLAUSIBLE	B1: 1 contradicting line	1	F-box 379+96: 5 unique bridge reads; RefSeq agrees, Mt4.0 separate
+MtrunA17_Chr7g0258671;MtrunA17_Chr7g0258691	MtrunA17_Chr7g0258671			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0259541;MtrunA17_Chr7g0259551;MtrunA17_Chr7g0259561;MtrunA17_Chr7g0259571	MtrunA17_Chr7g0259541		TRUE	B1: 1 contradicting line	1	MED33A, 4 pieces end-to-end (0.99/0.99); Mt4.0 agrees, RefSeq separate
+MtrunA17_Chr7g0260721;MtrunA17_Chr7g0260731	MtrunA17_Chr7g0260721			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0260781;MtrunA17_Chr7g0260791;MtrunA17_Chr7g0260801	MtrunA17_Chr7g0260801		UNCERTAIN	B1: 1 contradicting line	2	PP2-like piece + NAD kinase: Mt4.0, BRAKER3 one gene; RefSeq puts the PP2 piece in another gene
+MtrunA17_Chr7g0261631;MtrunA17_Chr7g0261641	MtrunA17_Chr7g0261641			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0261661;MtrunA17_Chr7g0261671	MtrunA17_Chr7g0261671			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0261681;MtrunA17_Chr7g0261691;MtrunA17_Chr7g0261701	MtrunA17_Chr7g0261681			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0262021;MtrunA17_Chr7g0262031;MtrunA17_Chr7g0262041	MtrunA17_Chr7g0262021			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0262391;MtrunA17_Chr7g0262401;MtrunA17_Chr7g0262411	MtrunA17_Chr7g0262391			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0262671;MtrunA17_Chr7g0262681	MtrunA17_Chr7g0262671			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0262771;MtrunA17_Chr7g0262781	MtrunA17_Chr7g0262771			B1: 1 contradicting line	0	
+MtrunA17_Chr7g0262831;MtrunA17_Chr7g0262841	MtrunA17_Chr7g0262831			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0262971;MtrunA17_Chr7g0262981	MtrunA17_Chr7g0262981	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 87.9%/1.0 identical) fused: merged 447 aa vs pieces 446;444 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA contra
+MtrunA17_Chr7g0264201;MtrunA17_Chr7g0264211	MtrunA17_Chr7g0264211			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0264441;MtrunA17_Chr7g0264451	MtrunA17_Chr7g0264451			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0264471;MtrunA17_Chr7g0264481	MtrunA17_Chr7g0264471			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0264821;MtrunA17_Chr7g0264831	MtrunA17_Chr7g0264831			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0265491;MtrunA17_Chr7g0265501	MtrunA17_Chr7g0265491	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	tandem paralogs (pieces 100.0%/1.0 identical) fused: merged 163 aa vs pieces 163;163 aa; RefSeq contra, Mt4.0 support, BRAKER3 support, RNA uninformative
+MtrunA17_Chr7g0265991;MtrunA17_Chr7g0266001;MtrunA17_Chr7g0266011	MtrunA17_Chr7g0266011		TRUE	A2: >=2 independent supports, no contra	2	ABCG39 full transporter: end-to-end, complementary; all agree
+MtrunA17_Chr7g0266381;MtrunA17_Chr7g0266391	MtrunA17_Chr7g0266381			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0266591;MtrunA17_Chr7g0266601	MtrunA17_Chr7g0266601			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0267241;MtrunA17_Chr7g0267251	MtrunA17_Chr7g0267241		UNCERTAIN	B1: 1 contradicting line	1	F-box + 82-aa ORF: Mt4.0 one gene; 0 bridge reads vs internal 12.5 (28/83 reads)
+MtrunA17_Chr7g0267731;MtrunA17_Chr7g0267741	MtrunA17_Chr7g0267741			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0268101;MtrunA17_Chr7g0268111	MtrunA17_Chr7g0268111			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0268301;MtrunA17_Chr7g0268311	MtrunA17_Chr7g0268311		UNCERTAIN	B1: 1 contradicting line	1	AGO PAZ fragment + eIF fragment; Mt4.0 one gene, BRAKER3 separate; no homology support
+MtrunA17_Chr7g0268881;MtrunA17_Chr7g0268891	MtrunA17_Chr7g0268891			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0269401;MtrunA17_Chr7g0269411	MtrunA17_Chr7g0269411			B1: 1 contradicting line	1	
+MtrunA17_Chr7g0269561;MtrunA17_Chr7g0269571	MtrunA17_Chr7g0269561			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0269681;MtrunA17_Chr7g0269691	MtrunA17_Chr7g0269691			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0269711;MtrunA17_Chr7g0269721	MtrunA17_Chr7g0269721			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0270001;MtrunA17_Chr7g0270011	MtrunA17_Chr7g0270011			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0271331;MtrunA17_Chr7g0271341	MtrunA17_Chr7g0271331			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr7g0271931;MtrunA17_Chr7g0271941	MtrunA17_Chr7g0271931			B1: 1 contradicting line	2	
+MtrunA17_Chr7g0273101;MtrunA17_Chr7g0273111	MtrunA17_Chr7g0273111			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0273151;MtrunA17_Chr7g0273161	MtrunA17_Chr7g0273151			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0273261;MtrunA17_Chr7g0273271	MtrunA17_Chr7g0273271			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0273301;MtrunA17_Chr7g0273311	MtrunA17_Chr7g0273301			A1: 1 independent support, no contra	1	
+MtrunA17_Chr7g0273531;MtrunA17_Chr7g0273541;MtrunA17_Chr7g0273551	MtrunA17_Chr7g0273531		TRUE	A2: >=2 independent supports, no contra	2	SCD2: complementary; RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr7g0273741;MtrunA17_Chr7g0273761	MtrunA17_Chr7g0273741		UNCERTAIN	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	833-aa r1.9 BAHD model may itself be a fusion; merged 460 aa = one BAHD
+MtrunA17_Chr7g0274501;MtrunA17_Chr7g0274511	MtrunA17_Chr7g0274501			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr7g0274551;MtrunA17_Chr7g0274561	MtrunA17_Chr7g0274551			A0: no independent support, no contra	0	
+MtrunA17_Chr7g0275041;MtrunA17_Chr7g0275061	MtrunA17_Chr7g0275061			B1: 1 contradicting line	2	
+MtrunA17_Chr7g0275161;MtrunA17_Chr7g0275171	MtrunA17_Chr7g0275171			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0275541;MtrunA17_Chr7g0275551	MtrunA17_Chr7g0275551		TRUE	A2: >=2 independent supports, no contra	3	THO2: homolog end-to-end, pieces complementary; RefSeq, Mt4.0, BRAKER3 one gene; 6 unique bridge reads
+MtrunA17_Chr7g0276501;MtrunA17_Chr7g0276511	MtrunA17_Chr7g0276511			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr7g0276541;MtrunA17_Chr7g0276551	MtrunA17_Chr7g0276541			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0334611;MtrunA17_Chr8g0334621	MtrunA17_Chr8g0334621			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0334711;MtrunA17_Chr8g0334721	MtrunA17_Chr8g0334711			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0334781;MtrunA17_Chr8g0334791	MtrunA17_Chr8g0334781			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0334981;MtrunA17_Chr8g0335001	MtrunA17_Chr8g0335001			A2: >=2 independent supports, no contra	4	
+MtrunA17_Chr8g0335511;MtrunA17_Chr8g0335521	MtrunA17_Chr8g0335511		UNCERTAIN	C: tandem-duplicate signature only	1	two 80 %-identical eIF4G fragments -> 694 aa; RefSeq and BRAKER3 one gene
+MtrunA17_Chr8g0335531;MtrunA17_Chr8g0335571	MtrunA17_Chr8g0335531	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 78.4%/1.0 identical) fused: merged 199 aa vs pieces 187;199 aa; RefSeq uninformative, Mt4.0 contra, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr8g0336001;MtrunA17_Chr8g0336011	MtrunA17_Chr8g0336011			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0336021;MtrunA17_Chr8g0336031	MtrunA17_Chr8g0336031			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0336471;MtrunA17_Chr8g0336481	MtrunA17_Chr8g0336471			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0336791;MtrunA17_Chr8g0336801	MtrunA17_Chr8g0336791			B1: 1 contradicting line	1	
+MtrunA17_Chr8g0337341;MtrunA17_Chr8g0337351	MtrunA17_Chr8g0337341			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0337501;MtrunA17_Chr8g0337511	MtrunA17_Chr8g0337501			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0337521;MtrunA17_Chr8g0337531	MtrunA17_Chr8g0337521			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0337541;MtrunA17_Chr8g0337551;MtrunA17_Chr8g0337561	MtrunA17_Chr8g0337541			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0337591;MtrunA17_Chr8g0337601	MtrunA17_Chr8g0337591			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0338331;MtrunA17_Chr8g0338341	MtrunA17_Chr8g0338341			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0338411;MtrunA17_Chr8g0338421	MtrunA17_Chr8g0338411			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0338641;MtrunA17_Chr8g0338651	MtrunA17_Chr8g0338651			B1: 1 contradicting line	1	
+MtrunA17_Chr8g0339121;MtrunA17_Chr8g0339131	MtrunA17_Chr8g0339131			B1: 1 contradicting line	0	
+MtrunA17_Chr8g0339391;MtrunA17_Chr8g0339401	MtrunA17_Chr8g0339391			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0339501;MtrunA17_Chr8g0339511	MtrunA17_Chr8g0339511	FALSE	FALSE	B1: 1 contradicting line	0	two curated defensins MtPDF8 (80 aa) + MtDefNS4/MtPDF7 (118 aa; Mt4.0 Medtr8g012690/012680) -> 154-aa uncharacterized chimera (76 % + 79 % of their CDS); EviAnn model is a projection of the RefSeq protein that accepted it (R3 only)
+MtrunA17_Chr8g0339871;MtrunA17_Chr8g0339881	MtrunA17_Chr8g0339881			B1: 1 contradicting line	0	
+MtrunA17_Chr8g0340001;MtrunA17_Chr8g0340011	MtrunA17_Chr8g0340011			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0340051;MtrunA17_Chr8g0340061	MtrunA17_Chr8g0340061			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0340261;MtrunA17_Chr8g0340271	MtrunA17_Chr8g0340271			B2: >=2 contradicting lines	0	
+MtrunA17_Chr8g0340521;MtrunA17_Chr8g0340531;MtrunA17_Chr8g0340541	MtrunA17_Chr8g0340521			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0340581;MtrunA17_Chr8g0340591	MtrunA17_Chr8g0340581			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0340941;MtrunA17_Chr8g0340951	MtrunA17_Chr8g0340941			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0341051;MtrunA17_Chr8g0341061	MtrunA17_Chr8g0341061			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0341081;MtrunA17_Chr8g0341091	MtrunA17_Chr8g0341091			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0341161;MtrunA17_Chr8g0341171;MtrunA17_Chr8g0341181	MtrunA17_Chr8g0341181		PLAUSIBLE	A1: 1 independent support, no contra	1	LRR-RLK fragments joined; Mt4.0 one gene; homology 57 %
+MtrunA17_Chr8g0341211;MtrunA17_Chr8g0341221;MtrunA17_Chr8g0341231	MtrunA17_Chr8g0341231			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0341251;MtrunA17_Chr8g0341261;MtrunA17_Chr8g0341271	MtrunA17_Chr8g0341271		TRUE	A1: 1 independent support, no contra	1	LRR-RLK: end-to-end (0.97/0.96), complementary; BRAKER3 agrees
+MtrunA17_Chr8g0341441;MtrunA17_Chr8g0341451	MtrunA17_Chr8g0341441			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0341581;MtrunA17_Chr8g0341591	MtrunA17_Chr8g0341591			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0342291;MtrunA17_Chr8g0342301	MtrunA17_Chr8g0342301		TRUE	A2: >=2 independent supports, no contra	2	oxidosqualene cyclase end-to-end (87% id) with complementary pieces; RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr8g0342311;MtrunA17_Chr8g0342321	MtrunA17_Chr8g0342321			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0342731;MtrunA17_Chr8g0342741	MtrunA17_Chr8g0342741			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0342951;MtrunA17_Chr8g0342971	MtrunA17_Chr8g0342971	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 86.3%/1.0 identical) fused: merged 870 aa vs pieces 870;868 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA contra
+MtrunA17_Chr8g0343021;MtrunA17_Chr8g0343031	MtrunA17_Chr8g0343031	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	MtLOX3 + LOX1.4-like (864/865 aa, 91 % identical; Medtr8g018730/018735) -> 865-aa chimera; 0 bridge reads vs 17060/2161 unique reads
+MtrunA17_Chr8g0343121;MtrunA17_Chr8g0343131	MtrunA17_Chr8g0343121			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0343461;MtrunA17_Chr8g0343481	MtrunA17_Chr8g0343481			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0343701;MtrunA17_Chr8g0343721	MtrunA17_Chr8g0343701			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0343751;MtrunA17_Chr8g0343761	MtrunA17_Chr8g0343751			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0344551;MtrunA17_Chr8g0344561	MtrunA17_Chr8g0344551			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0345801;MtrunA17_Chr8g0345811	MtrunA17_Chr8g0345801			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0345841;MtrunA17_Chr8g0345851	MtrunA17_Chr8g0345841			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0346351;MtrunA17_Chr8g0346361	MtrunA17_Chr8g0346351			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0347021;MtrunA17_Chr8g0347031	MtrunA17_Chr8g0347031			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0347431;MtrunA17_Chr8g0347441	MtrunA17_Chr8g0347441			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0347591;MtrunA17_Chr8g0347601	MtrunA17_Chr8g0347601		UNCERTAIN	C: tandem-duplicate signature only	2	cyt b561/DOMON 194+380 -> 556 (1.5x homolog); RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr8g0347661;MtrunA17_Chr8g0347671	MtrunA17_Chr8g0347661	NOT_A_SPLIT	NOT_A_SPLIT	D: false merge (tandem duplicates + an independent annotation or RNA against)	2	LRR-RLK 877 aa complete (= merged); exon swap with a 98 %-identical 226-aa duplicate
+MtrunA17_Chr8g0347711;MtrunA17_Chr8g0347721	MtrunA17_Chr8g0347721			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0348191;MtrunA17_Chr8g0348201	MtrunA17_Chr8g0348191			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0348321;MtrunA17_Chr8g0348331	MtrunA17_Chr8g0348321			B1: 1 contradicting line	1	
+MtrunA17_Chr8g0348681;MtrunA17_Chr8g0348691	MtrunA17_Chr8g0348681			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0349401;MtrunA17_Chr8g0349411	MtrunA17_Chr8g0349411			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0349641;MtrunA17_Chr8g0349651;MtrunA17_Chr8g0349671	MtrunA17_Chr8g0349671	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	three SDR1-like copies (90 % identical) -> 298-aa chimera (37 %+8 %+56 %); RefSeq and Mt4.0 separate
+MtrunA17_Chr8g0350081;MtrunA17_Chr8g0350091	MtrunA17_Chr8g0350091			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0350111;MtrunA17_Chr8g0350121	MtrunA17_Chr8g0350121			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0350631;MtrunA17_Chr8g0350641	MtrunA17_Chr8g0350641			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0351081;MtrunA17_Chr8g0351091	MtrunA17_Chr8g0351081			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0351731;MtrunA17_Chr8g0351741	MtrunA17_Chr8g0351741			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0351811;MtrunA17_Chr8g0351821	MtrunA17_Chr8g0351821		TRUE	A1: 1 independent support, no contra	1	NLR 471+654 aa (gap 17 bp) -> 1114 aa, end-to-end to RGA1; Mt4.0 agrees
+MtrunA17_Chr8g0351891;MtrunA17_Chr8g0351901	MtrunA17_Chr8g0351901			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0352161;MtrunA17_Chr8g0352171	MtrunA17_Chr8g0352161			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0352681;MtrunA17_Chr8g0352691	MtrunA17_Chr8g0352681			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0352731;MtrunA17_Chr8g0352751	MtrunA17_Chr8g0352731			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0352841;MtrunA17_Chr8g0352851	MtrunA17_Chr8g0352841			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0353931;MtrunA17_Chr8g0353941	MtrunA17_Chr8g0353931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0353961;MtrunA17_Chr8g0353971	MtrunA17_Chr8g0353961			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0354331;MtrunA17_Chr8g0354341	MtrunA17_Chr8g0354341			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0354401;MtrunA17_Chr8g0354411	MtrunA17_Chr8g0354411			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0354731;MtrunA17_Chr8g0354741	MtrunA17_Chr8g0354731			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0354931;MtrunA17_Chr8g0354941;MtrunA17_Chr8g0354951	MtrunA17_Chr8g0354931		TRUE	A1: 1 independent support, no contra	1	SRD2-like: end-to-end, complementary; RefSeq and BRAKER3 agree
+MtrunA17_Chr8g0355301;MtrunA17_Chr8g0355311	MtrunA17_Chr8g0355301			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0355521;MtrunA17_Chr8g0355531;MtrunA17_Chr8g0355541;MtrunA17_Chr8g0355551	MtrunA17_Chr8g0355521		PLAUSIBLE	A0: no independent support, no contra	0	rebuilt DExH helicase fragment, 4 pieces; RefSeq only
+MtrunA17_Chr8g0355691;MtrunA17_Chr8g0355701	MtrunA17_Chr8g0355691			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0355771;MtrunA17_Chr8g0355781	MtrunA17_Chr8g0355781	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	0	tandem paralogs (pieces 67.5%/0.99 identical) fused: merged 156 aa vs pieces 152;156 aa; RefSeq contra, Mt4.0 contra, BRAKER3 contra, RNA contra
+MtrunA17_Chr8g0355791;MtrunA17_Chr8g0355801;MtrunA17_Chr8g0355811	MtrunA17_Chr8g0355801	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	three MLP copies (156 aa each) -> 156-aa chimera, one copy 0 % covered; RefSeq, BRAKER3 separate; 6440/13389/11908 unique reads, 0 bridge
+MtrunA17_Chr8g0357001;MtrunA17_Chr8g0357021	MtrunA17_Chr8g0357001		TRUE	A1: 1 independent support, no contra	1	cyclin B3 with a 40-aa C-terminal piece; 7 unique bridge reads; RefSeq agrees
+MtrunA17_Chr8g0357221;MtrunA17_Chr8g0357231	MtrunA17_Chr8g0357221			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0357781;MtrunA17_Chr8g0357791;MtrunA17_Chr8g0357801	MtrunA17_Chr8g0357801			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0357971;MtrunA17_Chr8g0357981	MtrunA17_Chr8g0357971			B1: 1 contradicting line	1	
+MtrunA17_Chr8g0358151;MtrunA17_Chr8g0358161	MtrunA17_Chr8g0358151			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0358781;MtrunA17_Chr8g0358791	MtrunA17_Chr8g0358791			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0358841;MtrunA17_Chr8g0358851	MtrunA17_Chr8g0358851			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0359841;MtrunA17_Chr8g0359851	MtrunA17_Chr8g0359841			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0359881;MtrunA17_Chr8g0359891	MtrunA17_Chr8g0359881			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0359971;MtrunA17_Chr8g0359981;MtrunA17_Chr8g0359991	MtrunA17_Chr8g0359991			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0361031;MtrunA17_Chr8g0361041	MtrunA17_Chr8g0361041		PLAUSIBLE	A1: 1 independent support, no contra	1	FLAP1 homolog end-to-end (0.79/0.80) from two fragments; RefSeq agrees; no RNA
+MtrunA17_Chr8g0362241;MtrunA17_Chr8g0362251	MtrunA17_Chr8g0362251			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0362411;MtrunA17_Chr8g0362431	MtrunA17_Chr8g0362411			B1: 1 contradicting line	0	
+MtrunA17_Chr8g0362721;MtrunA17_Chr8g0362731	MtrunA17_Chr8g0362721			B1: 1 contradicting line	0	
+MtrunA17_Chr8g0362791;MtrunA17_Chr8g0362801	MtrunA17_Chr8g0362791			B1: 1 contradicting line	2	
+MtrunA17_Chr8g0362981;MtrunA17_Chr8g0362991	MtrunA17_Chr8g0362991			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0363121;MtrunA17_Chr8g0363131	MtrunA17_Chr8g0363131			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0363221;MtrunA17_Chr8g0363231	MtrunA17_Chr8g0363231		UNCERTAIN	B2: >=2 contradicting lines	0	LRR 234 + EFR-like 860 across 28 kb; Mt4.0 and BRAKER3 separate; homology weak
+MtrunA17_Chr8g0363441;MtrunA17_Chr8g0363451	MtrunA17_Chr8g0363451			B1: 1 contradicting line	0	
+MtrunA17_Chr8g0363511;MtrunA17_Chr8g0363531	MtrunA17_Chr8g0363531			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0363791;MtrunA17_Chr8g0363801	MtrunA17_Chr8g0363801			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0363851;MtrunA17_Chr8g0363871	MtrunA17_Chr8g0363871			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0363891;MtrunA17_Chr8g0363901	MtrunA17_Chr8g0363901			B1: 1 contradicting line	1	
+MtrunA17_Chr8g0363941;MtrunA17_Chr8g0363951	MtrunA17_Chr8g0363941			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0364161;MtrunA17_Chr8g0364171	MtrunA17_Chr8g0364161			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0364411;MtrunA17_Chr8g0364421	MtrunA17_Chr8g0364411			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0364691;MtrunA17_Chr8g0364701	MtrunA17_Chr8g0364691			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0364731;MtrunA17_Chr8g0364741	MtrunA17_Chr8g0364741			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0364751;MtrunA17_Chr8g0364761	MtrunA17_Chr8g0364761			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0365031;MtrunA17_Chr8g0365041	MtrunA17_Chr8g0365041			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0365281;MtrunA17_Chr8g0365291	MtrunA17_Chr8g0365281			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0365691;MtrunA17_Chr8g0365701	MtrunA17_Chr8g0365691			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0365971;MtrunA17_Chr8g0366001	MtrunA17_Chr8g0365971			B1: 1 contradicting line	1	
+MtrunA17_Chr8g0366441;MtrunA17_Chr8g0366451	MtrunA17_Chr8g0366441			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0366961;MtrunA17_Chr8g0366971	MtrunA17_Chr8g0366961			B1: 1 contradicting line	1	
+MtrunA17_Chr8g0367391;MtrunA17_Chr8g0367401;MtrunA17_Chr8g0367411	MtrunA17_Chr8g0367411			B1: 1 contradicting line	1	
+MtrunA17_Chr8g0368011;MtrunA17_Chr8g0368021	MtrunA17_Chr8g0368011			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0368171;MtrunA17_Chr8g0368181	MtrunA17_Chr8g0368171			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0368191;MtrunA17_Chr8g0368201	MtrunA17_Chr8g0368191			B1: 1 contradicting line	0	
+MtrunA17_Chr8g0368221;MtrunA17_Chr8g0368231	MtrunA17_Chr8g0368221			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0368271;MtrunA17_Chr8g0368281	MtrunA17_Chr8g0368271			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0368321;MtrunA17_Chr8g0368331	MtrunA17_Chr8g0368321			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0368351;MtrunA17_Chr8g0368361	MtrunA17_Chr8g0368351			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0368541;MtrunA17_Chr8g0368551	MtrunA17_Chr8g0368541			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0368841;MtrunA17_Chr8g0368851	MtrunA17_Chr8g0368841			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0369221;MtrunA17_Chr8g0369231	MtrunA17_Chr8g0369221			B2: >=2 contradicting lines	0	
+MtrunA17_Chr8g0369321;MtrunA17_Chr8g0369331	MtrunA17_Chr8g0369331			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0369371;MtrunA17_Chr8g0369381	MtrunA17_Chr8g0369371			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0369541;MtrunA17_Chr8g0369551	MtrunA17_Chr8g0369551			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0369861;MtrunA17_Chr8g0369871	MtrunA17_Chr8g0369861			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0369931;MtrunA17_Chr8g0369941	MtrunA17_Chr8g0369931			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0370141;MtrunA17_Chr8g0370151	MtrunA17_Chr8g0370141			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0370211;MtrunA17_Chr8g0370221	MtrunA17_Chr8g0370211			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0370281;MtrunA17_Chr8g0370291	MtrunA17_Chr8g0370291			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0370371;MtrunA17_Chr8g0370381	MtrunA17_Chr8g0370381			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0370771;MtrunA17_Chr8g0370781	MtrunA17_Chr8g0370781			B1: 1 contradicting line	2	
+MtrunA17_Chr8g0370961;MtrunA17_Chr8g0370971	MtrunA17_Chr8g0370971			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0371161;MtrunA17_Chr8g0371171	MtrunA17_Chr8g0371161			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0371611;MtrunA17_Chr8g0371621	MtrunA17_Chr8g0371621			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0371691;MtrunA17_Chr8g0371701	MtrunA17_Chr8g0371691			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0372171;MtrunA17_Chr8g0372181	MtrunA17_Chr8g0372171			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0372191;MtrunA17_Chr8g0372201	MtrunA17_Chr8g0372191			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0372511;MtrunA17_Chr8g0372521	MtrunA17_Chr8g0372521			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0373431;MtrunA17_Chr8g0373441	MtrunA17_Chr8g0373441			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0373481;MtrunA17_Chr8g0373491	MtrunA17_Chr8g0373491			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0374321;MtrunA17_Chr8g0374331	MtrunA17_Chr8g0374321			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0374471;MtrunA17_Chr8g0374491	MtrunA17_Chr8g0374471	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 95.3%/1.0 identical) fused: merged 805 aa vs pieces 805;452 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA uninformative
+MtrunA17_Chr8g0375441;MtrunA17_Chr8g0375451;MtrunA17_Chr8g0375461;MtrunA17_Chr8g0375481;MtrunA17_Chr8g0375491	MtrunA17_Chr8g0375441		TRUE	A1: 1 independent support, no contra	1	NHX7, 5 pieces end-to-end (1.00/0.90); BRAKER3 agrees
+MtrunA17_Chr8g0376611;MtrunA17_Chr8g0376621	MtrunA17_Chr8g0376621			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0376841;MtrunA17_Chr8g0376851	MtrunA17_Chr8g0376841			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0377021;MtrunA17_Chr8g0377031	MtrunA17_Chr8g0377031			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0377171;MtrunA17_Chr8g0377181	MtrunA17_Chr8g0377171			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0377391;MtrunA17_Chr8g0377401	MtrunA17_Chr8g0377401		PLAUSIBLE	A1: 1 independent support, no contra	1	MtSPL10B: RefSeq (0.49 of one piece) and Mt4.0
+MtrunA17_Chr8g0377411;MtrunA17_Chr8g0377421	MtrunA17_Chr8g0377421		TRUE	A2: >=2 independent supports, no contra	3	MtSPL10A: RefSeq, Mt4.0, BRAKER3 agree
+MtrunA17_Chr8g0377551;MtrunA17_Chr8g0377561	MtrunA17_Chr8g0377561			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0377901;MtrunA17_Chr8g0377911	MtrunA17_Chr8g0377911			B1: 1 contradicting line	0	
+MtrunA17_Chr8g0378691;MtrunA17_Chr8g0378701	MtrunA17_Chr8g0378701			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0379271;MtrunA17_Chr8g0379281	MtrunA17_Chr8g0379281			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0379501;MtrunA17_Chr8g0379511	MtrunA17_Chr8g0379511			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0379981;MtrunA17_Chr8g0379991	MtrunA17_Chr8g0379981			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0380051;MtrunA17_Chr8g0380061	MtrunA17_Chr8g0380051			B1: 1 contradicting line	0	
+MtrunA17_Chr8g0380191;MtrunA17_Chr8g0380201	MtrunA17_Chr8g0380201			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0380371;MtrunA17_Chr8g0380381	MtrunA17_Chr8g0380371			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0380421;MtrunA17_Chr8g0380431	MtrunA17_Chr8g0380431			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0381381;MtrunA17_Chr8g0381391	MtrunA17_Chr8g0381391			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0381431;MtrunA17_Chr8g0381441	MtrunA17_Chr8g0381441			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0382541;MtrunA17_Chr8g0382551	MtrunA17_Chr8g0382551			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0383231;MtrunA17_Chr8g0383241	MtrunA17_Chr8g0383231			B1: 1 contradicting line	2	
+MtrunA17_Chr8g0383441;MtrunA17_Chr8g0383451	MtrunA17_Chr8g0383441			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0384361;MtrunA17_Chr8g0384371	MtrunA17_Chr8g0384371			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0384571;MtrunA17_Chr8g0384581	MtrunA17_Chr8g0384571			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0385611;MtrunA17_Chr8g0385621	MtrunA17_Chr8g0385611			A0: no independent support, no contra	0	
+MtrunA17_Chr8g0386061;MtrunA17_Chr8g0386071	MtrunA17_Chr8g0386061			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0386591;MtrunA17_Chr8g0386601	MtrunA17_Chr8g0386601	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 85.4%/1.0 identical) fused: merged 200 aa vs pieces 200;205 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr8g0386891;MtrunA17_Chr8g0386901	MtrunA17_Chr8g0386901			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0387071;MtrunA17_Chr8g0387081	MtrunA17_Chr8g0387081			B1: 1 contradicting line	2	
+MtrunA17_Chr8g0388081;MtrunA17_Chr8g0388091	MtrunA17_Chr8g0388091			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0388311;MtrunA17_Chr8g0388321	MtrunA17_Chr8g0388321			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0388671;MtrunA17_Chr8g0388761	MtrunA17_Chr8g0388671	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 95.6%/0.98 identical) fused: merged 669 aa vs pieces 668;669 aa; RefSeq contra, Mt4.0 support, BRAKER3 uninformative, RNA contra
+MtrunA17_Chr8g0388691;MtrunA17_Chr8g0388701	MtrunA17_Chr8g0388691			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0389001;MtrunA17_Chr8g0389011	MtrunA17_Chr8g0389001			B2: >=2 contradicting lines	0	
+MtrunA17_Chr8g0389021;MtrunA17_Chr8g0389031	MtrunA17_Chr8g0389021			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0389391;MtrunA17_Chr8g0389401	MtrunA17_Chr8g0389391			B1: 1 contradicting line	1	
+MtrunA17_Chr8g0389691;MtrunA17_Chr8g0389701	MtrunA17_Chr8g0389701			A1: 1 independent support, no contra	1	
+MtrunA17_Chr8g0390181;MtrunA17_Chr8g0390201	MtrunA17_Chr8g0390181			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0390411;MtrunA17_Chr8g0390421	MtrunA17_Chr8g0390411	FALSE	FALSE	D: false merge (tandem duplicates + an independent annotation or RNA against)	1	tandem paralogs (pieces 90.2%/0.99 identical) fused: merged 270 aa vs pieces 270;265 aa; RefSeq contra, Mt4.0 support, BRAKER3 contra, RNA contra
+MtrunA17_Chr8g0390661;MtrunA17_Chr8g0390671	MtrunA17_Chr8g0390671			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0390901;MtrunA17_Chr8g0390911	MtrunA17_Chr8g0390911			A2: >=2 independent supports, no contra	3	
+MtrunA17_Chr8g0392021;MtrunA17_Chr8g0392031	MtrunA17_Chr8g0392031			A2: >=2 independent supports, no contra	2	
+MtrunA17_Chr8g0392471;MtrunA17_Chr8g0392481	MtrunA17_Chr8g0392481			A2: >=2 independent supports, no contra	2	

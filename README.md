@@ -101,7 +101,7 @@ evidence that is independent of both assemblies, in this order:
 - **Structure.** 47 automatic checks of the genome, GFF3, GTFs, proteins, tables and VCFs all pass. None of the
   52,898 proteins in `sequences/` has an internal stop codon.
 - **Independent review.** Two independent AI reviewers re-derived the decisions and rebuilt the genome with their
-  own code. Their findings were fixed before release ([`docs/review/`](docs/review/)).
+  own code. Their findings were fixed before release ([`docs/release2_review/`](docs/release2_review/)).
 - **Not already fixed elsewhere.** NCBI distributes the same v5 sequence base for base, so none of these sequence
   errors is fixed there ([`docs/NCBI_COMPARISON.md`](docs/NCBI_COMPARISON.md)).
 
@@ -158,12 +158,12 @@ gene.
 
 | Folder | Contents |
 |---|---|
-| [`docs/`](docs/) | [`ISSUES_REPORT.md`](docs/ISSUES_REPORT.md) (every issue: evidence, detection, scale, fix), [`USAGE.md`](docs/USAGE.md) (which file for which job, example commands), the audit, the NCBI comparison and the reviewer reports |
+| [`docs/`](docs/) | [`ISSUES_REPORT.md`](docs/ISSUES_REPORT.md) (every issue: evidence, detection, scale, fix), [`USAGE.md`](docs/USAGE.md) (which file for which job, example commands), [`V5_VS_V6.md`](docs/V5_VS_V6.md) (the comparison with v6), [`METHODS.md`](docs/METHODS.md) (gene descriptions and TF calls), the audit, the NCBI comparison and the reviewer reports |
 | [`genome/`](genome/) | Chain files (published v5 ↔ this genome; release 1 → this genome), the masked contigs, per-sequence lengths |
 | [`tables/`](tables/) | ID maps from r1.9 and release 1, gene annotation table (TSV and Excel), GO terms, TF calls, tx2gene, v5 → v6 gene map |
 | [`sequences/`](sequences/) | Transcripts, CDS and proteins (one protein per gene in `proteins.primary`) |
 | [`evidence/`](evidence/) | The record behind every change, including the VCFs of applied and not-applied differences and all validation tables |
-| `pipeline/` | The code that builds the release (being added) |
+| [`pipeline/`](pipeline/) | The code that built the release and the earlier description work (MIT license; see [`pipeline/README.md`](pipeline/README.md)) |
 
 ### Which file for which job
 
@@ -256,7 +256,7 @@ assemblies of *Medicago* reveal the landscape and evolution of its centromeres. 
 
 ## License
 
-Data and documentation: [CC BY 4.0](LICENSE). Code in `pipeline/`: MIT.
+Data and documentation: [CC BY 4.0](LICENSE). Code in `pipeline/`: [MIT](pipeline/LICENSE).
 
 GitHub's "Cite this repository" button uses [`CITATION.cff`](CITATION.cff).
 

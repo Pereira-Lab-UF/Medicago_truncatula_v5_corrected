@@ -1,0 +1,7 @@
+# PacBio HiFi reads (Revio) of the Medicago truncatula A17 plant that was sequenced for the T2T assembly v6.0
+# (GSA CRA027262, run CRR1954560, BioProject PRJCA042220; 2,074,971 reads, 39.9 Gb), unaligned BAM file of 21 GB.
+# The file is read in three parts (byte ranges) that can run at the same time; nothing is stored.
+label	url	first_byte	end_byte
+part1	https://download.cncb.ac.cn/gsa4/CRA027262/CRR1954560/CRR1954560.bam	0	7000000000
+part2	https://download.cncb.ac.cn/gsa4/CRA027262/CRR1954560/CRR1954560.bam	7000000000	14000000000
+part3	https://download.cncb.ac.cn/gsa4/CRA027262/CRR1954560/CRR1954560.bam	14000000000	0
